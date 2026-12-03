@@ -18,7 +18,7 @@ The current evidence does **not** validate the original target of reducing avera
 | Agent prompt | [`prompts/triage_prompt.txt`](prompts/triage_prompt.txt) | Included |
 | Dependencies | [`package.json`](package.json) and [`package-lock.json`](package-lock.json) | Pinned |
 | Deployment guidance | [`DEPLOY.md`](DEPLOY.md) and [`vercel.json`](vercel.json) | Documented; hosted release not verified |
-| Stakeholder interview evidence | [`docs/stakeholder-interview-evidence.md`](docs/stakeholder-interview-evidence.md) | Evidence note included; no verbatim transcript was available to upload |
+| Stakeholder interview evidence | [`docs/stakeholder-interview-transcript.md`](docs/stakeholder-interview-transcript.md) and [`docs/stakeholder-interview-evidence.md`](docs/stakeholder-interview-evidence.md) | Question-organized interview record and analysis included; raw transcript/audio not available |
 | Data and reproducibility note | [`docs/data-and-reproducibility.md`](docs/data-and-reproducibility.md) | Included |
 | Link audit | [`docs/link-check-2026-12-03.md`](docs/link-check-2026-12-03.md) | Included |
 
@@ -113,7 +113,9 @@ The repository contains a Vercel adapter and configuration. A hosted release req
 
 ## Stakeholder evidence
 
-The team notes describe feedback from a general contractor with more than 20 years of experience: keep the workflow simple, make recommendations understandable, show status and ownership clearly, and require human review before consequential actions. No verbatim transcript or recording was present in the supplied project files. The repository therefore includes a clearly labeled evidence note instead of inventing a transcript. See [`docs/stakeholder-interview-evidence.md`](docs/stakeholder-interview-evidence.md).
+The previous team repository contained a question-organized interview record from October 29, 2026, with Roland L., a general contractor who reported working in the field since 2006 or 2007. The interview emphasized a simple interface, dashboard organization by project and trade, visible status, optional deeper explanations, and human review before AI-assisted routing or submission. The source is included at [`docs/stakeholder-interview-transcript.md`](docs/stakeholder-interview-transcript.md), with its design implications summarized in [`docs/stakeholder-interview-evidence.md`](docs/stakeholder-interview-evidence.md).
+
+The source file says the responses were organized by question and refers to separate original, unedited transcripts. Those raw transcripts and any audio recording were not present, so this repository labels the available record accurately rather than presenting it as a raw verbatim source.
 
 ## Team links
 
