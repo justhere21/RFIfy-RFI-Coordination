@@ -2,26 +2,23 @@
 
 ## Available evidence
 
-The project materials describe an interview with a general contractor who had more than 20 years of industry experience. Team notes attribute these design priorities to that conversation:
+The team's previous private repository contains a question-organized interview record dated October 29, 2026. It identifies the participant as Roland L., a general contractor based in St. Petersburg, Florida, who reported working in construction since 2006 or 2007. The recovered source is preserved at [`stakeholder-interview-transcript.md`](stakeholder-interview-transcript.md).
 
-- keep the workflow simple enough to use during normal project coordination;
-- require human review before routing or other consequential actions;
-- explain AI recommendations instead of presenting them as decisions;
-- show the RFI's current status and owner clearly;
-- connect an RFI to supporting project records when those records are available.
+The record supports these project decisions:
 
-These priorities informed the role-based Sub → GC → Design workflow, visible approval gates, source lookup, status queue, and human action controls.
+- **Keep the workflow simple.** The participant emphasized that many experienced contractors are not highly technical and need a straightforward interface.
+- **Organize the dashboard for field use.** RFIs should be grouped by project, trade, submission, response, and status so a user does not have to search unrelated records.
+- **Preserve human review.** AI may recommend an assignee or help draft an RFI, but a person should check accuracy before routing or submission.
+- **Provide layered explanations.** A short explanation is useful initially, with an option to request a deeper explanation when the recommendation is unclear.
+- **Reduce communication handoffs.** The participant described RFIs moving through a project manager to architects or engineers and back, creating opportunities for delay and misunderstanding.
 
-## Transcript status
+These findings informed the role-based Sub → GC → Design workflow, visible approval gates, status queue, reviewer suggestions, and human action controls.
 
-No verbatim transcript, audio recording, interview date, participant name, consent statement, or complete question list was present in the supplied Google Doc or either project repository when this evidence note was prepared on December 2, 2026. This file is therefore a labeled summary of team-reported takeaways, **not** an interview transcript.
+## Transcript status and limits
 
-The repository should not invent quotations or identify the participant without permission. If a team member has the original transcript or recording and has permission to share it, add it under `docs/stakeholder-interview/` and record:
+The recovered file says the responses were organized by question for clarity and that the team's analysis used the original, unedited transcripts. No separate raw transcript, audio recording, consent statement, or sharing restrictions were present in the repository. Therefore:
 
-1. interview date and format;
-2. participant role and approved level of identification;
-3. consent and sharing restrictions;
-4. who produced or verified the transcript;
-5. whether the text is verbatim or edited for clarity.
-
-Until that source is added, final writing should use phrasing such as “our team notes from the stakeholder interview emphasized…” rather than quoting the stakeholder directly.
+1. the included file is labeled as a **question-organized interview record**, not a raw verbatim transcript;
+2. quotations should be checked against the original source before public use;
+3. participant identification and permission to redistribute the record should be confirmed by the team;
+4. the interview provides qualitative design feedback, not proof that RFIfy reduced real-world RFI response time.
