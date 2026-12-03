@@ -1,0 +1,82 @@
+[
+  {
+    "item_id": "TC-01",
+    "project": "P.S. 80 - QUEENS",
+    "description": "Window updates",
+    "status": "Design",
+    "assignee": "Lead Architect",
+    "conflict": "None"
+  },
+  {
+    "item_id": "TC-02",
+    "project": "PORT RICHMOND SCHOOL",
+    "description": "Playground upgrade",
+    "status": "Scope",
+    "assignee": "Civil Engineer",
+    "conflict": "Scope Variance"
+  },
+  {
+    "item_id": "TC-03",
+    "project": "P.S. 56 - STATEN ISLAND",
+    "description": "Security and electrical upgrade",
+    "status": "Design",
+    "assignee": "Electrical Engineer",
+    "conflict": "Safety Rule Issue"
+  },
+  {
+    "item_id": "TC-04",
+    "project": "Seattle Permit Log",
+    "description": "Building a new house",
+    "status": "Approved",
+    "assignee": "Design Coordinator",
+    "conflict": "None"
+  },
+  {
+    "item_id": "TC-05",
+    "project": "Seattle Permit Log",
+    "description": "Water drainage check",
+    "status": "Corrections Required",
+    "assignee": "Civil Engineer",
+    "conflict": "Height Mismatch"
+  },
+  {
+    "item_id": "TC-06",
+    "project": "J.H.S. 50 - BROOKLYN",
+    "description": "Building structural support",
+    "status": "Design",
+    "assignee": "Structural Engineer",
+    "conflict": "Structural Mismatch"
+  },
+  {
+    "item_id": "TC-07",
+    "project": "P.S. 96 - BRONX",
+    "description": "Parapet wall repairs",
+    "status": "Design",
+    "assignee": "General Contractor",
+    "conflict": "Schedule Delay"
+  },
+  {
+    "item_id": "TC-08",
+    "project": "Seattle Permit Log",
+    "description": "Energy and AC check",
+    "status": "Corrections Required",
+    "assignee": "Mechanical Engineer",
+    "conflict": "HVAC Mismatch"
+  },
+  {
+    "item_id": "TC-09",
+    "project": "Seattle Permit Log",
+    "description": "House structure plan check",
+    "status": "Corrections Required",
+    "assignee": "Structural Engineer",
+    "conflict": "Structural Mismatch"
+  },
+  {
+    "item_id": "TC-10",
+    "project": "Seattle Permit Log",
+    "description": "City zoning height check",
+    "status": "Corrections Required",
+    "assignee": "Zoning Specialist",
+    "conflict": "Height Mismatch"
+  }
+]

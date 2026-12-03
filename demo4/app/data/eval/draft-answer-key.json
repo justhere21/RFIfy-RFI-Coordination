@@ -1,0 +1,301 @@
+{
+  "description": "Draft answer key for the demo3 easy benchmark, built from the RFI fields plus drafted Scope Variance calls. Review every entry before relying on evaluation results.",
+  "source": "demo3/data/rfi_demo3_benchmark_easy_25.json",
+  "generated_at": "2026-11-12T13:46:53.678Z",
+  "rules": {
+    "Schedule Mismatch": "Schedule_Delay_Days > 0",
+    "Cost Impact": "Schedule_Delay_Days > 0 or Direct_Fix_Cost > 0",
+    "Scope Variance": "Only when the RFI itself proposes work that differs from the documents (e.g. a substitution); not for clarifications or coordination clashes. Drafted per case; see each rationale.",
+    "Labor Discrepancy": "Never expected (no labor data or daily logs)",
+    "requires_clarification": "false unless drafted per case (RFI-004)",
+    "expected_assignee": "Assigned_Reviewer, or the Subcontractor when clarification comes first"
+  },
+  "cases": [
+    {
+      "rfi_id": "RFI-001",
+      "expected_conflict_types": [
+        "Scope Variance"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Scope Variance expected (drafted, high confidence): Proposes using the equipment's built-in pumps instead of the traps shown on the plans: a substitution that deviates from the drawn design. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "high"
+    },
+    {
+      "rfi_id": "RFI-002",
+      "expected_conflict_types": [],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Scope Variance not expected (drafted, high confidence): Asks for a missing dimension (wall depth for the spouts). A basic clarification; nothing deviates from the planned scope. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "high"
+    },
+    {
+      "rfi_id": "RFI-003",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "EC4B Engineer",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $1,250. Scope Variance not expected (drafted, medium confidence): Asks whether to remove the existing cooler so the new unit fits in its place. Removing the old unit is implied by installing the replacement there, not a change of scope. Judgment call: flip to true if removal was excluded from the contract. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-004",
+      "expected_conflict_types": [],
+      "requires_clarification": true,
+      "expected_assignee": "Christa Construction",
+      "rationale": "Scope Variance not expected (drafted, medium confidence): The question is garbled (\"andow low can we drop the hallway ceiling?\"), so the next step is clarification from the subcontractor, not a scope call. Judgment call: if the typo is fixed in the benchmark, set requires_clarification to false and decide scope on the corrected text. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: true; the question must be clarified before it can be answered, so the expected assignee is the subcontractor.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-005",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "EC4B Engineer",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $2,800. Scope Variance not expected (drafted, medium confidence): Gas and cold water lines clash with the main duct: a trade coordination clash (Cost Impact and Schedule Mismatch cover its effects), not a change of scope. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-006",
+      "expected_conflict_types": [
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Cost Impact: direct fix cost $2,100. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-007",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $2,450. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-008",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $2,800. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-009",
+      "expected_conflict_types": [
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Cost Impact: direct fix cost $3,150. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-010",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $3,500. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-011",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $3,850. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-012",
+      "expected_conflict_types": [
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Cost Impact: direct fix cost $4,200. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-013",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $4,550. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-014",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $4,900. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-015",
+      "expected_conflict_types": [
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Cost Impact: direct fix cost $5,250. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-016",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $5,600. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-017",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $5,950. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-018",
+      "expected_conflict_types": [
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Cost Impact: direct fix cost $6,300. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-019",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $6,650. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-020",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $7,000. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-021",
+      "expected_conflict_types": [
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Cost Impact: direct fix cost $7,350. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-022",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $7,700. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-023",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $8,050. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-024",
+      "expected_conflict_types": [
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Cost Impact: direct fix cost $8,400. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    },
+    {
+      "rfi_id": "RFI-025",
+      "expected_conflict_types": [
+        "Schedule Mismatch",
+        "Cost Impact"
+      ],
+      "requires_clarification": false,
+      "expected_assignee": "Passero Architect",
+      "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $8,750. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round.",
+      "review_status": "draft",
+      "scope_variance_confidence": "medium"
+    }
+  ]
+}

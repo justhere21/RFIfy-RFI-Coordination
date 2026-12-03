@@ -1,0 +1,33 @@
+date,line_no,work_log,workers,hours_each,total_hours,description,reference_number,updated_at
+2026-02-02,1,Javen,1,8.0,8.0,Site Supervision,981856a1-f5de-4185-a5e8-e9cd4ee95435,2026-02-02T16:55:00-05:00
+2026-02-02,2,Javen-Residential Steel,4,8.0,32.0,Double crew continuing installation of beams,fbf59e7b-d4a5-40fc-a274-aa2c14d8a322,2026-02-02T16:58:00-05:00
+2026-02-02,3,Medina Library,4,8.0,32.0,Continue with carting library collection.,4cf915f1-0727-4dd6-8ff5-5ec4b9921c08,2026-02-02T16:59:00-05:00
+2026-02-03,1,Javen,1,8.0,8.0,Site Supervision. Verify existing roof assembly for expansion joint detail.,46e91ede-d04f-4130-b137-7611cb4c62cf,2026-02-03T18:45:00-05:00
+2026-02-03,2,Erie Electric,2,3.0,6.0,On site visit to layout and coordinate installation of floor boxes.,ff811744-4e91-48f5-befe-24e98f7a2a9d,2026-02-03T18:48:00-05:00
+2026-02-03,3,Medina Library,2,8.0,16.0,Atlas moving on site carting library book collection,8bab0e88-8bb0-4223-802b-136b75d9ac04,2026-02-03T18:49:00-05:00
+2026-02-03,4,Javen-Residential Steel,3,8.0,24.0,Plumb and bolt all steel,c4144d20-fb4e-46d3-a555-bda6e2fce9c6,2026-02-03T18:47:00-05:00
+2026-02-04,1,Javen,1,8.0,8.0,Site Supervision,56e3560d-0e7b-4871-9aef-6f88db50419c,2026-02-04T17:30:00-05:00
+2026-02-04,2,Javen-Residential Steel,2,8.0,16.0,Finish plumb and Begin Frames for Steel Deck. Steel Deck and Frames Delivered to site two days early.,7b081ed0-bdbd-4408-9eb9-bbdb1013ed97,2026-02-04T17:42:00-05:00
+2026-02-05,1,Javen,1,8.0,8.0,Site Supervision,3b231430-995d-4384-b4a5-581beef96179,2026-02-05T15:50:00-05:00
+2026-02-05,2,Javen-Residential Steel,2,8.0,16.0,Began Installing steel decking 2 days ahead of schedule.,73479424-7659-4da2-b02d-01a274620db6,2026-02-05T16:11:00-05:00
+2026-02-06,1,Javen,1,8.0,8.0,Site Supervision,fd04db22-1e3a-4d0a-9f90-7076149baaa2,2026-02-06T15:26:00-05:00
+2026-02-06,2,Javen-Residential Steel,2,8.0,16.0,Continue Steel Edging and Laying Steel Decking. Fall Back and Finish Welding and Tacking Sheets,4bebc876-43e5-434e-bf40-b8f7cabc0e47,2026-02-06T15:33:00-05:00
+2026-02-09,1,Javen,1,8.0,8.0,Site Supervision,6e204cfc-6488-4129-9310-f6284c5b9e06,2026-02-09T15:25:00-05:00
+2026-02-09,2,Javen-Residential Steel,3,8.0,24.0,Continue with Steel Deck Installation. 66% complete.,0e9f0b31-0f01-43f5-a497-38acf8f7ba0a,2026-02-09T15:27:00-05:00
+2026-02-10,1,Javen,1,6.0,6.0,Site Supervision. Went home sick,80cc0b6a-ae66-4d12-a415-adbd6540f5de,2026-02-10T15:44:00-05:00
+2026-02-10,2,Javen-Residential Steel,4,8.0,32.0,Completed Steel Deck Install. Welders working on installed deck. Will finalize installation tomorrow.,66a82023-1aab-4308-8a01-f784a908b51e,2026-02-10T15:54:00-05:00
+2026-02-10,3,Medina Library,1,1.0,1.0,Verizon on Site to Evaluate Disconnect of Service at Utility Pole planned to be removed. Verizon representative indicated that he will need to dispatch a work crew. Expected within one week.,e724cbe8-615c-4015-a5b8-f2156cd264bb,2026-02-10T16:00:00-05:00
+2026-02-11,1,Javen,1,8.0,8.0,Site Supervision,7856096e-79a2-4caf-be7a-bc5b302ebabe,2026-02-11T16:16:00-05:00
+2026-02-11,2,Javen-Residential Steel,1,6.0,6.0,Tightening of Steel Deck Bolts. Inspect Welds on Steel Deck,306c1759-ba17-443d-80ed-eef9a055d962,2026-02-11T16:17:00-05:00
+2026-02-11,3,LMC,1,4.0,4.0,Roof Penetrations for Roof Drains,2dab40bb-6c28-438a-b0bf-2a4b0ecd1a99,2026-02-11T16:19:00-05:00
+2026-02-12,1,Javen,1,8.0,8.0,Site Supervision,e1e21ec4-d624-4b7b-b1db-48c7790f9376,2026-02-12T15:02:00-05:00
+2026-02-12,2,McGrain Mechanical,2,6.0,12.0,Mechanical Roof Penetrations and Installation of Curbs,d54e1722-fd65-4c3e-84d4-42baea89dc0b,2026-02-12T15:07:00-05:00
+2026-02-13,1,Javen,1,8.0,8.0,Site Supervision,1010b277-02c3-47ac-b236-5eaabbc2c40f,2026-02-13T15:46:00-05:00
+2026-02-13,2,Javen - RD Fetch,2,6.0,12.0,"Framing Layout, Setup and Coordination",bf27942b-013b-405c-8f87-f598818949c5,2026-02-13T16:22:00-05:00
+2026-02-16,1,Javen,1,8.0,8.0,Site Supervision,284b5046-756d-413d-906b-861bda384c5b,2026-02-16T16:28:00-05:00
+2026-02-16,2,Javen - RD Fetch,3,8.0,24.0,Continue CFMF mainly on the North Side,93d14266-1b7c-4066-8867-7b5ad6d31e80,2026-02-16T16:32:00-05:00
+2026-02-17,1,Javen,1,8.0,8.0,Site Supervision,9d29581b-b51d-4455-baf6-9ecba0d0ed3e,2026-02-17T17:40:00-05:00
+2026-02-17,2,Javen - RD Fetch,3,8.0,24.0,Completed North Side Framing,597d3ae9-0dfe-4e7a-a315-718796560b69,2026-02-17T17:42:00-05:00
+2026-02-18,1,Javen,1,8.0,8.0,Site Supervision,ecad791e-e6e0-4a47-9697-8c79fd242755,2026-02-18T22:47:00-05:00
+2026-02-18,2,LMC,2,8.0,16.0,Re-graded the entire south side of the building site including the southwest corner. Identified broken pipe to CM that was discovered on 2/11/2026.,2822b60a-ab65-4c78-ae4b-f4493187ff67,2026-02-18T22:58:00-05:00
+2026-02-19,1,Javen,1,8.0,8.0,Site supervision. Partially Removed spoils from SW corner.,9adb3676-865f-453a-85db-3fd98e043bfc,2026-02-19T20:37:00-05:00

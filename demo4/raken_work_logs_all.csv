@@ -1,0 +1,90 @@
+date,line_no,work_log,workers,hours_each,total_hours,description,reference_number,updated_at
+2026-02-02,1,Javen,1,8.0,8.0,Site Supervision,981856a1-f5de-4185-a5e8-e9cd4ee95435,2026-02-02T16:55:00-05:00
+2026-02-02,2,Javen-Residential Steel,4,8.0,32.0,Double crew continuing installation of beams,fbf59e7b-d4a5-40fc-a274-aa2c14d8a322,2026-02-02T16:58:00-05:00
+2026-02-02,3,Medina Library,4,8.0,32.0,Continue with carting library collection.,4cf915f1-0727-4dd6-8ff5-5ec4b9921c08,2026-02-02T16:59:00-05:00
+2026-02-03,1,Javen,1,8.0,8.0,Site Supervision. Verify existing roof assembly for expansion joint detail.,46e91ede-d04f-4130-b137-7611cb4c62cf,2026-02-03T18:45:00-05:00
+2026-02-03,2,Erie Electric,2,3.0,6.0,On site visit to layout and coordinate installation of floor boxes.,ff811744-4e91-48f5-befe-24e98f7a2a9d,2026-02-03T18:48:00-05:00
+2026-02-03,3,Medina Library,2,8.0,16.0,Atlas moving on site carting library book collection,8bab0e88-8bb0-4223-802b-136b75d9ac04,2026-02-03T18:49:00-05:00
+2026-02-03,4,Javen-Residential Steel,3,8.0,24.0,Plumb and bolt all steel,c4144d20-fb4e-46d3-a555-bda6e2fce9c6,2026-02-03T18:47:00-05:00
+2026-02-04,1,Javen,1,8.0,8.0,Site Supervision,56e3560d-0e7b-4871-9aef-6f88db50419c,2026-02-04T17:30:00-05:00
+2026-02-04,2,Javen-Residential Steel,2,8.0,16.0,Finish plumb and Begin Frames for Steel Deck. Steel Deck and Frames Delivered to site two days early.,7b081ed0-bdbd-4408-9eb9-bbdb1013ed97,2026-02-04T17:42:00-05:00
+2026-02-05,1,Javen,1,8.0,8.0,Site Supervision,3b231430-995d-4384-b4a5-581beef96179,2026-02-05T15:50:00-05:00
+2026-02-05,2,Javen-Residential Steel,2,8.0,16.0,Began Installing steel decking 2 days ahead of schedule.,73479424-7659-4da2-b02d-01a274620db6,2026-02-05T16:11:00-05:00
+2026-02-06,1,Javen,1,8.0,8.0,Site Supervision,fd04db22-1e3a-4d0a-9f90-7076149baaa2,2026-02-06T15:26:00-05:00
+2026-02-06,2,Javen-Residential Steel,2,8.0,16.0,Continue Steel Edging and Laying Steel Decking. Fall Back and Finish Welding and Tacking Sheets,4bebc876-43e5-434e-bf40-b8f7cabc0e47,2026-02-06T15:33:00-05:00
+2026-02-09,1,Javen,1,8.0,8.0,Site Supervision,6e204cfc-6488-4129-9310-f6284c5b9e06,2026-02-09T15:25:00-05:00
+2026-02-09,2,Javen-Residential Steel,3,8.0,24.0,Continue with Steel Deck Installation. 66% complete.,0e9f0b31-0f01-43f5-a497-38acf8f7ba0a,2026-02-09T15:27:00-05:00
+2026-02-10,1,Javen,1,6.0,6.0,Site Supervision. Went home sick,80cc0b6a-ae66-4d12-a415-adbd6540f5de,2026-02-10T15:44:00-05:00
+2026-02-10,2,Javen-Residential Steel,4,8.0,32.0,Completed Steel Deck Install. Welders working on installed deck. Will finalize installation tomorrow.,66a82023-1aab-4308-8a01-f784a908b51e,2026-02-10T15:54:00-05:00
+2026-02-10,3,Medina Library,1,1.0,1.0,Verizon on Site to Evaluate Disconnect of Service at Utility Pole planned to be removed. Verizon representative indicated that he will need to dispatch a work crew. Expected within one week.,e724cbe8-615c-4015-a5b8-f2156cd264bb,2026-02-10T16:00:00-05:00
+2026-02-11,1,Javen,1,8.0,8.0,Site Supervision,7856096e-79a2-4caf-be7a-bc5b302ebabe,2026-02-11T16:16:00-05:00
+2026-02-11,2,Javen-Residential Steel,1,6.0,6.0,Tightening of Steel Deck Bolts. Inspect Welds on Steel Deck,306c1759-ba17-443d-80ed-eef9a055d962,2026-02-11T16:17:00-05:00
+2026-02-11,3,LMC,1,4.0,4.0,Roof Penetrations for Roof Drains,2dab40bb-6c28-438a-b0bf-2a4b0ecd1a99,2026-02-11T16:19:00-05:00
+2026-02-12,1,Javen,1,8.0,8.0,Site Supervision,e1e21ec4-d624-4b7b-b1db-48c7790f9376,2026-02-12T15:02:00-05:00
+2026-02-12,2,McGrain Mechanical,2,6.0,12.0,Mechanical Roof Penetrations and Installation of Curbs,d54e1722-fd65-4c3e-84d4-42baea89dc0b,2026-02-12T15:07:00-05:00
+2026-02-13,1,Javen,1,8.0,8.0,Site Supervision,1010b277-02c3-47ac-b236-5eaabbc2c40f,2026-02-13T15:46:00-05:00
+2026-02-13,2,Javen - RD Fetch,2,6.0,12.0,"Framing Layout, Setup and Coordination",bf27942b-013b-405c-8f87-f598818949c5,2026-02-13T16:22:00-05:00
+2026-02-16,1,Javen,1,8.0,8.0,Site Supervision,284b5046-756d-413d-906b-861bda384c5b,2026-02-16T16:28:00-05:00
+2026-02-16,2,Javen - RD Fetch,3,8.0,24.0,Continue CFMF mainly on the North Side,93d14266-1b7c-4066-8867-7b5ad6d31e80,2026-02-16T16:32:00-05:00
+2026-02-17,1,Javen,1,8.0,8.0,Site Supervision,9d29581b-b51d-4455-baf6-9ecba0d0ed3e,2026-02-17T17:40:00-05:00
+2026-02-17,2,Javen - RD Fetch,3,8.0,24.0,Completed North Side Framing,597d3ae9-0dfe-4e7a-a315-718796560b69,2026-02-17T17:42:00-05:00
+2026-02-18,1,Javen,1,8.0,8.0,Site Supervision,ecad791e-e6e0-4a47-9697-8c79fd242755,2026-02-18T22:47:00-05:00
+2026-02-18,2,LMC,2,8.0,16.0,Re-graded the entire south side of the building site including the southwest corner. Identified broken pipe to CM that was discovered on 2/11/2026.,2822b60a-ab65-4c78-ae4b-f4493187ff67,2026-02-18T22:58:00-05:00
+2026-02-19,1,Javen,1,8.0,8.0,Site supervision. Partially Removed spoils from SW corner.,9adb3676-865f-453a-85db-3fd98e043bfc,2026-02-19T20:37:00-05:00
+2026-02-20,1,Medina Library,3,2.0,6.0,Verizon crew on site to remove National Grid pole blocking new entrance into parking lot.,7e7c079a-5efc-46bf-b637-17084c077c9d,2026-02-20T15:19:00-05:00
+2026-02-20,2,Javen,2,8.0,16.0,Site Supervision. #2: Laborer on site cleaning debris left from demolition crew. Begin spreading heat coil and blankets,8a79de3a-7e65-494b-99f4-3825a72e4fd7,2026-02-20T15:38:00-05:00
+2026-02-20,3,Javen - RD Fetch,2,8.0,16.0,Installing parapet clips and continued north end CFMF Framing,5a6c6162-b27d-4dc9-a00e-fe6e1a3ad21b,2026-02-20T15:47:00-05:00
+2026-02-20,4,Javen - Milton Rents,1,1.0,1.0,Delivery of glycol ground heater for Monday work,5217034f-372c-4080-a2e6-6af16fd74077,2026-02-20T15:44:00-05:00
+2026-02-23,1,Javen,2,8.0,16.0,"1- Site Supervision. 2- Carpenter performing layout for glycol heat blankets, general labor work around site.",9c824d83-ada5-4202-9832-1c549079c2b7,2026-02-23T14:56:00-05:00
+2026-02-23,2,Javen - RD Fetch,2,8.0,16.0,Continue to Frame West End of Building.,34aa9598-db93-4985-a3c4-66bc86a0e0e5,2026-02-23T14:59:00-05:00
+2026-02-23,3,TME,1,2.0,2.0,Moved spoils to allow access to south side of site. Relocated machinery to back area of new parking lot. Assisted Javen in moving pallet of blankets to safe area away from construction activities.,b28d68b3-99ef-45e4-8f9d-bdbcb6906208,2026-02-23T15:03:00-05:00
+2026-02-24,1,Javen,1,8.0,8.0,Site Supervision,fad4b473-618d-43f4-8ea0-8b26d54176c2,2026-02-24T18:08:00-05:00
+2026-02-24,2,Javen - RD Fetch,3,8.0,24.0,Continue Framing and begun sheathing,c00ce379-7f72-4896-acb8-4382970ddb2a,2026-02-24T18:17:00-05:00
+2026-02-24,3,Javen,1,8.0,8.0,Carpenter - Begin box out of columns,490030ff-6649-428e-9f5d-fb4507dd63d8,2026-02-24T18:19:00-05:00
+2026-02-24,4,Erie Electric,1,8.0,8.0,Begin installing floor boxes,7a272700-d636-4f27-ac6d-d313e4607eb9,2026-02-24T18:20:00-05:00
+2026-02-25,1,Erie Electric,2,8.0,16.0,Installing floor boxes,b72a4caf-2968-4a31-b8ad-336c3313d240,2026-02-25T17:57:00-05:00
+2026-02-25,2,Javen,1,8.0,8.0,Carpenter performing column box out,579c2cc7-4136-4649-a737-6395ef8da27d,2026-02-25T17:56:00-05:00
+2026-02-25,3,Javen,1,8.0,8.0,Site Supervision,82ddfb9a-d9c2-49b9-80c4-9930e9f745f5,2026-02-25T17:54:00-05:00
+2026-02-26,1,Javen,1,8.0,8.0,Site Supervision,becb9e60-b358-46e6-a3da-5adf733df84b,2026-02-26T17:59:00-05:00
+2026-02-26,2,Javen,1,8.0,8.0,Carpentry and general labor,7db08e03-8af5-4482-9762-6f9fe9e92683,2026-02-26T18:01:00-05:00
+2026-02-26,3,Javen-Residential Steel,4,8.0,32.0,Delivered and erected galvanized steel for canopy. Steel installed on roof for mechanical supports,d448ba37-178e-44cd-91ba-671186b8ebd8,2026-02-26T18:04:00-05:00
+2026-02-26,4,Erie Electric,3,8.0,24.0,Continue installation of electrical floor boxes,44712b26-b1e3-4dbd-a855-9c5f17f54ab8,2026-02-26T18:05:00-05:00
+2026-02-27,1,Javen,1,8.0,8.0,Site Supervision,1414f77b-cc7b-497a-85c6-b0eabc1d3b49,2026-02-27T16:11:00-05:00
+2026-02-27,2,Javen,3,8.0,24.0,Begin Removing Roof coping cap blocking. Installed ground heater and blankets,9fe55dc1-d610-4f36-9eb5-30596fce4d4f,2026-02-27T16:16:00-05:00
+2026-02-27,3,Javen-Residential Steel,2,8.0,16.0,Installed clips and crossbars for jamb posts. Installed roof steel supports,629df653-26e7-457e-ac74-0959ee889dba,2026-02-27T16:22:00-05:00
+2026-02-27,4,Erie Electric,3,8.0,24.0,Continue working on Floor Box Installation.,21467a5a-bc94-47e8-9ca9-07a0fc28fb54,2026-02-27T16:47:00-05:00
+2026-02-27,5,LMC,2,8.0,16.0,Repair damaged pipes caused by Javen subcontractors. Installed roof hydrant and roof vent following coordination with mechanical contractor,f1f5b7bf-ce7d-4ceb-8a9b-5bce782776a2,2026-02-27T16:51:00-05:00
+2026-03-02,1,Javen,1,8.0,8.0,Site Supervision,10de9460-f1e5-4252-b6cc-1a4bb5e32c84,2026-03-02T16:21:00-05:00
+2026-03-02,2,Javen-Residential Steel,2,8.0,16.0,Continued work on roof steel supports. Found RTU roof curb installed in wrong location. McGrain Mechanical contacted and emailed photos,950cde7b-182b-43a8-bf44-8dcac37e3aeb,2026-03-02T16:24:00-05:00
+2026-03-02,3,Javen,2,8.0,16.0,Continue demolition on existing west parapet.,11cf21fd-ab13-44a5-852a-fc4183b329de,2026-03-02T16:25:00-05:00
+2026-03-02,4,Erie Electric,2,8.0,16.0,Finished last electrical box installation. Furnished and installed clean stone and sand to assist Javen by alleviating the risk of damaging conduits during building pad restoration and tamping in preparation for slab pour.,17fb6a3f-95ed-4f7b-83f3-61015e45b817,2026-03-02T16:37:00-05:00
+2026-03-03,1,Javen,1,8.0,8.0,Site Supervision,c390abe2-0ea8-4785-92e1-067ba1072492,2026-03-03T17:22:00-05:00
+2026-03-03,2,Javen,2,8.0,16.0,Concrete finishing with laborer,91cb5395-fe06-4f28-8e0b-876cd3376678,2026-03-03T17:24:00-05:00
+2026-03-03,3,Javen - RD Fetch,2,8.0,16.0,Continue CFMF framing on west and south sides,a7514931-fe9c-4e03-8e7a-848387e511a0,2026-03-03T17:26:00-05:00
+2026-03-03,4,Erie Electric,1,4.0,4.0,Walk thru Library in preparation of temporary electric to storage Verdi's. Discussed using power from roof floodlight.,d42ccf34-3ef4-4696-84e0-5f6c756e6ee4,2026-03-03T17:29:00-05:00
+2026-03-04,1,Javen,1,8.0,8.0,Site Supervision,5e16e649-6089-4f17-88c4-ef5d9384cb8c,2026-03-04T16:02:00-05:00
+2026-03-04,2,Javen,2,8.0,16.0,Remove heat blankets and heating coils. Prepare site for re-grading,b4f87ee7-8c34-4cd4-85ab-bea2aa1ca5ab,2026-03-04T16:05:00-05:00
+2026-03-04,3,Javen-Residential Steel,2,8.0,16.0,Final welds on canopy steel,83297873-5ec1-447f-9bba-e9944ff028a6,2026-03-04T16:07:00-05:00
+2026-03-04,4,Javen - RD Fetch,2,8.0,16.0,Continue framing on south side,87d27c8e-e7da-41df-bbc8-19c519602078,2026-03-04T16:08:00-05:00
+2026-03-04,5,Erie Electric,1,8.0,8.0,Running conduit within ceiling of existing building,50be6bb6-6a09-4e38-be88-7e1e3ca073eb,2026-03-04T16:09:00-05:00
+2026-03-04,6,McGrain Mechanical,2,1.5,3.0,Moved roof curb that was inadvertently placed in wrong location,46a94db3-7f3b-40c2-a058-4d3c8dc367d7,2026-03-04T16:11:00-05:00
+2026-03-05,1,Javen,1,8.0,8.0,Site Supervision,177700f4-fa3a-4ff2-97ba-9e4ff336b128,2026-03-05T16:34:00-05:00
+2026-03-05,2,Javen,2,8.0,16.0,Carpenter and Laborer general maintenance in preparation for slab framing and pour,c0f24bd3-0209-4e3f-83fe-132d678f6c86,2026-03-05T16:35:00-05:00
+2026-03-05,3,Javen - RD Fetch,3,8.0,24.0,Continue framing south side,c06d821c-5ea6-429d-90dd-d5f249929033,2026-03-05T16:37:00-05:00
+2026-03-05,4,Erie Electric,1,4.0,4.0,Final run of wire for temporary electric to feed the storage units in 3 Weeks.,b0e1b289-a553-46e5-8d5d-593471166fa9,2026-03-05T16:38:00-05:00
+2026-03-06,1,Javen,1,8.0,8.0,Site Supervision,68bd13a8-d061-4266-b8e9-96eb02c3445d,2026-03-08T17:09:00-04:00
+2026-03-06,2,Javen-Residential Steel,4,8.0,32.0,Finish welding and installing final roof structural framing.,29047c12-bf60-49fa-9f74-cc72a77a423d,2026-03-08T17:12:00-04:00
+2026-03-06,3,Javen - RD Fetch,2,8.0,16.0,Sheathing and installing framing clips along south and east end of addition,1c248a94-72f8-48c2-a256-7fd21ba4bf39,2026-03-08T17:16:00-04:00
+2026-03-06,4,Javen - RMG,1,4.0,4.0,Mobilized equipment on site and accepted delivery of roofing materials,ed181f78-9c21-4e22-b871-4ebf958da104,2026-03-08T17:17:00-04:00
+2026-03-06,5,Erie Electric,2,6.0,12.0,Install temp lighting and finish conduit run within existing building,a95173fd-06ed-452f-b380-3ba85913848c,2026-03-08T17:19:00-04:00
+2026-03-06,6,McGrain Mechanical,3,8.0,24.0,Started installing hangers and fin tube throughout new addition .,3b066cd2-6735-42c4-9ec3-cc2b3b83bb39,2026-03-08T17:22:00-04:00
+2026-03-09,1,Javen,1,8.0,8.0,Site Supervision,440f23da-9c6c-4ec3-b992-4b4ab243171d,2026-03-10T10:06:00-04:00
+2026-03-09,2,Javen - RD Fetch,2,4.0,8.0,Continue sheathing as far as they can go.,5cf3b2b0-3c96-47c8-86ae-206c8078b1ac,2026-03-10T10:08:00-04:00
+2026-03-09,3,Javen - RMG,10,10.0,100.0,"Install roof, insulation, membrane",e60356b3-ac67-4b21-b2f8-ed6e3f66dfee,2026-03-10T10:18:00-04:00
+2026-03-10,1,Javen,1,8.0,8.0,Site Supervision,aff47712-9d29-4f1a-9c12-1710c37ea83b,2026-03-10T19:13:00-04:00
+2026-03-10,2,Javen,2,8.0,16.0,Demo cornice at north end per ASI,9e0a3022-e44f-494f-b9be-41363e6b32fd,2026-03-10T19:16:00-04:00
+2026-03-10,3,Javen - Newfane,4,8.0,32.0,Regrade site,8e898519-aee6-4c30-b12a-f262bd6b1ea5,2026-03-10T19:20:00-04:00
+2026-03-10,4,Javen - NRenergy,2,8.0,16.0,Begin insulation install.,651f182f-9f31-44d2-9cd7-1b2872a509d9,2026-03-10T19:23:00-04:00
+2026-03-10,5,Javen - RMG,8,8.0,64.0,Continue roof install,00ae7a39-76ef-4752-a081-ee43ba4a2d91,2026-03-10T19:25:00-04:00
+2026-03-11,1,Javen,2,8.0,16.0,Site Supervision. Carpenter on site to finish cornice demo and site cleanup,4d78281c-09b0-47cd-ab27-57e2ed4cb8c7,2026-03-12T01:09:00-04:00
+2026-03-11,2,LMC,2,8.0,16.0,Boxed out plumbing and capped pipes in anticipation of slab pour. COR work: Recommended Camera inspection of all plumbing lines prior to slab pour was performed after approval from owner.,4248b793-7115-46f9-b3f2-05a9bd4597ba,2026-03-12T01:13:00-04:00

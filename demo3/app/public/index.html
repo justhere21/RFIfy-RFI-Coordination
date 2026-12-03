@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RFI Triage &amp; Status Tracker</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main id="landing" class="landing" hidden>
+    <div class="landing-card">
+      <span class="logo logo-lg" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4"></path><rect x="4" y="3" width="16" height="18" rx="2"></rect></svg></span>
+      <h1>RFI Triage &amp; Status Tracker</h1>
+      <p class="muted">Review incoming RFIs, check the AI's findings against field evidence, and route each request to the right party.</p>
+      <form id="landing-form" class="landing-form">
+        <label class="lbl">Choose your role<select class="fld" id="landing-role"></select></label>
+        <button type="submit" class="btn btn-primary">Continue</button>
+      </form>
+      <p class="info landing-note">The AI flags potential conflicts and suggests next steps. Nothing is approved, rejected or routed until you act.</p>
+    </div>
+  </main>
+
+  <div id="app-shell" hidden>
+  <header class="top">
+    <div class="row top-row">
+      <div class="row brand">
+        <span class="logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l2 2 4-4"></path><rect x="4" y="3" width="16" height="18" rx="2"></rect></svg>
+        </span>
+        <h1>RFI Triage &amp; Status Tracker</h1>
+      </div>
+      <div class="row top-actions">
+        <label class="btn btn-sm btn-outline upload-btn">
+          Upload RFIs (JSON)
+          <input type="file" id="upload" class="sr" accept=".json,application/json" multiple>
+        </label>
+        <a href="/evaluation" target="_blank" rel="noopener" class="small-link">Evaluation report</a>
+        <span class="role-chip"><span class="muted">Role</span> <strong id="role-label"></strong></span>
+        <button type="button" class="btn-link" id="switch-role">Switch role</button>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="RFI views" id="tabs"></nav>
+  </header>
+
+  <div class="filters" role="search">
+    <label class="search">
+      <span class="sr">Search RFIs</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+      <input class="fld" type="search" id="q" placeholder="Search RFI number, title or subcontractor">
+    </label>
+    <label class="filt">Assignee <select class="fld" id="f-assignee"><option value="all">All assignees</option></select></label>
+    <label class="filt">Submitted
+      <select class="fld" id="f-range">
+        <option value="any">Any date</option>
+        <option value="7">Last 7 days</option>
+        <option value="30">Last 30 days</option>
+      </select>
+    </label>
+    <button type="button" class="conf-toggle" id="conf-toggle" aria-pressed="false">Conflict flagged</button>
+  </div>
+
+  <p id="notice" class="notice" role="status" hidden></p>
+
+  <main class="cols">
+    <section class="col-list" aria-labelledby="list-h">
+      <h2 class="col-title" id="list-h">RFIs</h2>
+      <div id="list"><div class="empty">Loading…</div></div>
+    </section>
+    <section class="col-center stack" id="center" aria-label="RFI details"></section>
+    <section class="col-right stack" id="right" aria-label="AI review and your decision"></section>
+  </main>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

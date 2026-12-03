@@ -1,0 +1,20 @@
+{
+  "rfis": [
+    {
+      "RFI_ID": "RFI-T08",
+      "Title": "North-End Cornice Removal and Replacement",
+      "Subcontractor": "Javen",
+      "Assigned_Reviewer": "Passero Architect",
+      "Date_Sent": "2026-03-09",
+      "Daily_Log_File": "2026-02-11",
+      "Schedule_Delay_Days": 0,
+      "Daily_Overhead_Cost": "$1,200.00",
+      "Direct_Fix_Cost": "$6,800.00",
+      "Total_Delay_Cost": "$6,800.00",
+      "Simple_Problem": "The drawings call for repairing and keeping the existing fiberglass cornice at the north end. Following the discussion at the 2/11 PM meeting, we propose removing the north-end cornice completely and replacing it with a new profile instead. Please confirm before we proceed.",
+      "Linked_Log_Refs": [
+        "bc1396a1-ccdb4947-9630-0c8674f8f95a"
+      ]
+    }
+  ]
+}

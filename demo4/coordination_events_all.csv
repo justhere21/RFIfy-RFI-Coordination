@@ -1,0 +1,26 @@
+event_id,topic,event_date,source_record_type,reference_number,summary,related_event_id,days_since_related,rfi_status
+EV-01,expansion_joint,2026-02-03,work_log,46e91ede-d04f-4130-b137-7611cb4c62cf,Verify existing roof assembly for expansion joint detail,,,no RFI record provided
+EV-02,expansion_joint,2026-02-11,note,bc1396a1-ccdb4947-9630-0c8674f8f95a,PM meeting discussion on fiberglass cornice and expansion joint,EV-01,8,no RFI record provided
+EV-03,utility_pole_disconnect,2026-02-10,work_log,e724cbe8-615c-4015-a5b8-f2156cd264bb,Verizon on site; crew expected within one week,,,no RFI record provided
+EV-04,utility_pole_disconnect,2026-02-19,note,5571db2c-f21f4d5e-8af5-5f926d099d4b,Waited on Spectrum; crew not on site at 5:30 pm,EV-03,9,no RFI record provided
+EV-05,roof_penetrations,2026-02-11,work_log,2dab40bb-6c28-438a-b0bf-2a4b0ecd1a99,LMC roof penetrations for roof drains,,,no RFI record provided
+EV-06,roof_penetrations,2026-02-12,work_log,d54e1722-fd65-4c3e-84d4-42baea89dc0b,McGrain mechanical roof penetrations and curbs,EV-05,1,no RFI record provided
+EV-07,broken_pipe,2026-02-18,work_log,2822b60a-ab65-4c78-ae4b-f4493187ff67,"Identified broken pipe to CM, said to be discovered 2/11/2026",,,no RFI record provided
+EV-08,steel_deck_schedule,2026-02-04,work_log,7b081ed0-bdbd-4408-9eb9-bbdb1013ed97,Steel deck and frames delivered two days early,,,no RFI record provided
+EV-09,steel_deck_schedule,2026-02-05,work_log,73479424-7659-4da2-b02d-01a274620db6,Began steel decking 2 days ahead of schedule,EV-08,1,no RFI record provided
+EV-10,utility_pole_disconnect,2026-02-20,work_log,7e7c079a-5efc-46bf-b637-17084c077c9d,Verizon crew on site to remove National Grid pole blocking new parking lot entrance,EV-04,1,no RFI record provided
+EV-11,rfi_27_28_32,2026-02-25,note,81402347-4849-46af-869d-d36cb37a0d32,"Passero and RMG Roofing on site to review existing conditions tied to resolution of RFIs 27, 28 and 32",,,"RFI numbers 27, 28, 32 named in log; RFI records not provided"
+EV-12,cornice,2026-03-02,note,752fce55-4ac7-4714-921a-fdf306b0510b,Photos of debris left after Javen's cornice demolition ('3 months ago' per note),EV-02,19,no RFI record provided
+EV-13,cornice,2026-03-10,work_log,9e0a3022-e44f-494f-b9be-41363e6b32fd,Demo cornice at north end per ASI,EV-12,8,ASI named in log; ASI record not provided
+EV-14,cornice,2026-03-11,work_log,4d78281c-09b0-47cd-ab27-57e2ed4cb8c7,Carpenter on site to finish cornice demo and site cleanup,EV-13,1,no RFI record provided
+EV-15,rtu_curb_location,2026-03-02,work_log,950cde7b-182b-43a8-bf44-8dcac37e3aeb,Found RTU roof curb installed in wrong location; McGrain contacted and emailed photos,EV-06,18,no RFI record provided
+EV-16,rtu_curb_location,2026-03-04,work_log,46a94db3-7f3b-40c2-a058-4d3c8dc367d7,McGrain moved roof curb inadvertently placed in wrong location,EV-15,2,no RFI record provided
+EV-17,plumbing_cor,2026-03-11,work_log,4248b793-7115-46f9-b3f2-05a9bd4597ba,"COR work: camera inspection of all plumbing lines before slab pour, after owner approval (log does not say it is the same pipe as the earlier break)",EV-23,12,COR named in log; COR record not provided
+EV-18,steel_alignment,2026-03-03,note,1d9a03e5-7c8d-4199-a880-c279e177ebcc,Email to Javen about concern that steel installation is somewhat askew,,,no RFI record provided
+EV-19,temp_electric_storage,2026-03-03,work_log,d42ccf34-3ef4-4696-84e0-5f6c756e6ee4,Walk-through to plan temporary electric to storage units; discussed power from roof floodlight,,,no RFI record provided
+EV-20,temp_electric_storage,2026-03-05,work_log,b0e1b289-a553-46e5-8d5d-593471166fa9,Final wire run for temporary electric to feed storage units in 3 weeks,EV-19,2,no RFI record provided
+EV-21,site_condition_note,2026-03-09,note,757b5e49-699b-44d0-ba72-11317f162fd2,"For-the-record note: Javen's subs removed fencing, caused ruts, removed catch basin safety barrel",,,no RFI record provided
+EV-22,broken_pipe,2026-02-27,work_log,f1f5b7bf-ce7d-4ceb-8a9b-5bce782776a2,LMC repairing damaged pipes caused by Javen subcontractors,EV-07,9,no RFI record provided
+EV-23,broken_pipe,2026-02-27,note,44b35240-c019-4962-b291-c99d64f29500,Signed T&M ticket for LMC to repair broken pipes caused by Javen subcontractors,EV-22,0,T&M ticket named in log; ticket not provided
+EV-24,roof_mechanical_supports,2026-02-26,work_log,d448ba37-178e-44cd-91ba-671186b8ebd8,Steel installed on roof for mechanical supports,,,no RFI record provided
+EV-25,roof_mechanical_supports,2026-02-27,note,44b35240-c019-4962-b291-c99d64f29500,Looked into roof discussion regarding mechanical rail installation,EV-24,1,no RFI record provided

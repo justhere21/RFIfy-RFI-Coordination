@@ -1,0 +1,68 @@
+{
+  "project_id": "san-bruno-rac",
+  "dataset_kind": "selected_public_report_summaries",
+  "source_id": "rac-update-2023-03",
+  "note": "Four purposively selected summaries, not a complete RFI dataset. Text is paraphrased. Suffixes do not establish clarification cycles. All original thread fields below are unavailable.",
+  "cases": [
+    {
+      "case_id": "rac-wall-revisions",
+      "reported_rfi_ids": ["245", "245.1", "245.2"],
+      "pdf_pages": [24, 25],
+      "issue_summary": "First-floor restroom and locker-room wall revisions to accommodate plumbing.",
+      "reported_solution_summary": "Replace affected CMU walls with stud walls and concrete curbs.",
+      "provenance": "observed_public_summary",
+      "question_text": null,
+      "messages": null,
+      "sent_at": null,
+      "answered_at": null,
+      "clarification_cycles": null,
+      "drawing_refs": null,
+      "spec_refs": null
+    },
+    {
+      "case_id": "rac-water-coolers",
+      "reported_rfi_ids": ["45", "45.1"],
+      "pdf_pages": [24],
+      "issue_summary": "Electric water-cooler revisions, categorized in the report as constructability.",
+      "reported_solution_summary": null,
+      "provenance": "observed_public_summary",
+      "question_text": null,
+      "messages": null,
+      "sent_at": null,
+      "answered_at": null,
+      "clarification_cycles": null,
+      "drawing_refs": null,
+      "spec_refs": null
+    },
+    {
+      "case_id": "rac-floor-drain-slope",
+      "reported_rfi_ids": ["146"],
+      "pdf_pages": [24],
+      "issue_summary": "Epoxy flooring slope to drains, categorized as public safety and maintainability.",
+      "reported_solution_summary": null,
+      "provenance": "observed_public_summary",
+      "question_text": null,
+      "messages": null,
+      "sent_at": null,
+      "answered_at": null,
+      "clarification_cycles": null,
+      "drawing_refs": null,
+      "spec_refs": null
+    },
+    {
+      "case_id": "rac-grid-drain-conflict",
+      "reported_rfi_ids": ["273.1"],
+      "pdf_pages": [24],
+      "issue_summary": "Drain conflict at grid lines A and 1, categorized as constructability.",
+      "reported_solution_summary": null,
+      "provenance": "observed_public_summary",
+      "question_text": null,
+      "messages": null,
+      "sent_at": null,
+      "answered_at": null,
+      "clarification_cycles": null,
+      "drawing_refs": null,
+      "spec_refs": null
+    }
+  ]
+}

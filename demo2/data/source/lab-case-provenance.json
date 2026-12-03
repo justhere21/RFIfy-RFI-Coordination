@@ -1,0 +1,180 @@
+{
+  "dataset_id": "demo2-lab-selected-tc-v1",
+  "input_revision": "peer-context-2026-10-22",
+  "source": "User-selected Lab case identities and display titles, with expanded team-supplied descriptions from peer_agencies",
+  "description_source": {
+    "file": "demo2/data/peer_agencies",
+    "commit": "3b393643ee7e5ad1ad8b838c26673e5259a9a2ce",
+    "sha256": "eed9fab0d437e988d4a0dd22ef164a27b8b257d3089eca7d2c820439c32c6d02",
+    "field_mapping": {
+      "id": "rfi.rfi_id",
+      "project": "rfi.project_id",
+      "description": "rfi.description"
+    },
+    "title_treatment": "Retain the selected Lab display title; preserve the source topic in this provenance record.",
+    "excluded_answer_fields": [
+      "assignee",
+      "status",
+      "conflict"
+    ]
+  },
+  "limitations": [
+    "Agency names, project names and TC IDs do not establish verified public RFI provenance.",
+    "Expanded compliance, discrepancy and schedule statements are team-supplied scenario claims; no linked original plans, rules, calculations or public record pages are supplied.",
+    "No dates, submitters, daily reports or human approval history are supplied or invented.",
+    "No status, reviewer or conflict answer is copied to the model input. The separate answer key is unchanged.",
+    "This revision changes the input content; earlier outputs must remain associated with their original input hashes."
+  ],
+  "cases": [
+    {
+      "rfi_id": "TC-01",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "Window updates",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/0",
+        "source_id": "TC-01",
+        "source_project": "P.S. 80 - QUEENS",
+        "source_agency": "NYC SCA",
+        "source_topic": "WINDOWS"
+      }
+    },
+    {
+      "rfi_id": "TC-02",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "Playground upgrade",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/1",
+        "source_id": "TC-02",
+        "source_project": "PORT RICHMOND SCHOOL",
+        "source_agency": "NYC SCA",
+        "source_topic": "PLAYGROUND"
+      }
+    },
+    {
+      "rfi_id": "TC-03",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "Security and electrical upgrade",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/2",
+        "source_id": "TC-03",
+        "source_project": "P.S. 56 - STATEN ISLAND",
+        "source_agency": "NYC SCA",
+        "source_topic": "ELECTRICAL"
+      }
+    },
+    {
+      "rfi_id": "TC-04",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "Building a new house",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/3",
+        "source_id": "TC-04",
+        "source_project": "Seattle Permit Log",
+        "source_agency": "Seattle SDCI",
+        "source_topic": "Addressing"
+      }
+    },
+    {
+      "rfi_id": "TC-05",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "Water drainage check",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/4",
+        "source_id": "TC-05",
+        "source_project": "Seattle Permit Log",
+        "source_agency": "Seattle SDCI",
+        "source_topic": "Drainage"
+      }
+    },
+    {
+      "rfi_id": "TC-06",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "Building structural support",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/5",
+        "source_id": "TC-06",
+        "source_project": "J.H.S. 50 - BROOKLYN",
+        "source_agency": "NYC SCA",
+        "source_topic": "Structural"
+      }
+    },
+    {
+      "rfi_id": "TC-07",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "Parapet wall repairs",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/6",
+        "source_id": "TC-07",
+        "source_project": "P.S. 96 - BRONX",
+        "source_agency": "NYC SCA",
+        "source_topic": "Exterior"
+      }
+    },
+    {
+      "rfi_id": "TC-08",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "Energy and AC check",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/7",
+        "source_id": "TC-08",
+        "source_project": "Seattle Permit Log",
+        "source_agency": "Seattle SDCI",
+        "source_topic": "Energy/Mechanical"
+      }
+    },
+    {
+      "rfi_id": "TC-09",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "House structure plan check",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/8",
+        "source_id": "TC-09",
+        "source_project": "Seattle Permit Log",
+        "source_agency": "Seattle SDCI",
+        "source_topic": "Structural"
+      }
+    },
+    {
+      "rfi_id": "TC-10",
+      "selection_source": "User-supplied Lab Worksheet case table",
+      "input_title": "City zoning height check",
+      "input_detail_level": "team_supplied_expanded_description",
+      "verified_public_record": false,
+      "additional_description_source": {
+        "file": "demo2/data/peer_agencies",
+        "source_pointer": "/9",
+        "source_id": "TC-10",
+        "source_project": "Seattle Permit Log",
+        "source_agency": "Seattle SDCI",
+        "source_topic": "Zoning"
+      }
+    }
+  ]
+}

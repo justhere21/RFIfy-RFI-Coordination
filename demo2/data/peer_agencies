@@ -1,0 +1,102 @@
+[
+  {
+    "id": "TC-01",
+    "source": "NYC SCA",
+    "project": "P.S. 80 - QUEENS",
+    "topic": "WINDOWS",
+    "description": "Window replacement updates. The window size and plan match the architect's drawings correctly with no problems.",
+    "assignee": "Lead Architect",
+    "status": "Design",
+    "conflict": "None"
+  },
+  {
+    "id": "TC-02",
+    "source": "NYC SCA",
+    "project": "PORT RICHMOND SCHOOL",
+    "topic": "PLAYGROUND",
+    "description": "Playground upgrade project. The contractor added extra asphalt paving outside the agreed work boundary area.",
+    "assignee": "Civil Engineer",
+    "status": "Scope",
+    "conflict": "Scope Variance"
+  },
+  {
+    "id": "TC-03",
+    "source": "NYC SCA",
+    "project": "P.S. 56 - STATEN ISLAND",
+    "topic": "ELECTRICAL",
+    "description": "Security and electrical upgrade. The new electrical box blocks the hallway fire safety clearance rule.",
+    "assignee": "Electrical Engineer",
+    "status": "Design",
+    "conflict": "Safety Rule Issue"
+  },
+  {
+    "id": "TC-04",
+    "source": "Seattle SDCI",
+    "project": "Seattle Permit Log",
+    "topic": "Addressing",
+    "description": "Building a new single-family house with a garage. All site rules and zoning requirements are fully met.",
+    "assignee": "Design Coordinator",
+    "status": "Approved",
+    "conflict": "None"
+  },
+  {
+    "id": "TC-05",
+    "source": "Seattle SDCI",
+    "project": "Seattle Permit Log",
+    "topic": "Drainage",
+    "description": "Water drain check for the house. The proposed yard heigh is three feet higher than the maximum allowed limit.",
+    "assignee": "Civil Engineer",
+    "status": "Corrections Required",
+    "conflict": "Height Mismatch"
+  },
+  {
+    "id": "TC-06",
+    "source": "NYC SCA",
+    "project": "J.H.S. 50 - BROOKLYN",
+    "topic": "Structural",
+    "description": "Building structural support elements. The steel beam spacing does not match the foundation load calculations.",
+    "assignee": "Structural Engineer",
+    "status": "Design",
+    "conflict": "Structural Mismatch"
+  },
+  {
+    "id": "TC-07",
+    "source": "NYC SCA",
+    "project": "P.S. 96 - BRONX",
+    "topic": "Exterior",
+    "description": "Parapet wall repairs and exterior work. The contractor's work schedule finishes four weeks after the school reopens.",
+    "assignee": "General Contractor",
+    "status": "Design",
+    "conflict": "Schedule Delay"
+  },
+  {
+    "id": "TC-08",
+    "source": "Seattle SDCI",
+    "project": "Seattle Permit Log",
+    "topic": "Energy/Mechanical",
+    "description": "Energy and AC check for the permit. The air duct layout conflicts with the ceiling clearance space rules.",
+    "assignee": "Mechanical Engineer",
+    "status": "Corrections Required",
+    "conflict": "HVAC Mismatch"
+  },
+  {
+    "id": "TC-09",
+    "source": "Seattle SDCI",
+    "project": "Seattle Permit Log",
+    "topic": "Structural",
+    "description": "House structure plan check. The shear wall placemet fails the weight and wind load calculation rules.",
+    "assignee": "Structural Engineer",
+    "status": "Corrections Required",
+    "conflict": "Structural Mismatch"
+  },
+  {
+    "id": "TC-10",
+    "source": "Seattle SDCI",
+    "project": "Seattle Permit Log",
+    "topic": "Zoning",
+    "description": "City zoning height check. The highest point of the roof goes over the neighborhood height limit.",
+    "assignee": "Zoning Specialist",
+    "status": "Corrections Required",
+    "conflict": "Height Mismatch"
+  }
+]

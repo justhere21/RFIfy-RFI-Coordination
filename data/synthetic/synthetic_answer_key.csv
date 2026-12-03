@@ -1,0 +1,9 @@
+item_id,true_flags,true_related_item_ids,true_needs_response,true_respond_from,true_contract_risk,notes
+EMAIL-001,missing_location,,no,Cascade Mechanical,Low,Location left out on purpose. Everything else present.
+EMAIL-002,missing_attachment,,no,Rainier Electric,Low,Text says see the attached photo but no file is attached.
+EMAIL-003,missing_reference,,no,Puget Plumbing,Low,No drawing or spec number given.
+EMAIL-004,none,,yes,Architect of Record,High,Complete message. High risk: 10-week lead time and Mar 26 deadline.
+MIN-001,none,,yes,GC project manager,Low,Ownership question: nobody knows who holds the item. Complete otherwise.
+MIN-002,none,,yes,Mechanical Engineer of Record,High,"Cost and schedule impact stated (3 weeks, 4200 dollars)."
+MIN-003,duplicate,EMAIL-004,no,GC project manager,Low,"HARD case: same question as EMAIL-004 in different words, no ID cited."
+MIN-004,conflict,,yes,Mechanical Engineer of Record,Medium,Conflict is stated in the text (4 in vs 1.5 in).

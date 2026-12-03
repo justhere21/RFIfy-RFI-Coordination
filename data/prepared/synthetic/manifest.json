@@ -1,0 +1,225 @@
+{
+  "dataset_id": "synthetic-labeled-v1",
+  "provenance": "synthetic",
+  "record_count": 23,
+  "input_file": "data/prepared/synthetic/items.json",
+  "answer_key_file": "data/prepared/synthetic/answer-key.json",
+  "schema_file": "scripts/schemas/input_schema.json",
+  "schema_sha256": "c66a649a6e7c72982035854f2826a5464b4115c158baedd13528ad90c4c1501c",
+  "sources": [
+    {
+      "file": "data/synthetic/synthetic-rfis.json",
+      "sha256": "2d7a02a83341f8b63e1a7ca9a3bc704d7587716c732431cd374d1cc87b61de5a",
+      "records": 15,
+      "converted": 15,
+      "failed": 0
+    },
+    {
+      "file": "data/synthetic/synthetic_emails.csv",
+      "sha256": "71c83d38bc3e724c5d31d6465e5ea0a8acd6583d7687f1949bf0428206d94514",
+      "records": 4,
+      "converted": 4,
+      "failed": 0
+    },
+    {
+      "file": "data/synthetic/synthetic_minutes.csv",
+      "sha256": "2b20353968e2a7e78137e5df8a9485175f0021bfb4aa1a7f1c819b1a186b42a1",
+      "records": 4,
+      "converted": 4,
+      "failed": 0
+    }
+  ],
+  "answer_source": {
+    "file": "data/synthetic/synthetic_answer_key.csv",
+    "sha256": "41d6c02c0fa6bc8b36248a79d974f872a1985de319378955ec255694c63948d8",
+    "records": 8,
+    "converted": 8,
+    "failed": 0
+  },
+  "generation_method": "Deterministic field mapping of existing team-authored synthetic cases. No random generation or model calls.",
+  "synthetic_defaults": {},
+  "defaulted_record_count": 0,
+  "legacy_default_policy": {
+    "submitted_date": "2026-03-01",
+    "submitted_by": "Synthetic submitter (unspecified)",
+    "discipline": ""
+  },
+  "date_default_reason": "Only legacy RFI sources missing a date use fixed arbitrary fixture date 2026-03-01 to satisfy the schema. Normalized sources preserve their supplied required metadata. Consult per-record synthetic_defaults for actual application; no fixture date is an observed event or timeline.",
+  "records": [
+    {
+      "item_id": "RFI-001",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 1,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": "PRFI-05 conflict pattern"
+    },
+    {
+      "item_id": "RFI-002",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 2,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": "PRFI-07 related-record pattern"
+    },
+    {
+      "item_id": "RFI-003",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 3,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-004",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 4,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-005",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 5,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-006",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 6,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-007",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 7,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-008",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 8,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-009",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 9,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-010",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 10,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-011",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 11,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-012",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 12,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-013",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 13,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-014",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 14,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "RFI-015",
+      "source_file": "data/synthetic/synthetic-rfis.json",
+      "source_record": 15,
+      "source_format": "normalized",
+      "synthetic_defaults": {},
+      "source_title": null,
+      "modeled_on": null
+    },
+    {
+      "item_id": "EMAIL-001",
+      "source_file": "data/synthetic/synthetic_emails.csv",
+      "source_record": 1
+    },
+    {
+      "item_id": "EMAIL-002",
+      "source_file": "data/synthetic/synthetic_emails.csv",
+      "source_record": 2
+    },
+    {
+      "item_id": "EMAIL-003",
+      "source_file": "data/synthetic/synthetic_emails.csv",
+      "source_record": 3
+    },
+    {
+      "item_id": "EMAIL-004",
+      "source_file": "data/synthetic/synthetic_emails.csv",
+      "source_record": 4
+    },
+    {
+      "item_id": "MIN-001",
+      "source_file": "data/synthetic/synthetic_minutes.csv",
+      "source_record": 1
+    },
+    {
+      "item_id": "MIN-002",
+      "source_file": "data/synthetic/synthetic_minutes.csv",
+      "source_record": 2
+    },
+    {
+      "item_id": "MIN-003",
+      "source_file": "data/synthetic/synthetic_minutes.csv",
+      "source_record": 3
+    },
+    {
+      "item_id": "MIN-004",
+      "source_file": "data/synthetic/synthetic_minutes.csv",
+      "source_record": 4
+    }
+  ]
+}

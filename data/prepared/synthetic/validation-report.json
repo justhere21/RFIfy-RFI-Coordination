@@ -1,0 +1,96 @@
+{
+  "valid": true,
+  "counts": {
+    "input_records": 23,
+    "answer_records": 23,
+    "failed_source_records": 0
+  },
+  "sources": [
+    {
+      "file": "data/synthetic/synthetic-rfis.json",
+      "sha256": "2d7a02a83341f8b63e1a7ca9a3bc704d7587716c732431cd374d1cc87b61de5a",
+      "records": 15,
+      "converted": 15,
+      "failed": 0
+    },
+    {
+      "file": "data/synthetic/synthetic_emails.csv",
+      "sha256": "71c83d38bc3e724c5d31d6465e5ea0a8acd6583d7687f1949bf0428206d94514",
+      "records": 4,
+      "converted": 4,
+      "failed": 0
+    },
+    {
+      "file": "data/synthetic/synthetic_minutes.csv",
+      "sha256": "2b20353968e2a7e78137e5df8a9485175f0021bfb4aa1a7f1c819b1a186b42a1",
+      "records": 4,
+      "converted": 4,
+      "failed": 0
+    }
+  ],
+  "answer_source": {
+    "file": "data/synthetic/synthetic_answer_key.csv",
+    "sha256": "41d6c02c0fa6bc8b36248a79d974f872a1985de319378955ec255694c63948d8",
+    "records": 8,
+    "converted": 8,
+    "failed": 0
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "code": "preserved_missing_fields",
+      "item_id": "RFI-003",
+      "fields": [
+        "location"
+      ]
+    },
+    {
+      "code": "preserved_missing_fields",
+      "item_id": "EMAIL-001",
+      "fields": [
+        "location"
+      ]
+    },
+    {
+      "code": "needs_response_definition_review",
+      "item_id": "EMAIL-001",
+      "message": "Source answer says no, but the message asks for confirmation. Agree on the response-need definition before scoring; source answer retained."
+    },
+    {
+      "code": "needs_response_definition_review",
+      "item_id": "EMAIL-002",
+      "message": "Source answer says no, but the message asks for confirmation. Agree on the response-need definition before scoring; source answer retained."
+    },
+    {
+      "code": "needs_response_definition_review",
+      "item_id": "EMAIL-003",
+      "message": "Source answer says no, but the message asks for confirmation. Agree on the response-need definition before scoring; source answer retained."
+    },
+    {
+      "code": "needs_response_definition_review",
+      "item_id": "MIN-003",
+      "message": "Source answer says no, but the message asks for confirmation. Agree on the response-need definition before scoring; source answer retained."
+    },
+    {
+      "code": "answer_only_relationship",
+      "item_id": "MIN-003",
+      "message": "Source answer identifies EMAIL-004; retained only in the answer key, not added to model input."
+    },
+    {
+      "code": "synthetic_metadata",
+      "message": "Supplied dates, submitters, disciplines, and other metadata belong to team-authored synthetic scenarios; they do not establish observed project events or chronology."
+    },
+    {
+      "code": "synthetic_attachments",
+      "message": "Attachment names are simulated declarations, not verified on-disk documents. No source content or document-access claim is generated."
+    },
+    {
+      "code": "output_contract_review",
+      "message": "RFI quality labels are separate evaluation targets described in evaluation-design.md. Agree on a vocabulary and any external evaluator mapping before scoring. Routing readiness/recommended_action is an evaluation concept, not a source fact; do not infer unrelated response or risk answers from these labels."
+    },
+    {
+      "code": "risk_and_respondent_review",
+      "message": "Source answers use schedule/coordination risk and sometimes the submitter as respondent. Agree on the contract-risk and respondent definitions before scoring."
+    }
+  ]
+}

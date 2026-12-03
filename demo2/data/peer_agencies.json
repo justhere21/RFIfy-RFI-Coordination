@@ -1,0 +1,47 @@
+[
+  {
+    "id": "D023810",
+    "project": "P.S. 80 - QUEENS",
+    "topic": "WINDOWS",
+    "description": "EXT. WORK window updates",
+    "assignee": "Lead Architect",
+    "status": "Design",
+    "conflict": "None"
+  },
+  {
+    "id": "D023703",
+    "project": "THE PORT RICHMOND SCHOOL",
+    "topic": "PLAYGROUND",
+    "description": "RESO A PLAYGROUND UPGRADE",
+    "assignee": "Civil Engineer",
+    "status": "Scope",
+    "conflict": "Scope Variance"
+  },
+  {
+    "id": "D024045",
+    "project": "P.S. 56 - STATEN ISLAND",
+    "topic": "ELECTRICAL",
+    "description": "IPDVS UPGRADES",
+    "assignee": "Electrical Engineer",
+    "status": "Design",
+    "conflict": "Safety Rule Issue"
+  },
+  {
+    "id": "6361129-CN",
+    "project": "Seattle Permit Log",
+    "topic": "Addressing",
+    "description": "Establish use as and construct a single-family residence with attached garage.",
+    "assignee": "Design Coordinator",
+    "status": "Approved",
+    "conflict": "None"
+  },
+  {
+    "id": "6361129-CN",
+    "project": "Seattle Permit Log",
+    "topic": "Drainage",
+    "description": "Drainage review for single-family residence.",
+    "assignee": "Civil Engineer",
+    "status": "Corrections Required",
+    "conflict": "Height Mismatch"
+  }
+]
