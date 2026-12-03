@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RFIDemo3EasySchema",
+  "description": "Simple schema rules for Demo 3 linked RFI records",
+  "type": "object",
+  "properties": {
+    "RFI_ID": { "type": "string", "description": "Unique RFI number (e.g., RFI-001)" },
+    "Title": { "type": "string", "description": "Short title of the RFI topic" },
+    "Subcontractor": { "type": "string", "description": "Company that sent the RFI" },
+    "Assigned_Reviewer": { "type": "string", "description": "Who is reviewing it" },
+    "Date_Sent": { "type": "string", "format": "date", "description": "Date sent (YYYY-MM-DD)" },
+    "Date_Closed": { "type": "string", "format": "date", "description": "Date answered (YYYY-MM-DD)" },
+    "Days_To_Answer": { "type": "integer", "min": 0, "description": "How many days it took" },
+
+    "Daily_Log_File": { "type": "string", "description": "Linked daily log PDF name" },
+    "Submittal_File": { "type": "string", "description": "Linked submittal ID" },
+    "Inspection_File": { "type": "string", "description": "Linked inspection record ID" },
+    "Drawing_Page": { "type": "string", "description": "Drawing sheet reference" },
+
+    "Schedule_Delay_Days": { "type": "integer", "minimum": 0, "description": "Days project was delay" },
+    "Daily_Overhead_Cost": { "type": "string", "description": "Cost per day rate" },
+    "Direct_Fix_Cost": { "type": "string", "description": "Direct repair cost" },
+    "Total_Delay_Cost": { "type": "string", "description": "Total combined dollar impact" },
+
+    "Simple_Problem": { "type": "string", "description": "short description of the issue" },
+    "Simple_Answer": { "type": "string", "description": "short description of resolution" }
+  },
+  "required": [
+    "RFI_ID",
+    "Title",
+    "Subcontractor",
+    "Date_Sent",
+    "Date_Close",
+    "Daily_Log_File",
+    "Submittal_Files",
+    "Inspection_File",
+    "Total_Delay_Cost",
+    "Simple_Problem",
+    "Simple_Answers"
+  ]
+}

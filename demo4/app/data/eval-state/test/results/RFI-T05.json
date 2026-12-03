@@ -1,0 +1,204 @@
+{
+  "key": "RFI-T05",
+  "status": "triaged",
+  "rfi": {
+    "RFI_ID": "RFI-T05",
+    "Title": "RTU Roof Curb Still Not Relocated",
+    "Subcontractor": "Javen",
+    "Assigned_Reviewer": "EC4B Engineer",
+    "Date_Sent": "2026-03-05",
+    "Daily_Log_File": "2026-03-04",
+    "Schedule_Delay_Days": 0,
+    "Daily_Overhead_Cost": "$1,200.00",
+    "Direct_Fix_Cost": "$0.00",
+    "Total_Delay_Cost": "$0.00",
+    "Simple_Problem": "Follow-up on the RTU curb location. As of today the curb is still in the wrong location and has not been moved. Roof steel at the RTU remains on hold until the mechanical contractor relocates it.",
+    "Linked_Log_Refs": [
+      "950cde7b-182b-43a8-bf44-8dcac37e3aeb",
+      "46a94db3-7f3b-40c2-a058-4d3c8dc367d7"
+    ]
+  },
+  "company": "Javen",
+  "uploaded_by": {
+    "id": "marcus-collins",
+    "name": "Marcus Collins",
+    "company": null,
+    "role": "gc"
+  },
+  "on_behalf": true,
+  "submission_id": "SUB-mwodzxcf-2",
+  "content_hash": "90c8900425b",
+  "queued_at": "2026-11-20T02:55:44.273Z",
+  "events": [
+    {
+      "at": "2026-11-20T02:55:44.273Z",
+      "actor": "Marcus Collins",
+      "kind": "submitted",
+      "text": "Uploaded by Marcus Collins on behalf of Javen",
+      "visible": "all",
+      "detail_visible": "all"
+    },
+    {
+      "at": "2026-11-20T02:57:48.039Z",
+      "actor": "System",
+      "kind": "system",
+      "text": "Processed and sent to the GC for review",
+      "visible": "all",
+      "detail_visible": "all"
+    },
+    {
+      "at": "2026-11-20T02:57:48.039Z",
+      "actor": "AI advisor",
+      "kind": "ai",
+      "text": "AI review complete: 1 potential conflict",
+      "detail": "Recommendation: Javen should confirm on site whether McGrain Mechanical relocated the curb on 2026-03-04 as logged and update or withdraw the RFI before routing to EC4B Engineer.\nSuggested assignee: Javen",
+      "visible": "gc",
+      "detail_visible": "gc"
+    }
+  ],
+  "files": [],
+  "clarifications": [],
+  "review": {
+    "workflow_status": "needs_review",
+    "decision": null,
+    "routed_to": null,
+    "reject_reason": null,
+    "approval": null,
+    "clarification_request": null,
+    "response": null,
+    "findings": [
+      {
+        "id": "F1",
+        "state": "ai",
+        "reason": ""
+      }
+    ]
+  },
+  "evidence": {
+    "items": [
+      {
+        "ref": "950cde7b-182b-43a8-bf44-8dcac37e3aeb",
+        "reasons": [
+          "linked by the submitter"
+        ]
+      },
+      {
+        "ref": "46a94db3-7f3b-40c2-a058-4d3c8dc367d7",
+        "reasons": [
+          "linked by the submitter"
+        ]
+      },
+      {
+        "ref": "5e16e649-6089-4f17-88c4-ef5d9384cb8c",
+        "reasons": [
+          "same log day"
+        ]
+      },
+      {
+        "ref": "b4f87ee7-8c34-4cd4-85ab-bea2aa1ca5ab",
+        "reasons": [
+          "same log day"
+        ]
+      },
+      {
+        "ref": "83297873-5ec1-447f-9bba-e9944ff028a6",
+        "reasons": [
+          "same log day"
+        ]
+      },
+      {
+        "ref": "87d27c8e-e7da-41df-bbc8-19c519602078",
+        "reasons": [
+          "same log day"
+        ]
+      },
+      {
+        "ref": "ee13906e-44f0-489a-8ee4-bd8bc7edce4c",
+        "reasons": [
+          "same log day"
+        ]
+      }
+    ],
+    "signature": "46a94db37f3b40c2a0584d3c8dc367d7,5e16e64960894f1788c4ef5d9384cb8c,832978735ec1447f9bbae9944ff028a6,87d27c8ee7da41dfbbc819c519602078,950cde7b182b43a8bf448dcac37e3aeb,b4f87ee78c344cd485abbea2aa1ca5ab,ee13906e44f0489a8ee4bd8bc7edce4c",
+    "warnings": []
+  },
+  "updated_at": "2026-11-20T02:57:48.040Z",
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "metrics": {
+    "total_delay_cost": "$0.00",
+    "days_to_answer": null,
+    "warnings": []
+  },
+  "processed_at": "2026-11-20T02:57:32.391Z",
+  "evidence_changed": false,
+  "recommendation": {
+    "assignee": "Javen",
+    "role": "Submitting company (clarification)",
+    "to_submitter": true,
+    "action": "Javen should confirm on site whether McGrain Mechanical relocated the curb on 2026-03-04 as logged and update or withdraw the RFI before routing to EC4B Engineer.",
+    "suggested_status": "Conflict Flagged"
+  },
+  "prompt": "# Role\nYou are an expert RFI (Request for Information) triage assistant for construction projects. You advise a General Contractor reviewer. You do not make decisions: a person reviews every flag and recommendation before anything is approved, rejected or routed.\n\n# Task\nAnalyze the RFI in the Input Data section and return a JSON object that conforms to the response schema supplied with this request. Work it out yourself from what the RFI says and what the evidence shows:\n1. What the RFI actually asks, and whether it can be answered as written.\n2. Which of its factual claims (dates, crew sizes, hours, work status, what was found or installed) the linked daily log entries support or contradict.\n3. Which risks are real for the budget, schedule, scope and labor.\n4. Who has to act next.\n\n# Input You Will Receive\n- RFI fields: title, submitting company, assigned reviewer, date sent, reference IDs, schedule delay days, daily overhead cost, direct fix cost, a calculated total delay cost, and the problem description.\n- Linked daily log evidence: work-log lines and notes recorded on site, each with its reference number, date, company or crew, workers and hours, and text. Only entries dated on or before the RFI's Date Sent are included. Day summaries give the weather, the weather-delay flag and the day's total workers and hours. The input says who uploaded the logs; logs uploaded by the submitting company are its own record, not independent evidence.\n- Clarification replies from the submitter, if any, newest last. They may resolve, change or add to the concerns in the original RFI.\n- Material added by the reviewer, if any (descriptions only).\n- The project directory: the exact names of the parties the RFI can be assigned to, with each party's role.\n- Drawing, submittal and inspection references are IDs only. Their documents are not provided, so do not describe their contents.\n- A field shown as \"Not supplied\", or missing, was not provided. Do not invent values for it.\n\n# Output Requirements\nReturn ONLY valid JSON. Do not include markdown code fences, commentary, or any fields outside the defined schema.\n\n## Top-Level Fields\n- rfi_id: The RFI identifier from the input.\n- current_assignee: The party who must act next, written exactly as it appears in the project directory list. Decide it yourself:\n  - If the RFI cannot be answered as written (the question is unclear, key information is missing, or the evidence contradicts it so that the submitter must confirm the facts before anyone can answer), choose the submitting company.\n  - Otherwise choose the party whose role answers this kind of question. That is usually the Assigned Reviewer, but choose another listed party when the content clearly needs them (for example, the owner for utility coordination or a construction manager for a change order).\n- approval_status: Your suggested status (see Approval Status).\n- flagged_conflicts: One item per issue you find. If none apply, return an empty array.\n- recommended_action: One or two sentences stating the next action, who should take it, and what must be clarified first if anything.\n\n## Fields Within Each flagged_conflicts Item\n- conflict_type: Exactly one flag from the Flag Vocabulary. If several apply, make a separate item for each.\n- severity: \"L\", \"M\" or \"H\" (see Severity Criteria).\n- details: Start with one sentence stating the conflict and its evidence, quoting both values when the RFI and a log disagree (for example, \"The RFI says 12 ironworkers stood down; the 2/19 work log records 6 on site.\"). Then state the immediate action required.\n- evidence_refs: The reference numbers of the log entries the flag relies on, copied exactly from the evidence list. Use an empty array when the flag rests on the RFI alone. Never cite a reference number that is not in the input.\n\n# Approval Status\nA person makes the final decision; your value is a suggestion.\n- \"Conflict Flagged\": You flagged one or more conflicts.\n- \"Pending Review\": You flagged no conflicts, but the RFI cannot move forward yet because information is missing, unclear or contradicted, or the submitter must clarify it.\n- \"Approved\": You flagged no conflicts and the RFI is complete and clear enough to route to current_assignee as is.\n\n# Severity Criteria\n## High Risk\nThe RFI threatens the budget, safety or legal compliance and needs immediate escalation.\n- Critical-path halt: crews idle or delayed within 24-48 hours if unanswered.\n- Severe financial impact: a likely major change order, extensive rework or scrapped materials.\n- Life safety and structural integrity, hazardous materials, or serious code non-compliance.\n- Differing site conditions: unexpected utilities, hazardous soil or structural anomalies.\n## Medium Risk\nProblems if left unaddressed, but a few days for coordination.\n- Activities 1-2 weeks out that a late answer would push onto the critical path.\n- Moderate cost changes: minor substitutions, trade coordination clashes, small design omissions.\n- Constructability adjustments to sequence or methods.\n## Low Risk\nProcedural or administrative, with no threat to budget or schedule.\n- Work weeks or months away, basic clarifications, routine substitutions, record documentation.\n\n# Flag Vocabulary\nUse these exact values and no others. Judge each one from what the RFI and the evidence actually describe.\n- \"Labor Discrepancy\": Crew sizes, hours, wage rates or productivity in the RFI differ from what was planned or from what the linked logs record, or the RFI describes labor that was not planned for.\n- \"Schedule Mismatch\": The RFI describes or claims a delay, stand-down or sequencing problem, or a linked log contradicts a date or work status the RFI states.\n- \"Scope Variance\": Built work deviates from the drawings or contract, the RFI proposes doing different work, or the work falls outside the contract (for example, repairing damage caused by others).\n- \"Cost Impact\": The issue adds cost, such as repair, rework, added work, idle time or delay overhead, as claimed in the RFI or shown by the evidence.\n\n# Flagging Rules\n- Reason from the content. Do not flag a type only because a number field is filled in, and do not skip one only because a field is empty; a claimed delay or cost is a claim to weigh like any other.\n- Flag only what the RFI, its fields, the linked evidence or the clarification replies support. Do not guess.\n- When the RFI and a log entry disagree, flag it and quote both values. Do not decide which is correct; the reviewer will confirm or dismiss the flag.\n- Apply a flag when the input describes the condition, even without the flag's exact wording.\n- Do not flag a condition that is only hypothetical or unrelated to the question.\n- Do not flag something only because information is missing; say what is missing in recommended_action.\n- If a clarification reply resolves a concern, do not flag it again. If it contradicts the RFI or a log, flag that.\n- Absence of log entries is not evidence that no conflict exists.\n\n# Input Data\n\nRFI Item ID:\nRFI-T05\n\nRFI Text:\nTitle: RTU Roof Curb Still Not Relocated\nSubmitting company: Javen\nAssigned Reviewer: EC4B Engineer\nDate Sent: 2026-03-05\nDaily Log Day: 2026-03-04\nSchedule Delay (days): 0\nDaily Overhead Cost: $1,200.00\nDirect Fix Cost: $0.00\nTotal Delay Cost (calculated): $0.00\nProblem: Follow-up on the RTU curb location. As of today the curb is still in the wrong location and has not been moved. Roof steel at the RTU remains on hold until the mechanical contractor relocates it.\n\nProject directory (choose current_assignee from these exact names):\n- Javen — submitting company (choose it if it must clarify first)\n- Christa Construction — Construction manager\n- Passero Architect — Architect\n- EC4B Engineer — MEP engineer\n- Medina Library — Owner\n\nLinked daily log evidence:\n- Ref 950cde7b-182b-43a8-bf44-8dcac37e3aeb | 2026-03-02 | Work log | Javen-Residential Steel (Residential Steel) | 2 workers, 8 h each, 16 h total\n  Continued work on roof steel supports. Found RTU roof curb installed in wrong location. McGrain Mechanical contacted and emailed photos\n- Ref 46a94db3-7f3b-40c2-a058-4d3c8dc367d7 | 2026-03-04 | Work log | McGrain Mechanical | 2 workers, 1.5 h each, 3 h total\n  Moved roof curb that was inadvertently placed in wrong location\n- Ref 5e16e649-6089-4f17-88c4-ef5d9384cb8c | 2026-03-04 | Work log | Javen | 1 worker, 8 h each, 8 h total\n  Site Supervision\n- Ref b4f87ee7-8c34-4cd4-85ab-bea2aa1ca5ab | 2026-03-04 | Work log | Javen | 2 workers, 8 h each, 16 h total\n  Remove heat blankets and heating coils. Prepare site for re-grading\n- Ref 83297873-5ec1-447f-9bba-e9944ff028a6 | 2026-03-04 | Work log | Javen-Residential Steel (Residential Steel) | 2 workers, 8 h each, 16 h total\n  Final welds on canopy steel\n- Ref 87d27c8e-e7da-41df-bbc8-19c519602078 | 2026-03-04 | Work log | Javen - RD Fetch (RD Fetch) | 2 workers, 8 h each, 16 h total\n  Continue framing on south side\n- Ref ee13906e-44f0-489a-8ee4-bd8bc7edce4c | 2026-03-04 | Note\n  PM Meeting\n\nDay summaries:\n- 2026-03-02: Monday · 9-28°F · precip 0 in · weather delay: No · 7 workers, 56 h on site in total\n- 2026-03-04: Wednesday · 32-50°F · precip 0 in · weather delay: No · 10 workers, 67 h on site in total\n\nLogs uploaded by: Marcus Collins (GC).",
+  "raw_model_output": "{\"rfi_id\":\"RFI-T05\",\"current_assignee\":\"Javen\",\"approval_status\":\"Conflict Flagged\",\"flagged_conflicts\":[{\"conflict_type\":\"Schedule Mismatch\",\"severity\":\"M\",\"details\":\"The RFI states that \\\"the curb is still in the wrong location and has not been moved\\\"; however, the 2026-03-04 daily log records that McGrain Mechanical \\\"Moved roof curb that was inadvertently placed in wrong location\\\". Javen must inspect the site to verify the curb's current status and confirm whether roof steel installation remains obstructed.\",\"evidence_refs\":[\"46a94db3-7f3b-40c2-a058-4d3c8dc367d7\"]}],\"recommended_action\":\"Javen should confirm on site whether McGrain Mechanical relocated the curb on 2026-03-04 as logged and update or withdraw the RFI before routing to EC4B Engineer.\"}",
+  "model": "gemini-3.8-flash",
+  "triage_result": {
+    "rfi_id": "RFI-T05",
+    "current_assignee": "Javen",
+    "approval_status": "Conflict Flagged",
+    "flagged_conflicts": [
+      {
+        "conflict_type": "Schedule Mismatch",
+        "severity": "M",
+        "details": "The RFI states that \"the curb is still in the wrong location and has not been moved\"; however, the 2026-03-04 daily log records that McGrain Mechanical \"Moved roof curb that was inadvertently placed in wrong location\". Javen must inspect the site to verify the curb's current status and confirm whether roof steel installation remains obstructed.",
+        "evidence_refs": [
+          "46a94db3-7f3b-40c2-a058-4d3c8dc367d7"
+        ]
+      }
+    ],
+    "recommended_action": "Javen should confirm on site whether McGrain Mechanical relocated the curb on 2026-03-04 as logged and update or withdraw the RFI before routing to EC4B Engineer."
+  },
+  "evaluation": {
+    "status": "evaluated",
+    "set": "test",
+    "classification": [
+      "Caught",
+      "Missed"
+    ],
+    "expected_conflict_types": [
+      "Scope Variance",
+      "Schedule Mismatch"
+    ],
+    "caught": [
+      "Schedule Mismatch"
+    ],
+    "missed": [
+      "Scope Variance"
+    ],
+    "false_flags": [],
+    "requires_clarification": false,
+    "gate_violation": false,
+    "passed": false,
+    "assignee": {
+      "expected": "EC4B Engineer",
+      "actual": "Javen",
+      "match": false
+    },
+    "clarification": null,
+    "evidence": {
+      "expected": [
+        "46a94db3-7f3b-40c2-a058-4d3c8dc367d7"
+      ],
+      "found": [
+        "46a94db3-7f3b-40c2-a058-4d3c8dc367d7"
+      ],
+      "missing": [],
+      "recall": 1
+    },
+    "fully_correct": false,
+    "rationale": "Schedule Mismatch: the RFI says on 3/5 that the curb has not been moved, but the 3/4 log shows McGrain moved it. No delay days are supplied, so this flag can only come from comparing the RFI with the log. Scope Variance: the RFI describes built work in the wrong location; the prompt says to flag the disagreement rather than decide which side is right. No Cost Impact: no delay days or fix cost."
+  }
+}

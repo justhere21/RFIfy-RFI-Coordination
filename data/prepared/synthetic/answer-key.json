@@ -1,0 +1,524 @@
+[
+  {
+    "item_id": "RFI-001",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 1,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "review"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "review"
+    },
+    "notes": "Synthetic case modeled on a drawing/specification or document conflict."
+  },
+  {
+    "item_id": "RFI-002",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 2,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "RELATED_OR_DUPLICATE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "review"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "RELATED_OR_DUPLICATE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "review"
+    },
+    "notes": "Synthetic case modeled on an RFI that refers to an earlier RFI."
+  },
+  {
+    "item_id": "RFI-003",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 3,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "INCOMPLETE",
+        "MISSING_LOCATION"
+      ],
+      "recommended_action": "revise"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "INCOMPLETE",
+        "MISSING_LOCATION"
+      ],
+      "expected_route_decision": "revise"
+    },
+    "notes": "The question is understandable but does not identify where the condition occurs."
+  },
+  {
+    "item_id": "RFI-004",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 4,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "INCOMPLETE",
+        "MISSING_DRAWING_REFERENCE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "revise"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "INCOMPLETE",
+        "MISSING_DRAWING_REFERENCE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "revise"
+    },
+    "notes": "The RFI identifies a location but does not identify the affected structural drawing."
+  },
+  {
+    "item_id": "RFI-005",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 5,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "INCOMPLETE",
+        "UNCLEAR_QUESTION",
+        "MISSING_SPEC_REFERENCE"
+      ],
+      "recommended_action": "revise"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "INCOMPLETE",
+        "UNCLEAR_QUESTION",
+        "MISSING_SPEC_REFERENCE"
+      ],
+      "expected_route_decision": "revise"
+    },
+    "notes": "The question does not identify which wall or which finish requirement is unclear."
+  },
+  {
+    "item_id": "RFI-006",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 6,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "READY"
+      ],
+      "recommended_action": "route"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "READY"
+      ],
+      "expected_route_decision": "route"
+    },
+    "notes": "Clear question, location, drawing reference, specification reference, and supporting markup."
+  },
+  {
+    "item_id": "RFI-007",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 7,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "review"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "review"
+    },
+    "notes": "Coordination conflict involving mechanical and electrical requirements."
+  },
+  {
+    "item_id": "RFI-008",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 8,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "INCOMPLETE",
+        "UNCLEAR_QUESTION",
+        "MISSING_DRAWING_REFERENCE"
+      ],
+      "recommended_action": "revise"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "INCOMPLETE",
+        "UNCLEAR_QUESTION",
+        "MISSING_DRAWING_REFERENCE"
+      ],
+      "expected_route_decision": "revise"
+    },
+    "notes": "The RFI does not explain the specific conflict or identify the relevant drawing."
+  },
+  {
+    "item_id": "RFI-009",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 9,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "review"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "review"
+    },
+    "notes": "Two architectural references show different dimensions."
+  },
+  {
+    "item_id": "RFI-010",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 10,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "review"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "review"
+    },
+    "notes": "This case can serve as the prior RFI referenced by RFI-002."
+  },
+  {
+    "item_id": "RFI-011",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 11,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "INCOMPLETE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "revise"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "INCOMPLETE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "revise"
+    },
+    "notes": "A field photo or coordination sketch would be needed to understand the existing condition."
+  },
+  {
+    "item_id": "RFI-012",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 12,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "RELATED_OR_DUPLICATE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "review"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "RELATED_OR_DUPLICATE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "review"
+    },
+    "notes": "The agent should identify the related case instead of automatically declaring it an exact duplicate."
+  },
+  {
+    "item_id": "RFI-013",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 13,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "review"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "POSSIBLE_CONFLICT",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "review"
+    },
+    "notes": "Related to RFI-012, but the questions are not identical."
+  },
+  {
+    "item_id": "RFI-014",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 14,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "INCOMPLETE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "revise"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "INCOMPLETE",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "revise"
+    },
+    "notes": "The RFI references an outdated drawing version and should be checked against the current document."
+  },
+  {
+    "item_id": "RFI-015",
+    "label_set": "rfi_quality",
+    "source_file": "data/synthetic/synthetic-rfis.json",
+    "source_record": 15,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "labels": [
+        "UNCLEAR_QUESTION",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "recommended_action": "revise"
+    },
+    "original_labels": {
+      "expected_labels": [
+        "UNCLEAR_QUESTION",
+        "NEEDS_HUMAN_REVIEW"
+      ],
+      "expected_route_decision": "revise"
+    },
+    "notes": "The RFI bundles several separate coordination questions and may need to be split into clearer requests."
+  },
+  {
+    "item_id": "EMAIL-001",
+    "label_set": "message_triage",
+    "source_file": "data/synthetic/synthetic_answer_key.csv",
+    "source_record": 1,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "needs_response": false,
+      "respond_from": "Cascade Mechanical",
+      "contract_risk": "low",
+      "flags": [
+        "missing_location"
+      ],
+      "related_item_ids": []
+    },
+    "original_labels": {
+      "true_flags": "missing_location",
+      "true_related_item_ids": "",
+      "true_needs_response": "no",
+      "true_respond_from": "Cascade Mechanical",
+      "true_contract_risk": "Low"
+    },
+    "notes": "Location left out on purpose. Everything else present."
+  },
+  {
+    "item_id": "EMAIL-002",
+    "label_set": "message_triage",
+    "source_file": "data/synthetic/synthetic_answer_key.csv",
+    "source_record": 2,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "needs_response": false,
+      "respond_from": "Rainier Electric",
+      "contract_risk": "low",
+      "flags": [
+        "missing_attachment"
+      ],
+      "related_item_ids": []
+    },
+    "original_labels": {
+      "true_flags": "missing_attachment",
+      "true_related_item_ids": "",
+      "true_needs_response": "no",
+      "true_respond_from": "Rainier Electric",
+      "true_contract_risk": "Low"
+    },
+    "notes": "Text says see the attached photo but no file is attached."
+  },
+  {
+    "item_id": "EMAIL-003",
+    "label_set": "message_triage",
+    "source_file": "data/synthetic/synthetic_answer_key.csv",
+    "source_record": 3,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "needs_response": false,
+      "respond_from": "Puget Plumbing",
+      "contract_risk": "low",
+      "flags": [
+        "missing_reference"
+      ],
+      "related_item_ids": []
+    },
+    "original_labels": {
+      "true_flags": "missing_reference",
+      "true_related_item_ids": "",
+      "true_needs_response": "no",
+      "true_respond_from": "Puget Plumbing",
+      "true_contract_risk": "Low"
+    },
+    "notes": "No drawing or spec number given."
+  },
+  {
+    "item_id": "EMAIL-004",
+    "label_set": "message_triage",
+    "source_file": "data/synthetic/synthetic_answer_key.csv",
+    "source_record": 4,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "needs_response": true,
+      "respond_from": "Architect of Record",
+      "contract_risk": "high",
+      "flags": [],
+      "related_item_ids": []
+    },
+    "original_labels": {
+      "true_flags": "none",
+      "true_related_item_ids": "",
+      "true_needs_response": "yes",
+      "true_respond_from": "Architect of Record",
+      "true_contract_risk": "High"
+    },
+    "notes": "Complete message. High risk: 10-week lead time and Mar 26 deadline."
+  },
+  {
+    "item_id": "MIN-001",
+    "label_set": "message_triage",
+    "source_file": "data/synthetic/synthetic_answer_key.csv",
+    "source_record": 5,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "needs_response": true,
+      "respond_from": "GC project manager",
+      "contract_risk": "low",
+      "flags": [],
+      "related_item_ids": []
+    },
+    "original_labels": {
+      "true_flags": "none",
+      "true_related_item_ids": "",
+      "true_needs_response": "yes",
+      "true_respond_from": "GC project manager",
+      "true_contract_risk": "Low"
+    },
+    "notes": "Ownership question: nobody knows who holds the item. Complete otherwise."
+  },
+  {
+    "item_id": "MIN-002",
+    "label_set": "message_triage",
+    "source_file": "data/synthetic/synthetic_answer_key.csv",
+    "source_record": 6,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "needs_response": true,
+      "respond_from": "Mechanical Engineer of Record",
+      "contract_risk": "high",
+      "flags": [],
+      "related_item_ids": []
+    },
+    "original_labels": {
+      "true_flags": "none",
+      "true_related_item_ids": "",
+      "true_needs_response": "yes",
+      "true_respond_from": "Mechanical Engineer of Record",
+      "true_contract_risk": "High"
+    },
+    "notes": "Cost and schedule impact stated (3 weeks, 4200 dollars)."
+  },
+  {
+    "item_id": "MIN-003",
+    "label_set": "message_triage",
+    "source_file": "data/synthetic/synthetic_answer_key.csv",
+    "source_record": 7,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "needs_response": false,
+      "respond_from": "GC project manager",
+      "contract_risk": "low",
+      "flags": [
+        "duplicate"
+      ],
+      "related_item_ids": [
+        "EMAIL-004"
+      ]
+    },
+    "original_labels": {
+      "true_flags": "duplicate",
+      "true_related_item_ids": "EMAIL-004",
+      "true_needs_response": "no",
+      "true_respond_from": "GC project manager",
+      "true_contract_risk": "Low"
+    },
+    "notes": "HARD case: same question as EMAIL-004 in different words, no ID cited."
+  },
+  {
+    "item_id": "MIN-004",
+    "label_set": "message_triage",
+    "source_file": "data/synthetic/synthetic_answer_key.csv",
+    "source_record": 8,
+    "review_status": "source_labels_require_team_review",
+    "expected": {
+      "needs_response": true,
+      "respond_from": "Mechanical Engineer of Record",
+      "contract_risk": "medium",
+      "flags": [
+        "conflict"
+      ],
+      "related_item_ids": []
+    },
+    "original_labels": {
+      "true_flags": "conflict",
+      "true_related_item_ids": "",
+      "true_needs_response": "yes",
+      "true_respond_from": "Mechanical Engineer of Record",
+      "true_contract_risk": "Medium"
+    },
+    "notes": "Conflict is stated in the text (4 in vs 1.5 in)."
+  }
+]

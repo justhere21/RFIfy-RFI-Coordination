@@ -1,0 +1,35 @@
+{
+  "name": "rfify-rfi-coordination",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RFIfy: AI-assisted RFI triage, role-based review, and status tracking for the INFO 492 capstone project.",
+  "type": "module",
+  "scripts": {
+    "prepare-data": "node scripts/prepare-data.js",
+    "prepare-partner": "node scripts/prepare-partner.js",
+    "validate-data": "node scripts/validate-data.js",
+    "check-input": "node scripts/check-input.js",
+    "intervals": "node scripts/calculate-intervals.js",
+    "generate-synthetic": "node scripts/generate-synthetic.js",
+    "prepare-demo2": "node scripts/prepare-demo2.js",
+    "validate-demo2": "node scripts/validate-demo2.js",
+    "prepare-demo2-team": "node scripts/prepare-demo2-team.js",
+    "validate-demo2-team": "node scripts/prepare-demo2-team.js --check",
+    "check-demo2-readiness": "node scripts/check-demo2-readiness.js",
+    "evaluate": "node scripts/run-demo2-team.js",
+    "evaluate:team": "node scripts/run-demo2-team.js",
+    "demo2:app": "node demo2/app/server.js",
+    "demo3:app": "node demo3/app/server.js",
+    "demo4:app": "node demo4/app/server.js",
+    "demo4:seed": "node demo4/app/seed.js",
+    "test": "node --test",
+    "answer-key:demo3": "node scripts/build-answer-key-demo3.js"
+  },
+  "dependencies": {
+    "@google/genai": "2.30.0",
+    "@vercel/blob": "2.9.0",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "dotenv": "18.0.8"
+  }
+}

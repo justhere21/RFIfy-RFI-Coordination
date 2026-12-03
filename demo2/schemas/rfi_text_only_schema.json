@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Team TC Text-Only RFI Input",
+  "description": "Optional metadata profile for the explicitly labeled team-tc-text-only-v1 handoff. Missing dates, submitters and daily reports are not fabricated. This is not the full workflow input contract.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["rfi_id", "title", "description"],
+  "properties": {
+    "rfi_id": { "type": "string", "minLength": 1, "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$" },
+    "project_id": { "type": "string", "minLength": 1, "description": "Supplied identifier or exact source project label; a label is not a verified historical identifier." },
+    "title": { "type": "string", "minLength": 1 },
+    "submitted_by": { "type": "string", "minLength": 1 },
+    "date_submitted": { "type": "string", "format": "date" },
+    "description": { "type": "string", "minLength": 1 },
+    "spec_section": { "type": "string", "minLength": 1 },
+    "linked_daily_report_ids": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true }
+  }
+}

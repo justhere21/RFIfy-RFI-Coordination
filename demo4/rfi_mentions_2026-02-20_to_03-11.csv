@@ -1,0 +1,7 @@
+mention_id,log_date,source_record_type,reference_number,document_type,identifier,context,document_record_provided
+RM-01,2026-02-25,note,81402347-4849-46af-869d-d36cb37a0d32,RFI,27,Existing-conditions review with Passero and RMG Roofing tied to resolution,no
+RM-02,2026-02-25,note,81402347-4849-46af-869d-d36cb37a0d32,RFI,28,Existing-conditions review with Passero and RMG Roofing tied to resolution,no
+RM-03,2026-02-25,note,81402347-4849-46af-869d-d36cb37a0d32,RFI,32,Existing-conditions review with Passero and RMG Roofing tied to resolution,no
+RM-04,2026-03-10,work_log,9e0a3022-e44f-494f-b9be-41363e6b32fd,ASI,,Demo cornice at north end per ASI (number not given),no
+RM-05,2026-03-11,work_log,4248b793-7115-46f9-b3f2-05a9bd4597ba,COR,,Camera inspection of plumbing lines performed after owner approval (number not given),no
+RM-06,2026-02-27,note,44b35240-c019-4962-b291-c99d64f29500,T&M ticket,,Signed T&M ticket for LMC to repair broken pipes (number not given),no

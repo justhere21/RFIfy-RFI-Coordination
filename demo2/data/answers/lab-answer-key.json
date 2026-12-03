@@ -1,0 +1,97 @@
+{
+  "dataset_id": "demo2-lab-selected-tc-v1",
+  "label_status": "team_supplied_expected_answers",
+  "success_threshold": {
+    "correct_items": 8,
+    "total_items": 10
+  },
+  "automatic_scoring": false,
+  "output_label_mapping_status": "not_reviewed",
+  "limitations": [
+    "Labels are transcribed verbatim from the team-provided table, not independently verified source outcomes.",
+    "Several statuses, reviewers and conflict labels differ from the application output schema; no automatic mapping or scoring is accepted here.",
+    "Brief input summaries and missing supporting records limit what the agent can infer. Do not add expected conflicts or decisions to model inputs."
+  ],
+  "cases": [
+    {
+      "rfi_id": "TC-01",
+      "project": "P.S. 80 - QUEENS",
+      "title": "Window updates",
+      "expected_status": "Design",
+      "expected_assignee": "Lead Architect",
+      "expected_conflict": "None"
+    },
+    {
+      "rfi_id": "TC-02",
+      "project": "PORT RICHMOND SCHOOL",
+      "title": "Playground upgrade",
+      "expected_status": "Scope",
+      "expected_assignee": "Civil Engineer",
+      "expected_conflict": "Scope Variance"
+    },
+    {
+      "rfi_id": "TC-03",
+      "project": "P.S. 56 - STATEN ISLAND",
+      "title": "Security and electrical upgrade",
+      "expected_status": "Design",
+      "expected_assignee": "Electrical Engineer",
+      "expected_conflict": "Safety Rule Issue"
+    },
+    {
+      "rfi_id": "TC-04",
+      "project": "Seattle Permit Log",
+      "title": "Building a new house",
+      "expected_status": "Approved",
+      "expected_assignee": "Design Coordinator",
+      "expected_conflict": "None"
+    },
+    {
+      "rfi_id": "TC-05",
+      "project": "Seattle Permit Log",
+      "title": "Water drainage check",
+      "expected_status": "Corrections Required",
+      "expected_assignee": "Civil Engineer",
+      "expected_conflict": "Height Mismatch"
+    },
+    {
+      "rfi_id": "TC-06",
+      "project": "J.H.S. 50 - BROOKLYN",
+      "title": "Building structural support",
+      "expected_status": "Design",
+      "expected_assignee": "Structural Engineer",
+      "expected_conflict": "Structural Mismatch"
+    },
+    {
+      "rfi_id": "TC-07",
+      "project": "P.S. 96 - BRONX",
+      "title": "Parapet wall repairs",
+      "expected_status": "Design",
+      "expected_assignee": "General Contractor",
+      "expected_conflict": "Schedule Delay"
+    },
+    {
+      "rfi_id": "TC-08",
+      "project": "Seattle Permit Log",
+      "title": "Energy and AC check",
+      "expected_status": "Corrections Required",
+      "expected_assignee": "Mechanical Engineer",
+      "expected_conflict": "HVAC Mismatch"
+    },
+    {
+      "rfi_id": "TC-09",
+      "project": "Seattle Permit Log",
+      "title": "House structure plan check",
+      "expected_status": "Corrections Required",
+      "expected_assignee": "Structural Engineer",
+      "expected_conflict": "Structural Mismatch"
+    },
+    {
+      "rfi_id": "TC-10",
+      "project": "Seattle Permit Log",
+      "title": "City zoning height check",
+      "expected_status": "Corrections Required",
+      "expected_assignee": "Zoning Specialist",
+      "expected_conflict": "Height Mismatch"
+    }
+  ]
+}

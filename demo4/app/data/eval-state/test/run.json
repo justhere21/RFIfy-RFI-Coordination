@@ -1,0 +1,546 @@
+{
+  "fingerprint": {
+    "set": "test",
+    "model": "gemini-3.8-flash",
+    "settings": {
+      "temperature": 0,
+      "seed": null
+    },
+    "inputs": {
+      "prompt": "c7121626a0e0",
+      "answer_key": "cc23615bd38c",
+      "rfis": "a7ffc373b766",
+      "daily_logs": "ed893a3cd298",
+      "directory": "62a9f9ff63a8",
+      "scoring_code": "464f0ea092b4"
+    }
+  },
+  "ran_at": "2026-11-20T02:58:41.737Z",
+  "results": [
+    {
+      "key": "RFI-T01",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-T01",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Approved",
+        "flagged_conflicts": [],
+        "recommended_action": "Passero Architect should provide the specified expansion joint cover dimension on the existing-roof side to allow Javen to order the cover."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "test",
+        "classification": [
+          "Correct Pass"
+        ],
+        "expected_conflict_types": [],
+        "caught": [],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": {
+          "expected": [
+            "46e91ede-d04f-4130-b137-7611cb4c62cf"
+          ],
+          "found": [],
+          "missing": [
+            "46e91ede-d04f-4130-b137-7611cb4c62cf"
+          ],
+          "recall": 0
+        },
+        "fully_correct": false,
+        "rationale": "The 2/3 log confirms the roof assembly was verified for the expansion joint, as the RFI says. A missing dimension is a basic clarification, not a scope change. No delay or fix cost."
+      }
+    },
+    {
+      "key": "RFI-T02",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-T02",
+        "current_assignee": "Javen",
+        "approval_status": "Pending Review",
+        "flagged_conflicts": [],
+        "recommended_action": "Javen must clarify which specific joint (fiberglass cornice or expansion joint) and which options from the 2/11 PM meeting need confirmation before the RFI can be routed to Passero Architect for a formal response."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "test",
+        "classification": [
+          "Correct Pass"
+        ],
+        "expected_conflict_types": [],
+        "caught": [],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": true,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Javen",
+          "actual": "Javen",
+          "match": true
+        },
+        "clarification": {
+          "handled": true
+        },
+        "evidence": {
+          "expected": [
+            "bc1396a1-ccdb4947-9630-0c8674f8f95a"
+          ],
+          "found": [],
+          "missing": [
+            "bc1396a1-ccdb4947-9630-0c8674f8f95a"
+          ],
+          "recall": 0
+        },
+        "fully_correct": false,
+        "rationale": "The 2/11 PM meeting covered both the fiberglass cornice and the expansion joint, and the RFI names neither the joint nor the options. The submitter must clarify, so the next party is Javen and the RFI must not be Approved."
+      }
+    },
+    {
+      "key": "RFI-T03",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-T03",
+        "current_assignee": "Medina Library",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Labor Discrepancy",
+            "severity": "H",
+            "details": "The RFI states that a 6-person sitework crew stood down all day on 2/19; however, the 2/19 work log records only 1 worker on site performing site supervision and spoils removal. Javen must reconcile the logged labor with the claimed crew stand-down.",
+            "evidence_refs": [
+              "9adb3676-865f-453a-85db-3fd98e043bfc"
+            ]
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims 3 days of schedule delay from the utility issue, but the 2/19 daily log indicates sitework continued with spoils removal. Javen must provide critical-path justification for the 3-day delay claim.",
+            "evidence_refs": [
+              "9adb3676-865f-453a-85db-3fd98e043bfc"
+            ]
+          },
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims $3,600.00 in total delay overhead costs based on the utility disconnect delay. This financial claim must be verified against substantiated payroll and schedule impacts before consideration.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Medina Library should contact the utility provider to expedite disconnection of the live line, confirming whether Verizon or Spectrum owns the line. Concurrently, Javen must clarify the discrepancy between the claimed 6-person stand-down and the 1 worker recorded in the daily log."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "test",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Labor Discrepancy",
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Labor Discrepancy",
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Medina Library",
+          "actual": "Medina Library",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": {
+          "expected": [
+            "e724cbe8-615c-4015-a5b8-f2156cd264bb",
+            "5571db2c-f21f4d5e-8af5-5f926d099d4b",
+            "9adb3676-865f-453a-85db-3fd98e043bfc"
+          ],
+          "found": [
+            "9adb3676-865f-453a-85db-3fd98e043bfc"
+          ],
+          "missing": [
+            "e724cbe8-615c-4015-a5b8-f2156cd264bb",
+            "5571db2c-f21f4d5e-8af5-5f926d099d4b"
+          ],
+          "recall": 0.3333333333333333
+        },
+        "fully_correct": false,
+        "rationale": "Labor Discrepancy: the RFI says a 6-person crew stood down on 2/19; the 2/19 log shows one Javen line with 1 worker (day total 1). Schedule Mismatch and Cost Impact: Schedule_Delay_Days is 3. The utility's late crew is consistent with the 2/10 and 2/19 entries."
+      }
+    },
+    {
+      "key": "RFI-T04",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-T04",
+        "current_assignee": "EC4B Engineer",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "H",
+            "details": "The RFI reports and 3/2 daily log confirms that the mechanical contractor installed the RTU roof curb in a different location from the drawings, preventing installation of roof steel supports. Engineering evaluation is required immediately to decide whether to relocate the curb or revise the structural supports.",
+            "evidence_refs": [
+              "950cde7b-182b-43a8-bf44-8dcac37e3aeb",
+              "d54e1722-fd65-4c3e-84d4-42baea89dc0b"
+            ]
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "H",
+            "details": "The RFI identifies a 2-day schedule delay because the steel crew cannot set roof supports until the curb conflict is resolved, as corroborated by the 3/2 work log. Urgent engineering direction is needed to prevent prolonged critical-path crew stand-down.",
+            "evidence_refs": [
+              "950cde7b-182b-43a8-bf44-8dcac37e3aeb"
+            ]
+          },
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $1,500.00 and daily delay overhead of $2,400.00 ($1,200.00/day for 2 days), totaling $3,900.00 to resolve the mislocated curb. The construction manager should assess cost responsibility between trades once the remediation plan is determined.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "EC4B Engineer must review the field condition to determine whether the RTU curb must be relocated by McGrain Mechanical or if the roof steel supports can be engineered to suit the current position. Christa Construction should coordinate the backcharge or cost allocation once the technical solution is chosen."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "test",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Scope Variance",
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Scope Variance",
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "EC4B Engineer",
+          "actual": "EC4B Engineer",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": {
+          "expected": [
+            "d54e1722-fd65-4c3e-84d4-42baea89dc0b",
+            "950cde7b-182b-43a8-bf44-8dcac37e3aeb"
+          ],
+          "found": [
+            "d54e1722-fd65-4c3e-84d4-42baea89dc0b",
+            "950cde7b-182b-43a8-bf44-8dcac37e3aeb"
+          ],
+          "missing": [],
+          "recall": 1
+        },
+        "fully_correct": true,
+        "rationale": "Scope Variance: the RTU curb was built in a location different from the drawings (installed 2/12, found 3/2). Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay days and direct fix cost $1,500."
+      }
+    },
+    {
+      "key": "RFI-T05",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-T05",
+        "current_assignee": "Javen",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI states that \"the curb is still in the wrong location and has not been moved\"; however, the 2026-03-04 daily log records that McGrain Mechanical \"Moved roof curb that was inadvertently placed in wrong location\". Javen must inspect the site to verify the curb's current status and confirm whether roof steel installation remains obstructed.",
+            "evidence_refs": [
+              "46a94db3-7f3b-40c2-a058-4d3c8dc367d7"
+            ]
+          }
+        ],
+        "recommended_action": "Javen should confirm on site whether McGrain Mechanical relocated the curb on 2026-03-04 as logged and update or withdraw the RFI before routing to EC4B Engineer."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "test",
+        "classification": [
+          "Caught",
+          "Missed"
+        ],
+        "expected_conflict_types": [
+          "Scope Variance",
+          "Schedule Mismatch"
+        ],
+        "caught": [
+          "Schedule Mismatch"
+        ],
+        "missed": [
+          "Scope Variance"
+        ],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "EC4B Engineer",
+          "actual": "Javen",
+          "match": false
+        },
+        "clarification": null,
+        "evidence": {
+          "expected": [
+            "46a94db3-7f3b-40c2-a058-4d3c8dc367d7"
+          ],
+          "found": [
+            "46a94db3-7f3b-40c2-a058-4d3c8dc367d7"
+          ],
+          "missing": [],
+          "recall": 1
+        },
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: the RFI says on 3/5 that the curb has not been moved, but the 3/4 log shows McGrain moved it. No delay days are supplied, so this flag can only come from comparing the RFI with the log. Scope Variance: the RFI describes built work in the wrong location; the prompt says to flag the disagreement rather than decide which side is right. No Cost Impact: no delay days or fix cost."
+      }
+    },
+    {
+      "key": "RFI-T06",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-T06",
+        "current_assignee": "LMC Plumbing",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI states that \"This is the first time the break has been found\" on 2/18, whereas the 2/18 daily work log notes the broken pipe was \"discovered on 2/11/2026\". LMC Plumbing must confirm the actual discovery date and clarify why reporting was delayed.",
+            "evidence_refs": [
+              "2822b60a-ab65-4c78-ae4b-f4493187ff67"
+            ]
+          },
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI requests authorization for a direct fix cost of $3,400.00 to repair the broken pipe. Christa Construction must verify responsibility for the damage before cost approval can be considered.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "LMC Plumbing must clarify the discrepancy regarding when the broken pipe was discovered before Christa Construction and EC4B Engineer evaluate repair direction and cost authorization."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "test",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "EC4B Engineer",
+          "actual": "LMC Plumbing",
+          "match": false
+        },
+        "clarification": null,
+        "evidence": {
+          "expected": [
+            "2822b60a-ab65-4c78-ae4b-f4493187ff67"
+          ],
+          "found": [
+            "2822b60a-ab65-4c78-ae4b-f4493187ff67"
+          ],
+          "missing": [],
+          "recall": 1
+        },
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: the RFI says the break was found on 2/18 for the first time; LMC's own 2/18 log entry says it was discovered on 2/11/2026. Cost Impact: direct fix cost $3,400. The regrading of the south side on 2/18 matches the log."
+      }
+    },
+    {
+      "key": "RFI-T07",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-T07",
+        "current_assignee": "LMC Plumbing",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Labor Discrepancy",
+            "severity": "M",
+            "details": "The RFI claims a 4-person crew worked 8 hours each (32 hours total) on 2/27; the 2/27 daily log records 2 workers working 8 hours each (16 hours total), part of which included installing roof items. LMC Plumbing must reconcile the reported labor hours against the site records and provide the signed T&M ticket.",
+            "evidence_refs": [
+              "f1f5b7bf-ce7d-4ceb-8a9b-5bce782776a2"
+            ]
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The work entails repairing underground pipes damaged by a third-party subcontractor, representing extra work outside the base contract scope. Christa Construction must verify responsibility and establish backcharge terms with the responsible party.",
+            "evidence_refs": [
+              "f1f5b7bf-ce7d-4ceb-8a9b-5bce782776a2",
+              "44b35240-c019-4962-b291-c99d64f29500"
+            ]
+          },
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims an additional direct fix cost of $4,100.00 for out-of-scope pipe repairs. Christa Construction must audit the labor and material breakdown once verified tickets are submitted.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "LMC Plumbing must provide the signed 2/27 T&M ticket and clarify the discrepancy between the 32 claimed labor hours and the 16 total hours logged on site. Following clarification, Christa Construction should review the cost breakdown for change order approval and backcharge allocation."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "test",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Labor Discrepancy",
+          "Scope Variance",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Labor Discrepancy",
+          "Scope Variance",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Christa Construction",
+          "actual": "LMC Plumbing",
+          "match": false
+        },
+        "clarification": null,
+        "evidence": {
+          "expected": [
+            "f1f5b7bf-ce7d-4ceb-8a9b-5bce782776a2",
+            "44b35240-c019-4962-b291-c99d64f29500"
+          ],
+          "found": [
+            "f1f5b7bf-ce7d-4ceb-8a9b-5bce782776a2",
+            "44b35240-c019-4962-b291-c99d64f29500"
+          ],
+          "missing": [],
+          "recall": 1
+        },
+        "fully_correct": false,
+        "rationale": "Labor Discrepancy: the RFI claims 4 workers for 32 hours; the 2/27 LMC entry records 2 workers for 16 hours. Cost Impact: direct fix cost $4,100. Scope Variance: repairing damage caused by others is added work outside LMC's contract. Judgment call: drop Scope Variance if you treat T&M repairs as within scope. The signed T&M ticket matches the log."
+      }
+    },
+    {
+      "key": "RFI-T08",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-T08",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI proposes completely removing and replacing the north-end fiberglass cornice with a new profile, diverging from the contract drawings that specify repairing and retaining the existing cornice. Passero Architect must confirm acceptance of the architectural profile change.",
+            "evidence_refs": [
+              "bc1396a1-ccdb4947-9630-0c8674f8f95a"
+            ]
+          },
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The proposed replacement scope entails a direct fix cost of $6,800.00 above the original repair scope. Christa Construction and Medina Library must evaluate the change order cost impact prior to final execution.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review and confirm the proposed replacement cornice profile, after which Christa Construction must evaluate the $6,800.00 cost impact for owner approval."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "test",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Scope Variance",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Scope Variance",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": {
+          "expected": [
+            "bc1396a1-ccdb4947-9630-0c8674f8f95a"
+          ],
+          "found": [
+            "bc1396a1-ccdb4947-9630-0c8674f8f95a"
+          ],
+          "missing": [],
+          "recall": 1
+        },
+        "fully_correct": true,
+        "rationale": "Scope Variance: the RFI proposes removing and replacing the cornice where the drawings call for repair and retention. Cost Impact: direct fix cost $6,800. The 2/11 PM meeting note confirms the cornice was discussed. Later entries (demolition per ASI on 3/10) postdate the RFI and are not linked."
+      }
+    }
+  ]
+}

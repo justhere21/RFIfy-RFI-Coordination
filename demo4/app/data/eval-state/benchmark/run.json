@@ -1,0 +1,1467 @@
+{
+  "fingerprint": {
+    "set": "benchmark",
+    "model": "gemini-3.8-flash",
+    "settings": {
+      "temperature": 0,
+      "seed": null
+    },
+    "inputs": {
+      "prompt": "c7121626a0e0",
+      "answer_key": "f0da941052d1",
+      "rfis": "e2ed841ff970",
+      "daily_logs": "ed893a3cd298",
+      "directory": "62a9f9ff63a8",
+      "scoring_code": "464f0ea092b4"
+    }
+  },
+  "ran_at": "2026-11-20T03:10:23.865Z",
+  "results": [
+    {
+      "key": "RFI-001",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-001",
+        "current_assignee": "EC4B Engineer",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "L",
+            "details": "The RFI proposes omitting specified water traps shown on drawing M-101 and instead utilizing the equipment's built-in pumps to save ceiling space. Engineering review is required to verify whether this substitution meets mechanical specifications and code requirements.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Route to EC4B Engineer to review whether substituting the specified water traps with the equipment's built-in pumps on drawing M-101 is acceptable."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Scope Variance"
+        ],
+        "caught": [
+          "Scope Variance"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "EC4B Engineer",
+          "match": false
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Scope Variance expected (drafted, high confidence): Proposes using the equipment's built-in pumps instead of the traps shown on the plans: a substitution that deviates from the drawn design. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-002",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-002",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Approved",
+        "flagged_conflicts": [],
+        "recommended_action": "Passero Architect should review drawing A-302 and provide the specified wall depth dimension for the north exterior water spouts."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Correct Pass"
+        ],
+        "expected_conflict_types": [],
+        "caught": [],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": true,
+        "rationale": "Scope Variance not expected (drafted, high confidence): Asks for a missing dimension (wall depth for the spouts). A basic clarification; nothing deviates from the planned scope. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-003",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-003",
+        "current_assignee": "EC4B Engineer",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $1,250.00 and daily overhead of $1,200.00, resulting in a total claimed cost of $2,450.00. Christa Construction and EC4B Engineer must determine whether removing the existing fixture is included in the base contract scope or warrants extra compensation.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI asserts a 1-day schedule delay to resolve the fountain demolition requirement. Christa Construction needs to verify whether this task is on the critical path and justifies an extension.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI proposes completely removing the existing single water cooler to fit the new double unit, which may alter the defined demolition scope on drawing P-101. EC4B Engineer must clarify the required demolition and rough-in conditions.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "EC4B Engineer should confirm whether the existing water cooler must be removed per drawing P-101, while Christa Construction reviews the claimed 1-day schedule delay and $2,450.00 cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "EC4B Engineer",
+          "actual": "EC4B Engineer",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $1,250. Scope Variance not expected (drafted, medium confidence): Asks whether to remove the existing cooler so the new unit fits in its place. Removing the old unit is implied by installing the replacement there, not a change of scope. Judgment call: flip to true if removal was excluded from the contract. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-004",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-004",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI proposes lowering the hallway ceiling below the design elevation established on drawing A-102 due to plenum congestion from pipes and ducts. Passero Architect must evaluate code-compliant headroom requirements and determine the minimum allowable ceiling height.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review drawing A-102 and applicable building code clearances to establish the minimum allowable corridor ceiling height."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "False Flag"
+        ],
+        "expected_conflict_types": [],
+        "caught": [],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": true,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Christa Construction",
+          "actual": "Passero Architect",
+          "match": false
+        },
+        "clarification": {
+          "handled": false
+        },
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Scope Variance not expected (drafted, medium confidence): The question is garbled (\"andow low can we drop the hallway ceiling?\"), so the next step is clarification from the subcontractor, not a scope call. Judgment call: if the typo is fixed in the benchmark, set requires_clarification to false and decide scope on the corrected text. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: true; the question must be clarified before it can be answered, so the expected assignee is the subcontractor."
+      }
+    },
+    {
+      "key": "RFI-005",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-005",
+        "current_assignee": "EC4B Engineer",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a spatial clash requiring rerouting of the gas pipe and cold water line around the main air duct, deviating from Drawing M-101. EC4B Engineer must provide an engineered reroute solution.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 2-day schedule delay caused by the ductwork interference. Christa Construction must review project schedule sequencing to verify critical-path impact.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims $2,800.00 in direct fix costs and $2,400.00 in delay overhead for a total cost impact of $5,200.00. Christa Construction must evaluate and validate the claimed costs before issuing a change order.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "EC4B Engineer must provide engineering direction and revised routing details for the conflicting piping and ductwork on Drawing M-101, while Christa Construction reviews the submitted delay and cost claims."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "EC4B Engineer",
+          "actual": "EC4B Engineer",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $2,800. Scope Variance not expected (drafted, medium confidence): Gas and cold water lines clash with the main duct: a trade coordination clash (Cost Impact and Schedule Mismatch cover its effects), not a change of scope. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-006",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-006",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $2,100.00 resulting from wall studs conflicting with pipe openings in Zone 3. Christa Construction must review and substantiate this cost impact against the contract scope.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a trade coordination conflict where wall studs obstruct pipe openings in Zone 3, requiring framing modifications or layout deviations from drawing A-101. Passero Architect must evaluate the framing condition and provide revised clearance or header details.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review drawing A-101 and issue framing modification details to resolve the stud conflict with Zone 3 pipe openings, while Christa Construction assesses the $2,100.00 direct fix cost claim."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Cost Impact"
+        ],
+        "caught": [
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Cost Impact: direct fix cost $2,100. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-007",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-007",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $2,450.00 and daily overhead of $1,200.00, resulting in a total claimed delay cost of $3,650.00. The reviewer must evaluate the proposed fix and determine whether additional costs and overhead are justified.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 1-day schedule delay resulting from the interference between wall studs and pipe openings in Zone 4. The project team must assess whether this conflict impacts critical path framing activities.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should coordinate with EC4B Engineer to provide revised framing or pipe clearance details for Zone 4 on Drawing A-102, and review the contractor's claimed 1-day delay and cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": true,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $2,450. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-008",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-008",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a spatial coordination clash where wall studs conflict with pipe openings in Zone 1 per drawing A-103. Passero Architect needs to review framing layout details or coordinate with engineering for pipe relocation.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims an estimated schedule delay of 2 days resulting from the wall stud and piping conflict. Christa Construction needs to evaluate the critical path impact of the framing hold.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $2,800.00 and daily overhead of $1,200.00 resulting in a total delay cost of $5,200.00. Christa Construction must validate the cost substantiation before authorizing any rework or delay claims.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review drawing A-103 to provide framing or penetration revisions to resolve the Zone 1 pipe clearance conflict, while Christa Construction evaluates the claimed 2-day delay and $5,200.00 cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $2,800. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-009",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-009",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $3,150.00 to resolve wall stud framing conflicting with pipe openings in Zone 2. The construction manager and design team must review this cost impact and verify if a change order is required.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a trade coordination clash where wall studs conflict with pipe openings shown on Drawing A-104, requiring a framing or routing adjustment. Passero Architect must provide revised wall framing details or coordinate penetration locations with the MEP engineer.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review Drawing A-104 to issue a revised framing or penetration detail for Zone 2, and Christa Construction should provide backup for the proposed $3,150.00 direct fix cost."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Cost Impact"
+        ],
+        "caught": [
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Cost Impact: direct fix cost $3,150. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-010",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-010",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $3,500.00 and daily overhead of $1,200.00 for a total delay cost of $4,700.00. The construction manager must evaluate and substantiate these proposed costs.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 1-day schedule delay resulting from the wall stud and pipe clearance issue. The construction team needs to verify if this conflict affects the critical path.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI reports a trade clash where wall studs conflict with pipe openings in Zone 3, requiring structural framing or plumbing layout adjustments. Architectural direction is needed to resolve the framing conflict.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review the clearance conflict between wall framing and plumbing penetrations on drawing A-100 to provide coordination direction, while Christa Construction reviews the claimed 1-day delay and $4,700.00 cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $3,500. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-011",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-011",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $3,850.00 and daily overhead of $1,200.00, resulting in a total claimed delay cost of $6,250.00. The reviewer must verify these cost impacts and determine whether a formal change order is justified.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 2-day schedule delay arising from framing and pipe clearance interference in Zone 4. The project team needs to verify whether this framing conflict impacts the critical path.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a trade coordination conflict where wall studs interfere with pipe openings in Zone 4, departing from standard clearance requirements. Architectural direction is needed to detail framing modifications or pipe sleeve adjustments.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review Drawing A-101 to provide revised framing or penetration clearance details for Zone 4, while the construction manager verifies the validity of the claimed 2-day delay and $6,250.00 cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $3,850. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-012",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-012",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $4,200.00 to resolve the pipe opening and stud interference. Christa Construction and Passero Architect must review the proposed repair cost and determine whether a formal change order is justified.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI reports a trade coordination clash in Zone 1 where wall studs conflict with pipe openings on Drawing A-102, requiring deviations from standard framing or MEP routing. Passero Architect must review the framing layout and issue a revised clearance detail or coordinate pipe penetration adjustments.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review Drawing A-102 and provide architectural direction for framing adjustments or penetration clearance in Zone 1, while Christa Construction validates the claimed $4,200.00 direct fix cost."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Cost Impact"
+        ],
+        "caught": [
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Cost Impact: direct fix cost $4,200. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-013",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-013",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $4,550.00 and daily overhead of $1,200.00 for a total delay cost of $5,750.00. The reviewer must verify the cost breakdown and determine responsibility for the remediation costs.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 1-day schedule delay resulting from the stud framing and pipe opening conflict. The construction manager should assess whether this delay impacts the critical path.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI reports an interference between wall studs and pipe openings in Zone 2 referencing drawing A-103, requiring a field coordination or design modification. Design revision or framing layout clarification is required to resolve the clash.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should coordinate with EC4B Engineer to provide a revised framing or pipe routing detail for Zone 2, and Christa Construction should substantiate the 1-day delay and cost claim."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $4,550. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-014",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-014",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $4,900.00 and daily overhead of $1,200.00 across 2 delay days, totaling $7,300.00. The contractor and architect must review the cost breakdown to determine if a change order is justified.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 2-day schedule delay caused by the wall stud and pipe clearance clash in Zone 3. The project team must evaluate whether this conflict impacts the critical path and coordinate framing adjustments promptly.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a trade coordination clash between wall studs and pipe openings on drawing A-104, requiring non-standard framing or penetration adjustments. Passero Architect must provide structural framing modifications or approved sleeve locations.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect must provide revised framing or sleeve details for the pipe openings in Zone 3. Christa Construction should simultaneously review and validate the claimed 2-day delay and $7,300.00 in fix and overhead costs."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $4,900. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-015",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-015",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $5,250.00 to resolve wall studs conflicting with pipe openings in Zone 4. Passero Architect and the project team must review the conflict and evaluate the necessity and pricing of the direct fix cost.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review the wall framing clash on Drawing A-100, coordinate necessary clearances with EC4B Engineer, and evaluate the $5,250.00 direct fix cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Cost Impact"
+        ],
+        "caught": [
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": true,
+        "rationale": "Cost Impact: direct fix cost $5,250. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-016",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-016",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $5,600.00 and daily overhead of $1,200.00 for a total delay cost of $6,800.00 due to the framing conflict. Christa Construction must verify and validate these claimed costs before authorization.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 1-day schedule delay resulting from the clash between wall studs and pipe penetrations in Zone 1. The general contractor should confirm whether this conflict affects the project critical path.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a spatial clash where installed or framed wall studs conflict with plumbing penetrations in Zone 1, deviating from coordinated design intent. Passero Architect must provide framing modifications or coordinated routing adjustments.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review Drawing A-101 and issue a framing revision or clearance detail to resolve the pipe conflict in Zone 1, while Christa Construction reviews the claimed 1-day delay and $6,800.00 cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $5,600. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-017",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-017",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $5,950.00 and a total delay cost of $8,350.00 due to framing and pipe opening interference. The General Contractor reviewer must verify pricing and determine cost responsibility.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 2-day schedule delay resulting from the Zone 2 wall stud and pipe clash. The project team needs to verify whether this activity affects the critical path.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "Wall studs conflict with pipe openings in Zone 2, indicating a coordination clash between architectural framing (Drawing A-102) and mechanical penetrations. Architectural and engineering clarification is required to modify framing or piping layout.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should coordinate with EC4B Engineer to issue a revised framing or sleeve detail for Zone 2, while Christa Construction provides backup documentation for the claimed 2-day delay and $8,350.00 cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $5,950. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-018",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-018",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $6,300.00 to address the wall stud and pipe opening conflict in Zone 3. Christa Construction and Passero Architect should review and substantiate the claimed remediation cost.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a coordination clash where wall studs conflict with pipe openings in Zone 3, requiring modifications deviating from standard framing layout on Drawing A-103. Passero Architect must evaluate framing alterations or pipe penetration adjustments.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review Drawing A-103 to issue revised framing or pipe clearance details, while Christa Construction verifies the $6,300.00 direct fix cost claim."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Cost Impact"
+        ],
+        "caught": [
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Cost Impact: direct fix cost $6,300. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-019",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-019",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $6,650.00 and daily overhead of $1,200.00 for a total delay cost of $7,850.00 due to framing adjustments. The general contractor and architect must review the cost breakdown and determine responsibility.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 1-day schedule delay resulting from the conflict between wall studs and pipe openings in Zone 4. The project team must assess whether this delay affects critical-path wall close-in activities.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "Wall studs physically conflict with pipe opening locations on drawing A-104 in Zone 4, requiring an adjusted framing layout or pipe rerouting. Passero Architect must issue a revised detail or structural/MEP coordination direction.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review the Zone 4 framing clash against drawing A-104 and provide coordinated framing or MEP relocation details, while Christa Construction substantiates the claimed 1-day delay and $7,850.00 cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $6,650. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-020",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-020",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $7,000.00 and $2,400.00 in delay overhead, totaling an estimated cost impact of $9,400.00 to resolve the framing conflict. Christa Construction must review and substantiate this cost estimate before any corrective work proceeds.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 2-day schedule delay resulting from the interference between wall framing and plumbing penetrations in Zone 1. Christa Construction must evaluate the project schedule to verify critical path impact and coordinate trade sequencing.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI reports a trade clash where wall studs conflict with pipe openings in Zone 1 on Drawing A-100, requiring an adjustment to framing or pipe routing. Passero Architect must review the framing layout and issue revised stud spacing or sleeve details.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review Drawing A-100 to provide coordination guidance or revised framing details for the Zone 1 pipe penetrations. Concurrently, Christa Construction should verify the claimed 2-day delay and $9,400.00 cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $7,000. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-021",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-021",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $7,350.00 to resolve the clash between wall studs and pipe openings in Zone 2. Passero Architect and the project team must review and validate the proposed remediation and cost impact before work proceeds.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review Drawing A-101 and coordinate with EC4B Engineer to provide a revised framing and pipe clearance detail, while Christa Construction provides cost justification for the direct fix."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Cost Impact"
+        ],
+        "caught": [
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": true,
+        "rationale": "Cost Impact: direct fix cost $7,350. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-022",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-022",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a spatial clash where wall studs conflict with pipe openings in Grade 3 per drawing A-102. Architectural direction or a framing adjustment detail is required to resolve the interference.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $7,700.00 and daily overhead of $1,200.00, resulting in an estimated total delay cost of $8,900.00. The reviewer and construction manager must verify the cost breakdown and determine responsibility for the clash.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI claims a 1-day schedule delay resulting from the framing and pipe clearance conflict. Passero Architect must provide clearance instructions to avoid ongoing schedule slippage.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review drawing A-102 and provide coordination instructions or revised framing details to resolve the pipe opening clash. Christa Construction should evaluate the 1-day delay and associated $8,900.00 cost impact."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $7,700. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-023",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-023",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims an estimated direct fix cost of $8,050.00 and delay overhead of $1,200.00 per day, totaling $10,450.00 in cost impact. The GC reviewer and architect must evaluate whether these costs are substantiated and compensable under the contract.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI indicates a 2-day schedule delay resulting from the framing interference in Zone 4. The project team needs to determine if this work is on the critical path and coordinate framing adjustments to prevent further delay.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI reports a physical clash where wall studs conflict with pipe openings in Zone 4 per Drawing A-103. Architectural and MEP design coordination is required to clarify sleeve locations or framing layout modifications.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review the Zone 4 wall framing against pipe opening locations and issue an architectural clarification or framing detail to resolve the interference."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $8,050. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-024",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-024",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $8,400.00 to resolve wall stud conflicts with pipe openings in Zone 1. Christa Construction and Passero Architect must review the field condition and evaluate whether the claimed fix cost is warranted.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should review Drawing A-104 to provide framing and clearance details for pipe openings in Zone 1, while Christa Construction reviews the $8,400.00 direct fix cost claim."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught"
+        ],
+        "expected_conflict_types": [
+          "Cost Impact"
+        ],
+        "caught": [
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": true,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": true,
+        "rationale": "Cost Impact: direct fix cost $8,400. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    },
+    {
+      "key": "RFI-025",
+      "status": "triaged",
+      "model": "gemini-3.8-flash",
+      "error": null,
+      "triage_result": {
+        "rfi_id": "RFI-025",
+        "current_assignee": "Passero Architect",
+        "approval_status": "Conflict Flagged",
+        "flagged_conflicts": [
+          {
+            "conflict_type": "Cost Impact",
+            "severity": "M",
+            "details": "The RFI claims a direct fix cost of $8,750.00 and daily overhead of $1,200.00, totaling $9,950.00 in delay-related costs. The reviewer must assess responsibility for the coordination clash and validate the proposed cost breakdown before issuing any change order.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Schedule Mismatch",
+            "severity": "M",
+            "details": "The RFI asserts a 1-day schedule delay due to the framing and pipe clearance conflict in Zone 2. The project team should verify whether this activity is on the critical path and if work can proceed in adjacent areas to avoid delay.",
+            "evidence_refs": []
+          },
+          {
+            "conflict_type": "Scope Variance",
+            "severity": "M",
+            "details": "The RFI identifies a physical coordination clash where installed or planned wall studs conflict with pipe openings in Zone 2. Architectural and MEP design review is required to adjust framing spacing or reroute piping.",
+            "evidence_refs": []
+          }
+        ],
+        "recommended_action": "Passero Architect should coordinate with EC4B Engineer to provide a revised framing or penetration layout resolving the pipe clash in Zone 2. Christa Construction should verify whether work can continue in adjacent zones to mitigate the claimed schedule delay and overhead costs."
+      },
+      "evaluation": {
+        "status": "evaluated",
+        "set": "benchmark",
+        "classification": [
+          "Caught",
+          "False Flag"
+        ],
+        "expected_conflict_types": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "caught": [
+          "Schedule Mismatch",
+          "Cost Impact"
+        ],
+        "missed": [],
+        "false_flags": [
+          "Scope Variance"
+        ],
+        "requires_clarification": false,
+        "gate_violation": false,
+        "passed": false,
+        "assignee": {
+          "expected": "Passero Architect",
+          "actual": "Passero Architect",
+          "match": true
+        },
+        "clarification": null,
+        "evidence": null,
+        "fully_correct": false,
+        "rationale": "Schedule Mismatch: Schedule_Delay_Days is 1. Cost Impact: 1 delay day(s) and direct fix cost $8,750. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+      }
+    }
+  ]
+}

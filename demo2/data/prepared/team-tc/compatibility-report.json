@@ -1,0 +1,2330 @@
+{
+  "report_success": true,
+  "input_profile": "team-tc-text-only-v1",
+  "validation_scope": "Text-only schema and source preservation; canonical missing fields and annotations are retained as scoped warnings.",
+  "import_ready": true,
+  "canonical_import_ready": false,
+  "syntax": {
+    "valid_json": true,
+    "top_level": "nonempty_array",
+    "records_are_objects": true
+  },
+  "summary": {
+    "source_records": 10,
+    "blocked_records": 0,
+    "ready_inputs": 10,
+    "original_status_counts": {
+      "Closed": 8,
+      "Rejected": 1,
+      "In Review": 1
+    }
+  },
+  "canonical_summary": {
+    "source_records": 10,
+    "blocked_records": 10,
+    "ready_inputs": 0,
+    "original_status_counts": {
+      "Closed": 8,
+      "Rejected": 1,
+      "In Review": 1
+    }
+  },
+  "records": [
+    {
+      "source_id": "TC-01",
+      "source_pointer": "/0",
+      "rfi_id": "TC-01",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Structural Engineer",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "status",
+          "value": "Closed",
+          "allowed_values": [
+            "Draft",
+            "Pending Review",
+            "Conflict Flagged",
+            "Approved",
+            "Rejected"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "None",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    },
+    {
+      "source_id": "TC-02",
+      "source_pointer": "/1",
+      "rfi_id": "TC-02",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Lead Architect",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "status",
+          "value": "Closed",
+          "allowed_values": [
+            "Draft",
+            "Pending Review",
+            "Conflict Flagged",
+            "Approved",
+            "Rejected"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "Document Mismatch",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    },
+    {
+      "source_id": "TC-03",
+      "source_pointer": "/2",
+      "rfi_id": "TC-03",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Electrical Engineer",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "status",
+          "value": "Closed",
+          "allowed_values": [
+            "Draft",
+            "Pending Review",
+            "Conflict Flagged",
+            "Approved",
+            "Rejected"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "Safety Rule Issue",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    },
+    {
+      "source_id": "TC-04",
+      "source_pointer": "/3",
+      "rfi_id": "TC-04",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Civil Engineer",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "Unauthorize Change",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    },
+    {
+      "source_id": "TC-05",
+      "source_pointer": "/4",
+      "rfi_id": "TC-05",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Design Coordinator",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "status",
+          "value": "Closed",
+          "allowed_values": [
+            "Draft",
+            "Pending Review",
+            "Conflict Flagged",
+            "Approved",
+            "Rejected"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "Space Clash",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    },
+    {
+      "source_id": "TC-06",
+      "source_pointer": "/5",
+      "rfi_id": "TC-06",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Lead Architect",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "status",
+          "value": "Closed",
+          "allowed_values": [
+            "Draft",
+            "Pending Review",
+            "Conflict Flagged",
+            "Approved",
+            "Rejected"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "None",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    },
+    {
+      "source_id": "TC-07",
+      "source_pointer": "/6",
+      "rfi_id": "TC-07",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Electrical Engineer",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "status",
+          "value": "Closed",
+          "allowed_values": [
+            "Draft",
+            "Pending Review",
+            "Conflict Flagged",
+            "Approved",
+            "Rejected"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "None",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    },
+    {
+      "source_id": "TC-08",
+      "source_pointer": "/7",
+      "rfi_id": "TC-08",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Design Coordinator",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "status",
+          "value": "Closed",
+          "allowed_values": [
+            "Draft",
+            "Pending Review",
+            "Conflict Flagged",
+            "Approved",
+            "Rejected"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "Rule Compliance",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    },
+    {
+      "source_id": "TC-09",
+      "source_pointer": "/8",
+      "rfi_id": "TC-09",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Civil Engineer",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "status",
+          "value": "In Review",
+          "allowed_values": [
+            "Draft",
+            "Pending Review",
+            "Conflict Flagged",
+            "Approved",
+            "Rejected"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "Height Mismatch",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    },
+    {
+      "source_id": "TC-10",
+      "source_pointer": "/9",
+      "rfi_id": "TC-10",
+      "mappings": [
+        {
+          "source_field": "id",
+          "target_field": "rfi_id",
+          "method": "alias"
+        },
+        {
+          "source_field": "topic",
+          "target_field": "title",
+          "method": "alias"
+        },
+        {
+          "source_field": "description",
+          "target_field": "description",
+          "method": "explicit"
+        },
+        {
+          "source_field": "project",
+          "target_field": "project_id",
+          "method": "source_label_reuse",
+          "message": "Reuse the exact supplied project label for grouping; this is not an inferred historical project identifier."
+        }
+      ],
+      "missing_required_fields": [
+        "project_id",
+        "submitted_by",
+        "date_submitted",
+        "linked_daily_report_ids"
+      ],
+      "schema_errors": [
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "project_id"
+          },
+          "message": "must have required property 'project_id'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "submitted_by"
+          },
+          "message": "must have required property 'submitted_by'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "date_submitted"
+          },
+          "message": "must have required property 'date_submitted'"
+        },
+        {
+          "instancePath": "",
+          "schemaPath": "#/required",
+          "keyword": "required",
+          "params": {
+            "missingProperty": "linked_daily_report_ids"
+          },
+          "message": "must have required property 'linked_daily_report_ids'"
+        }
+      ],
+      "blockers": [],
+      "unsupported_vocab": [
+        {
+          "field": "assignee",
+          "value": "Lead Architect",
+          "allowed_values": [
+            "Subcontractor",
+            "General Contractor",
+            "Architect",
+            "Engineer",
+            "Owner"
+          ]
+        },
+        {
+          "field": "status",
+          "value": "Closed",
+          "allowed_values": [
+            "Draft",
+            "Pending Review",
+            "Conflict Flagged",
+            "Approved",
+            "Rejected"
+          ]
+        },
+        {
+          "field": "conflict",
+          "value": "None",
+          "allowed_values": [
+            "Labor Discrepancy",
+            "Schedule Mismatch",
+            "Scope Variance",
+            "Cost Impact"
+          ]
+        }
+      ],
+      "input_errors": [],
+      "input_warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_model_input": true,
+      "canonical_blockers": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ]
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema."
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use."
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array."
+        }
+      ],
+      "canonical_input_errors": [],
+      "profile_schema_errors": [],
+      "warnings": [
+        {
+          "code": "missing_required_fields",
+          "fields": [
+            "project_id",
+            "submitted_by",
+            "date_submitted",
+            "linked_daily_report_ids"
+          ],
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "rfi_schema",
+          "message": "The partial candidate does not satisfy the current RFI schema.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "annotation_semantics_unresolved",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Clarify whether these values are initial state, expected answers, or display-only notes before model use.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "missing_daily_reports",
+          "message": "An explicit daily_reports array is required; absent context is not replaced with an empty array.",
+          "scope": "canonical_contract"
+        },
+        {
+          "code": "text_only_missing_context",
+          "message": "No date or submitter is filled when absent. Empty report arrays mean no daily-report evidence was supplied for this text-only run, not that reports do not exist."
+        },
+        {
+          "code": "annotations_excluded",
+          "fields": [
+            "assignee",
+            "status",
+            "conflict"
+          ],
+          "message": "Supplied assignee, status and conflict annotations are excluded from model inputs and remain unaccepted answer labels."
+        }
+      ],
+      "ready_for_full_canonical_input": false
+    }
+  ],
+  "limitations": [
+    "Readiness applies only to the explicitly labeled team-tc-text-only-v1 input profile, not the full RFI/report workflow contract.",
+    "The original ten TC source records are preserved. Exact source project labels are reused for grouping, without asserting a historical project identifier or event.",
+    "Missing submission dates, submitters and report evidence are not invented. Empty report arrays mean no report evidence is supplied for this run.",
+    "Assignee, status and conflict annotations remain separate from model inputs and are not finalized evaluation answers.",
+    "This text-only handoff does not test report discrepancies, state tracking, human approval enforcement, deployment, model accuracy or real project time savings."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "project": {
+    "name": "Lee-Whedon Memorial Library Expansion",
+    "number": "2025-008"
+  },
+  "people": [
+    { "id": "marcus-collins", "name": "Marcus Collins", "role": "gc", "company": null },
+    { "id": "robert-martin", "name": "Robert Martin", "role": "sub", "company": "LMC Plumbing" },
+    { "id": "carrie-wen", "name": "Carrie Wen", "role": "sub", "company": "Javen" }
+  ],
+  "companies": [
+    { "name": "Javen", "kind": "prime", "trade": "General construction", "parent": null, "aliases": ["Javen Construction"], "reviewer_role": null },
+    { "name": "LMC Plumbing", "kind": "prime", "trade": "Plumbing", "parent": null, "aliases": ["LMC"], "reviewer_role": null },
+    { "name": "McGrain Mechanical", "kind": "prime", "trade": "HVAC", "parent": null, "aliases": ["McGrain"], "reviewer_role": null },
+    { "name": "Erie Electric", "kind": "prime", "trade": "Electrical", "parent": null, "aliases": [], "reviewer_role": null },
+    { "name": "TME", "kind": "prime", "trade": "Site work", "parent": null, "aliases": ["TME Excavating"], "reviewer_role": null },
+    { "name": "Residential Steel", "kind": "sub-tier", "trade": "Structural steel", "parent": "Javen", "aliases": ["Javen-Residential Steel"], "reviewer_role": null },
+    { "name": "RD Fetch", "kind": "sub-tier", "trade": "Framing", "parent": "Javen", "aliases": ["Javen - RD Fetch"], "reviewer_role": null },
+    { "name": "RMG Roofing", "kind": "sub-tier", "trade": "Roofing", "parent": "Javen", "aliases": ["Javen - RMG", "RMG"], "reviewer_role": null },
+    { "name": "Newfane", "kind": "sub-tier", "trade": "Site regrading", "parent": "Javen", "aliases": ["Javen - Newfane"], "reviewer_role": null },
+    { "name": "NRenergy", "kind": "sub-tier", "trade": "Insulation", "parent": "Javen", "aliases": ["Javen - NRenergy"], "reviewer_role": null },
+    { "name": "Milton Rents", "kind": "sub-tier", "trade": "Equipment rental", "parent": "Javen", "aliases": ["Javen - Milton Rents"], "reviewer_role": null },
+    { "name": "Christa Construction", "kind": "construction_manager", "trade": "Construction management", "parent": null, "aliases": ["Christa CMA", "Christa"], "reviewer_role": "Construction manager" },
+    { "name": "Passero Architect", "kind": "design", "trade": "Architecture", "parent": null, "aliases": ["Passero", "Passero Associates"], "reviewer_role": "Architect" },
+    { "name": "EC4B Engineer", "kind": "design", "trade": "MEP engineering", "parent": null, "aliases": ["EC4B"], "reviewer_role": "MEP engineer" },
+    { "name": "Medina Library", "kind": "owner", "trade": null, "parent": null, "aliases": ["Lee-Whedon Memorial Library", "Lee-Whedon Library"], "reviewer_role": "Owner" }
+  ],
+  "join_requests": []
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "source_id": "rac-completion-2025",
+    "title": "City Council agenda packet — RAC completion item",
+    "publisher": "City of San Bruno",
+    "document_date": "2025-02-25",
+    "url": "https://www.sanbruno.ca.gov/AgendaCenter/ViewFile/Agenda/_02252025-2295",
+    "pdf_pages": [144, 145, 146],
+    "available": ["project parties", "final completion month"],
+    "limitations": ["Agenda packet includes a draft resolution; adoption has not been independently verified."]
+  },
+  {
+    "source_id": "rac-update-2022-01",
+    "title": "Advisory Committee Update",
+    "publisher": "City of San Bruno",
+    "document_date": "2022-01-19",
+    "url": "https://www.sanbrunocable.com/DocumentCenter/View/2858",
+    "pdf_pages": [5],
+    "available": ["119 of 137 RFIs resolved through 2022-01-14", "148 of 177 submittals reviewed"],
+    "limitations": ["Aggregate snapshot, not individual records", "Old planned completion date is not actual completion"]
+  },
+  {
+    "source_id": "rac-update-2023-03",
+    "title": "City Council Update",
+    "publisher": "City of San Bruno",
+    "document_date": "2023-03-28",
+    "url": "https://www.sanbruno.ca.gov/DocumentCenter/View/4686/RAC-CC-Update-03-28-23-FINAL",
+    "pdf_pages": [24, 25],
+    "available": ["selected RFI identifiers and topics", "potential change order context", "one wall/plumbing issue and solution narrative"],
+    "limitations": ["Not original RFI forms or message threads", "Work completion forecasts are not answer timestamps", "Downloaded and text-checked because web preview could not process the 14 MB PDF"]
+  },
+  {
+    "source_id": "rac-plans-in-janitorial-rfp-2026",
+    "title": "Janitorial Services RFP — floor-plan attachments",
+    "publisher": "City of San Bruno",
+    "document_date": "2026-04-10",
+    "url": "https://www.sanbruno.ca.gov/DocumentCenter/View/8801",
+    "pdf_pages": [47, 48],
+    "available": ["A2.3-1 first-floor plan", "A2.3-2 second-floor plan", "room labels and cross-references"],
+    "limitations": ["Later janitorial procurement, not original construction specifications", "Partial plans; not verified as-built", "No per-RFI document linkage"]
+  }
+]

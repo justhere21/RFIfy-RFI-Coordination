@@ -1,0 +1,12 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RFI (text-only profile)",
+  "type": "object",
+  "required": ["RFI_ID", "Title", "Simple_Problem"],
+  "additionalProperties": false,
+  "properties": {
+    "RFI_ID": { "type": "string", "minLength": 1, "description": "Unique RFI number (e.g., RFI-001)" },
+    "Title": { "type": "string", "minLength": 1, "description": "Short title of the RFI topic" },
+    "Simple_Problem": { "type": "string", "minLength": 1, "description": "Short description of the issue" }
+  }
+}

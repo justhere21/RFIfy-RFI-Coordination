@@ -1,0 +1,52 @@
+[
+  {
+    "rfi_id": "D023810",
+    "project_id": "P.S. 80 - QUEENS",
+    "title": "WINDOWS",
+    "submitted_by": "Lead Architect",
+    "date_submitted": "2026-10-01",
+    "description": "EXT. WORK window updates",
+    "spec_section": "",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "D023703",
+    "project_id": "THE PORT RICHMOND SCHOOL",
+    "title": "PLAYGROUND",
+    "submitted_by": "Civil Engineer",
+    "date_submitted": "2026-10-03",
+    "description": "RESO A PLAYGROUND UPGRADE",
+    "spec_section": "",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "D024045",
+    "project_id": "P.S. 56 - STATEN ISLAND",
+    "title": "ELECTRICAL",
+    "submitted_by": "Electrical Engineer",
+    "date_submitted": "2026-10-05",
+    "description": "IPDVS UPGRADES",
+    "spec_section": "",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "6361129-CN-01",
+    "project_id": "Seattle Permit Log",
+    "title": "Addressing",
+    "submitted_by": "Design Coordinator",
+    "date_submitted": "2026-10-07",
+    "description": "Establish use as and construct a single-family residence with attached garage.",
+    "spec_section": "",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "6361129-CN-02",
+    "project_id": "Seattle Permit Log",
+    "title": "Drainage",
+    "submitted_by": "Civil Engineer",
+    "date_submitted": "2026-10-09",
+    "description": "Drainage review for single-family residence.",
+    "spec_section": "",
+    "linked_daily_report_ids": []
+  }
+]

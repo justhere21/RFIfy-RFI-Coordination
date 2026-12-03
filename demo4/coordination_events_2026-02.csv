@@ -1,0 +1,10 @@
+event_id,topic,event_date,source_record_type,reference_number,summary,related_event_id,days_since_related,rfi_status
+EV-01,expansion_joint,2026-02-03,work_log,46e91ede-d04f-4130-b137-7611cb4c62cf,Verify existing roof assembly for expansion joint detail,,,no RFI record provided
+EV-02,expansion_joint,2026-02-11,note,bc1396a1-ccdb4947-9630-0c8674f8f95a,PM meeting discussion on fiberglass cornice and expansion joint,EV-01,8,no RFI record provided
+EV-03,utility_pole_disconnect,2026-02-10,work_log,e724cbe8-615c-4015-a5b8-f2156cd264bb,Verizon on site; crew expected within one week,,,no RFI record provided
+EV-04,utility_pole_disconnect,2026-02-19,note,5571db2c-f21f4d5e-8af5-5f926d099d4b,Waited on Spectrum; crew not on site at 5:30 pm,EV-03,9,no RFI record provided
+EV-05,roof_penetrations,2026-02-11,work_log,2dab40bb-6c28-438a-b0bf-2a4b0ecd1a99,LMC roof penetrations for roof drains,,,no RFI record provided
+EV-06,roof_penetrations,2026-02-12,work_log,d54e1722-fd65-4c3e-84d4-42baea89dc0b,McGrain mechanical roof penetrations and curbs,EV-05,1,no RFI record provided
+EV-07,broken_pipe,2026-02-18,work_log,2822b60a-ab65-4c78-ae4b-f4493187ff67,"Identified broken pipe to CM, said to be discovered 2/11/2026",,,no RFI record provided
+EV-08,steel_deck_schedule,2026-02-04,work_log,7b081ed0-bdbd-4408-9eb9-bbdb1013ed97,Steel deck and frames delivered two days early,,,no RFI record provided
+EV-09,steel_deck_schedule,2026-02-05,work_log,73479424-7659-4da2-b02d-01a274620db6,Began steel decking 2 days ahead of schedule,EV-08,1,no RFI record provided

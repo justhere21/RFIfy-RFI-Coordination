@@ -1,0 +1,122 @@
+{
+  "dataset_id": "demo2-lab-selected-tc-v1",
+  "provenance": "team_provided_case_summaries",
+  "input_profile": "team-tc-text-only-v1",
+  "valid": true,
+  "validation_scope": "Ten selected cases with team-supplied context, text-only structure, answer exclusion, exact ordered IDs and reproducibility only.",
+  "counts": {
+    "rfis": 10,
+    "daily_reports": 0,
+    "model_inputs": 10
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "rfi_id": "TC-01",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-01",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    },
+    {
+      "rfi_id": "TC-02",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-02",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    },
+    {
+      "rfi_id": "TC-03",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-03",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    },
+    {
+      "rfi_id": "TC-04",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-04",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    },
+    {
+      "rfi_id": "TC-05",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-05",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    },
+    {
+      "rfi_id": "TC-06",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-06",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    },
+    {
+      "rfi_id": "TC-07",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-07",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    },
+    {
+      "rfi_id": "TC-08",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-08",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    },
+    {
+      "rfi_id": "TC-09",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-09",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    },
+    {
+      "rfi_id": "TC-10",
+      "code": "text_only_context",
+      "message": "Text-only run: submission metadata and daily logs may be absent. It cannot verify RFI–log conflicts or elapsed-time claims."
+    },
+    {
+      "code": "team_supplied_case_context",
+      "rfi_id": "TC-10",
+      "message": "Case statements are supplied by the team, not independently verified against original drawings, specifications or human approval history. No supporting records are invented."
+    }
+  ],
+  "limitations": [
+    "Only the selected project labels and supplied case text are model inputs; source history and public-record provenance are not independently verified.",
+    "No expected status, reviewer or conflict labels are read by preparation or included in the model-input envelopes.",
+    "Dates, submitters, daily reports, drawing/specification evidence and human approval histories remain absent when not supplied.",
+    "The separate team answer key retains raw labels outside the application's output vocabulary; no automatic mapping or accuracy score is established.",
+    "Descriptions are copied from the matching peer-agency TC rows. The old five SYN2 fixtures and legacy roof/brick TC inputs remain separate collections."
+  ]
+}

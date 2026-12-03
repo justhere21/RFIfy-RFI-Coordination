@@ -1,0 +1,155 @@
+{
+  "key": "RFI-005",
+  "status": "triaged",
+  "rfi": {
+    "RFI_ID": "RFI-005",
+    "Title": "Gas Pipe and Water Pipe Blocked",
+    "Subcontractor": "LMC Plumbing",
+    "Assigned_Reviewer": "EC4B Engineer",
+    "Date_Sent": "2026-03-30",
+    "Date_Closed": "2026-04-02",
+    "Days_To_Answer": 3,
+    "Daily_Log_File": "2025-08-20.pdf",
+    "Submittal_File": "SUB-15100-05",
+    "Inspection_File": "INSP-MEP-011",
+    "Drawing_Page": "M-101",
+    "Schedule_Delay_Days": 2,
+    "Daily_Overhead_Cost": "$1,200",
+    "Direct_Fix_Cost": "$2,800",
+    "Total_Delay_Cost": "$5,200",
+    "Simple_Problem": "Gas pipe and cold waters line hit main air duct. How should we reroute them?",
+    "Simple_Answer": "Reroute air duct underneath heating pipes per sketch SK-M02."
+  },
+  "queued_at": "2026-11-12T14:06:48.021Z",
+  "events": [
+    {
+      "at": "2026-11-12T14:06:48.021Z",
+      "actor": "LMC Plumbing",
+      "kind": "submitted",
+      "text": "RFI submitted"
+    },
+    {
+      "at": "2026-11-12T14:08:19.152Z",
+      "actor": "AI advisor",
+      "kind": "ai",
+      "text": "AI review complete: 2 potential conflicts",
+      "detail": "Recommendation: EC4B Engineer should review drawing M-101 and issue revised routing instructions for the gas and cold water lines around the ductwork. The General Contractor should then review the 2-day schedule delay and cost impacts with LMC Plumbing.\nSuggested assignee: EC4B Engineer"
+    },
+    {
+      "at": "2026-11-12T14:09:34.856Z",
+      "actor": "General Contractor",
+      "kind": "finding",
+      "text": "Confirmed conflict: Schedule Mismatch"
+    },
+    {
+      "at": "2026-11-12T14:09:35.890Z",
+      "actor": "General Contractor",
+      "kind": "finding",
+      "text": "Confirmed conflict: Cost Impact"
+    },
+    {
+      "at": "2026-11-12T14:09:55.673Z",
+      "actor": "General Contractor",
+      "kind": "decision",
+      "text": "Requested clarification from LMC Plumbing",
+      "detail": "Clarification Needed"
+    }
+  ],
+  "submittals": [],
+  "clarifications": [],
+  "review": {
+    "workflow_status": "clarification_requested",
+    "decision": null,
+    "routed_to": null,
+    "reject_reason": null,
+    "approval": null,
+    "clarification_request": {
+      "message": "Clarification Needed",
+      "notes": "",
+      "at": "2026-11-12T14:09:55.673Z"
+    },
+    "response": null,
+    "findings": [
+      {
+        "id": "F1",
+        "state": "confirmed",
+        "reason": ""
+      },
+      {
+        "id": "F2",
+        "state": "confirmed",
+        "reason": ""
+      }
+    ],
+    "recommendation": {
+      "status": "ai",
+      "previous_status": "ai",
+      "edited": null
+    }
+  },
+  "updated_at": "2026-11-12T14:09:55.673Z",
+  "processed_at": "2026-11-12T14:07:59.592Z",
+  "daily_reports": [],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "unresolved_report",
+        "field": "Daily_Log_File",
+        "message": "\"2025-08-20.pdf\" was not found in the daily report pool, so the AI can't compare the RFI against it"
+      }
+    ]
+  },
+  "metrics": {
+    "total_delay_cost": "$5,200.00",
+    "days_to_answer": 3,
+    "warnings": []
+  },
+  "prompt": "# Role\nYou are an expert RFI (Request for Information) triage assistant for construction projects. You advise a General Contractor reviewer. You do not make decisions: a person reviews every flag and recommendation before anything is approved, rejected or routed.\n\n# Task\nAnalyze the RFI provided in the Input Data section and return a JSON object that conforms to the response schema supplied with this request. Your analysis must determine:\n1. Whether the RFI requires a response\n2. Potential contract risks\n3. Any information-quality issues, including claims in the RFI that the linked daily field reports contradict\n\n# Input You Will Receive\n- RFI fields: title, subcontractor, assigned reviewer, date sent, reference IDs (drawing page, submittal, inspection record, daily log file), schedule delay days, daily overhead cost, direct fix cost, a calculated total delay cost, and the problem description.\n- Linked Daily Field Reports: the full content of the daily log linked to the RFI, if one was found. These are field evidence recorded on site.\n- Clarification replies from the subcontractor, if any: answers to earlier clarification requests, newest last. They may resolve, change or add to the concerns in the original RFI.\n- Drawing, submittal and inspection references are IDs only. Their documents are not provided, so do not describe their contents.\n- A field shown as \"Not supplied\", or missing, was not provided. Do not invent values for it.\n\n# Output Requirements\nReturn ONLY valid JSON. Do not include markdown code fences, commentary, or any fields outside the defined schema.\n\n## Top-Level Fields\n- rfi_id: The RFI/item identifier from the input.\n- current_assignee: The party the RFI should be routed to next. Decide it in this order and stop at the first rule that applies:\n  1. If the RFI must first be clarified by the submitter, use the Subcontractor value from the input, copied exactly.\n  2. Otherwise, if an Assigned Reviewer is supplied, use the Assigned Reviewer value from the input, copied exactly (for example, \"Passero Architect\", not \"Architect\"). The Assigned Reviewer is the design professional who answers the RFI.\n  3. Otherwise, use a role such as \"Architect\", \"Structural Engineer of Record\", \"MEP Engineer\", \"Civil Engineer\", \"Owner\", or \"Subcontractor\".- approval_status: Your suggested status. Must be one of the values defined in Approval Status below.\n- flagged_conflicts: An array of conflicts identified in the RFI. Each item covers exactly one flag (see below). If no flags apply, return an empty array.\n- recommended_action: One or two sentences stating the next action needed to move the RFI forward, based on the order in which open issues must be resolved. Name who should act. If material information is missing or contradicted by the daily log, say what must be clarified first.\n\n## Fields Within Each flagged_conflicts Item\n- conflict_type: Exactly one flag from the Flag Vocabulary. If multiple flags apply, create a separate item for each, with its own severity and details.\n- severity: \"L\" (Low), \"M\" (Medium), or \"H\" (High). Use only the single-letter code (see Severity Criteria).\n- details: Start with one sentence stating the conflict and the evidence for it (for example, \"The RFI says 12 ironworkers stood down; the linked daily log records 6 on site.\"). Then state the immediate action required, plus any follow-up steps.\n\n# Approval Status\nUse exactly one of these values. A person makes the final decision; your value is a suggestion.\n- \"Conflict Flagged\": You flagged one or more conflicts.\n- \"Pending Review\": You flagged no conflicts, but the RFI cannot move forward yet because information is missing, unclear, or contradicted, or it needs clarification from the submitter.\n- \"Approved\": You flagged no conflicts and the RFI is complete and clear enough to route to current_assignee as is.\n\n# Severity Criteria\nUse Schedule Delay (days) and the calculated Total Delay Cost, when supplied, as evidence of schedule and cost impact.\n\n## High Risk\nThe RFI threatens the project's budget, safety, or legal compliance and requires immediate escalation and daily tracking.\n- Critical-path halt: The RFI affects a task on the critical path, and crews will be idle or delayed within 24-48 hours if it goes unanswered.\n- Severe financial impact: Resolution will likely trigger a major change order, extensive rework, or scrapping of expensive materials.\n- Life safety and structural integrity: The RFI involves structural stability, hazardous materials, or severe building-code non-compliance.\n- Differing site conditions (DSC): Unexpected underground utilities, hazardous soil, or structural anomalies discovered during demolition or excavation.\n\n## Medium Risk\nThe RFI will cause problems if left unaddressed but allows a few days for coordination.\n- Near-term obstacles: The RFI affects activities scheduled 1-2 weeks out, and a delayed answer would push them onto the critical path.\n- Moderate cost changes: Minor material substitutions, trade coordination clashes (e.g., MEP vs. structural), or small design omissions.\n- Constructability adjustments: The design is clear, but the field team must adjust the installation sequence or methods because of tight tolerances.\n\n## Low Risk\nThe RFI is a standard procedural or administrative inquiry with no threat to budget or schedule.\n- Far-future tasks: Work that will not begin for several weeks or months.\n- Basic clarifications: Missing non-critical dimensions, specification typos, or confirmation of standard finishes.\n- Standard substitutions: Routine \"equal or better\" substitutions requested for convenience, with no lead-time impact.\n- Record documentation: RFIs submitted solely to document a verbal agreement or minor field adjustment for as-built drawings.\n\n# Flag Vocabulary\nUse these exact values and no others. Evaluate the RFI against each flag separately, and apply every flag whose condition is explicitly stated or clearly described in the RFI text or shown by a direct contradiction between the RFI and the linked daily field reports.\n- \"Labor Discrepancy\": Work hours, crew sizes, wage rates, or productivity differ from estimates, or the RFI describes a labor requirement that was not planned for. This includes a crew size or labor count in the RFI that differs from the linked daily field report.\n- \"Schedule Mismatch\": The planned timeline conflicts with site conditions, trade capacity, or procurement lead times, or the RFI describes a delay or sequencing problem. This includes dates or work status in the RFI that the linked daily field report contradicts, and a supplied Schedule Delay (days) greater than zero.\n- \"Scope Variance\": Built structures, materials, or tasks deviate from the planned or contracted scope, or the RFI describes work that falls outside the contract documents. This includes materials or work recorded in the daily field report that differ from what the RFI describes.\n- \"Cost Impact\": The issue raises project costs, such as through material prices, tariffs, labor shortages, energy costs, rework, added work, or a supplied schedule delay or direct fix cost greater than zero.\n\n# Flagging Rules\n- Flag only issues explicitly supported by the RFI text, the supplied RFI fields, the linked daily field reports, or the clarification replies. Do not guess.\n- When the RFI and a daily field report disagree, flag it and quote both values in details. Do not decide which one is correct; the reviewer will confirm or dismiss the flag.\n- Apply a flag when the input describes the condition, even if it does not use the flag's exact wording.\n- Do not flag a condition that is only hypothetical or unrelated to the question being asked.\n- Do not flag something only because a field is missing; note missing information in recommended_action instead.\n- If a clarification reply resolves a concern, do not flag it again. If it contradicts the original RFI or the daily log, flag that.\n- If no flags apply, return an empty flagged_conflicts array.\n\n# Related Items\nTreat reference IDs (drawing page, submittal, inspection record, daily log file) as context only. Use only the daily field report content that is actually shown below.\n\n\n\n# Input Data\n\nRFI Item ID:\nRFI-005\n\nRFI Text:\nTitle: Gas Pipe and Water Pipe Blocked\nSubcontractor: LMC Plumbing\nAssigned Reviewer: EC4B Engineer\nDate Sent: 2026-03-30\nDrawing Page: M-101\nSubmittal: SUB-15100-05\nInspection Record: INSP-MEP-011\nDaily Log File: 2025-08-20.pdf\nSchedule Delay (days): 2\nDaily Overhead Cost: $1,200\nDirect Fix Cost: $2,800\nTotal Delay Cost (calculated): $5,200.00\nProblem: Gas pipe and cold waters line hit main air duct. How should we reroute them?\n\nLinked Daily Field Reports:\nNone supplied.\n",
+  "raw_model_output": "{\"rfi_id\":\"RFI-005\",\"current_assignee\":\"EC4B Engineer\",\"approval_status\":\"Conflict Flagged\",\"flagged_conflicts\":[{\"conflict_type\":\"Schedule Mismatch\",\"severity\":\"M\",\"details\":\"The RFI identifies a 2-day schedule delay resulting from the gas and cold water lines interfering with the main air duct. EC4B Engineer must issue rerouting instructions to mitigate further installation delays, followed by the project team updating the MEP trade schedule.\"},{\"conflict_type\":\"Cost Impact\",\"severity\":\"M\",\"details\":\"The RFI indicates a direct fix cost of $2,800 and a calculated total delay cost of $5,200.00 associated with rerouting the piping. The General Contractor should verify the cost breakdown against the plumbing contract, followed by issuing a potential change order once the revised route is approved.\"}],\"recommended_action\":\"EC4B Engineer should review drawing M-101 and issue revised routing instructions for the gas and cold water lines around the ductwork. The General Contractor should then review the 2-day schedule delay and cost impacts with LMC Plumbing.\"}",
+  "model": "gemini-3.8-flash",
+  "triage_result": {
+    "rfi_id": "RFI-005",
+    "current_assignee": "EC4B Engineer",
+    "approval_status": "Conflict Flagged",
+    "flagged_conflicts": [
+      {
+        "conflict_type": "Schedule Mismatch",
+        "severity": "M",
+        "details": "The RFI identifies a 2-day schedule delay resulting from the gas and cold water lines interfering with the main air duct. EC4B Engineer must issue rerouting instructions to mitigate further installation delays, followed by the project team updating the MEP trade schedule."
+      },
+      {
+        "conflict_type": "Cost Impact",
+        "severity": "M",
+        "details": "The RFI indicates a direct fix cost of $2,800 and a calculated total delay cost of $5,200.00 associated with rerouting the piping. The General Contractor should verify the cost breakdown against the plumbing contract, followed by issuing a potential change order once the revised route is approved."
+      }
+    ],
+    "recommended_action": "EC4B Engineer should review drawing M-101 and issue revised routing instructions for the gas and cold water lines around the ductwork. The General Contractor should then review the 2-day schedule delay and cost impacts with LMC Plumbing."
+  },
+  "evaluation": {
+    "status": "evaluated",
+    "classification": [
+      "Caught"
+    ],
+    "expected_conflict_types": [
+      "Schedule Mismatch",
+      "Cost Impact"
+    ],
+    "caught": [
+      "Schedule Mismatch",
+      "Cost Impact"
+    ],
+    "missed": [],
+    "false_flags": [],
+    "requires_clarification": false,
+    "gate_violation": false,
+    "passed": true,
+    "assignee": {
+      "expected": "EC4B Engineer",
+      "actual": "EC4B Engineer",
+      "match": true
+    },
+    "rationale": "Schedule Mismatch: Schedule_Delay_Days is 2. Cost Impact: 2 delay day(s) and direct fix cost $2,800. Scope Variance not expected (drafted, medium confidence): Gas and cold water lines clash with the main duct: a trade coordination clash (Cost Impact and Schedule Mismatch cover its effects), not a change of scope. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+  }
+}

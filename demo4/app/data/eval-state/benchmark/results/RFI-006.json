@@ -1,0 +1,179 @@
+{
+  "key": "RFI-006",
+  "status": "triaged",
+  "rfi": {
+    "RFI_ID": "RFI-006",
+    "Title": "Zone 3 Wall Framing & Pipe Clearance",
+    "Subcontractor": "LMC Plumbing",
+    "Assigned_Reviewer": "Passero Architect",
+    "Date_Sent": "2025-08-07",
+    "Date_Closed": "2025-08-11",
+    "Days_To_Answer": 4,
+    "Daily_Log_File": "2025-08-07.pdf",
+    "Submittal_File": "SUB-06-01",
+    "Inspection_File": "INSP-GEN-006",
+    "Drawing_Page": "A-101",
+    "Schedule_Delay_Days": 0,
+    "Daily_Overhead_Cost": "$1,200.00",
+    "Direct_Fix_Cost": "$2,100.00",
+    "Total_Delay_Cost": "$2,100.00",
+    "Simple_Problem": "Wall studs conflict with pipe openings in Zone 3.",
+    "Simple_Answer": "Add steel header support framing around opening per sketch SK-A06."
+  },
+  "company": "LMC Plumbing",
+  "uploaded_by": {
+    "id": "marcus-collins",
+    "name": "Marcus Collins",
+    "company": null,
+    "role": "gc"
+  },
+  "on_behalf": true,
+  "submission_id": "SUB-mwoe6cmy-2",
+  "content_hash": "12f59b50259",
+  "queued_at": "2026-11-20T03:00:44.028Z",
+  "events": [
+    {
+      "at": "2026-11-20T03:00:44.028Z",
+      "actor": "Marcus Collins",
+      "kind": "submitted",
+      "text": "Uploaded by Marcus Collins on behalf of LMC Plumbing",
+      "visible": "all",
+      "detail_visible": "all"
+    },
+    {
+      "at": "2026-11-20T03:02:46.782Z",
+      "actor": "System",
+      "kind": "system",
+      "text": "Imported as already answered",
+      "visible": "all",
+      "detail_visible": "all"
+    },
+    {
+      "at": "2026-11-20T03:02:46.782Z",
+      "actor": "AI advisor",
+      "kind": "ai",
+      "text": "AI review complete: 2 potential conflicts",
+      "detail": "Recommendation: Passero Architect should review drawing A-101 and issue framing modification details to resolve the stud conflict with Zone 3 pipe openings, while Christa Construction assesses the $2,100.00 direct fix cost claim.\nSuggested assignee: Passero Architect",
+      "visible": "gc",
+      "detail_visible": "gc"
+    }
+  ],
+  "files": [],
+  "clarifications": [],
+  "review": {
+    "workflow_status": "answered",
+    "decision": "answered before upload",
+    "routed_to": null,
+    "reject_reason": null,
+    "approval": null,
+    "clarification_request": null,
+    "response": {
+      "answer": "Add steel header support framing around opening per sketch SK-A06.",
+      "date_closed": "2025-08-11",
+      "days_to_answer": 4,
+      "at": "2026-11-20T03:02:46.782Z"
+    },
+    "findings": [
+      {
+        "id": "F1",
+        "state": "dismissed",
+        "reason": "Imported as already answered"
+      },
+      {
+        "id": "F2",
+        "state": "dismissed",
+        "reason": "Imported as already answered"
+      }
+    ]
+  },
+  "evidence": {
+    "items": [],
+    "signature": "",
+    "warnings": [
+      {
+        "code": "log_day_missing",
+        "field": "Daily_Log_File",
+        "message": "No daily log for 2025-08-07 has been uploaded yet. It is matched automatically when it arrives."
+      }
+    ]
+  },
+  "updated_at": "2026-11-20T03:02:46.783Z",
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "log_day_missing",
+        "field": "Daily_Log_File",
+        "message": "No daily log for 2025-08-07 has been uploaded yet. It is matched automatically when it arrives."
+      }
+    ]
+  },
+  "metrics": {
+    "total_delay_cost": "$2,100.00",
+    "days_to_answer": 4,
+    "warnings": []
+  },
+  "processed_at": "2026-11-20T03:02:04.804Z",
+  "evidence_changed": false,
+  "recommendation": {
+    "assignee": "Passero Architect",
+    "role": "Architect",
+    "to_submitter": false,
+    "action": "Passero Architect should review drawing A-101 and issue framing modification details to resolve the stud conflict with Zone 3 pipe openings, while Christa Construction assesses the $2,100.00 direct fix cost claim.",
+    "suggested_status": "Conflict Flagged"
+  },
+  "prompt": "# Role\nYou are an expert RFI (Request for Information) triage assistant for construction projects. You advise a General Contractor reviewer. You do not make decisions: a person reviews every flag and recommendation before anything is approved, rejected or routed.\n\n# Task\nAnalyze the RFI in the Input Data section and return a JSON object that conforms to the response schema supplied with this request. Work it out yourself from what the RFI says and what the evidence shows:\n1. What the RFI actually asks, and whether it can be answered as written.\n2. Which of its factual claims (dates, crew sizes, hours, work status, what was found or installed) the linked daily log entries support or contradict.\n3. Which risks are real for the budget, schedule, scope and labor.\n4. Who has to act next.\n\n# Input You Will Receive\n- RFI fields: title, submitting company, assigned reviewer, date sent, reference IDs, schedule delay days, daily overhead cost, direct fix cost, a calculated total delay cost, and the problem description.\n- Linked daily log evidence: work-log lines and notes recorded on site, each with its reference number, date, company or crew, workers and hours, and text. Only entries dated on or before the RFI's Date Sent are included. Day summaries give the weather, the weather-delay flag and the day's total workers and hours. The input says who uploaded the logs; logs uploaded by the submitting company are its own record, not independent evidence.\n- Clarification replies from the submitter, if any, newest last. They may resolve, change or add to the concerns in the original RFI.\n- Material added by the reviewer, if any (descriptions only).\n- The project directory: the exact names of the parties the RFI can be assigned to, with each party's role.\n- Drawing, submittal and inspection references are IDs only. Their documents are not provided, so do not describe their contents.\n- A field shown as \"Not supplied\", or missing, was not provided. Do not invent values for it.\n\n# Output Requirements\nReturn ONLY valid JSON. Do not include markdown code fences, commentary, or any fields outside the defined schema.\n\n## Top-Level Fields\n- rfi_id: The RFI identifier from the input.\n- current_assignee: The party who must act next, written exactly as it appears in the project directory list. Decide it yourself:\n  - If the RFI cannot be answered as written (the question is unclear, key information is missing, or the evidence contradicts it so that the submitter must confirm the facts before anyone can answer), choose the submitting company.\n  - Otherwise choose the party whose role answers this kind of question. That is usually the Assigned Reviewer, but choose another listed party when the content clearly needs them (for example, the owner for utility coordination or a construction manager for a change order).\n- approval_status: Your suggested status (see Approval Status).\n- flagged_conflicts: One item per issue you find. If none apply, return an empty array.\n- recommended_action: One or two sentences stating the next action, who should take it, and what must be clarified first if anything.\n\n## Fields Within Each flagged_conflicts Item\n- conflict_type: Exactly one flag from the Flag Vocabulary. If several apply, make a separate item for each.\n- severity: \"L\", \"M\" or \"H\" (see Severity Criteria).\n- details: Start with one sentence stating the conflict and its evidence, quoting both values when the RFI and a log disagree (for example, \"The RFI says 12 ironworkers stood down; the 2/19 work log records 6 on site.\"). Then state the immediate action required.\n- evidence_refs: The reference numbers of the log entries the flag relies on, copied exactly from the evidence list. Use an empty array when the flag rests on the RFI alone. Never cite a reference number that is not in the input.\n\n# Approval Status\nA person makes the final decision; your value is a suggestion.\n- \"Conflict Flagged\": You flagged one or more conflicts.\n- \"Pending Review\": You flagged no conflicts, but the RFI cannot move forward yet because information is missing, unclear or contradicted, or the submitter must clarify it.\n- \"Approved\": You flagged no conflicts and the RFI is complete and clear enough to route to current_assignee as is.\n\n# Severity Criteria\n## High Risk\nThe RFI threatens the budget, safety or legal compliance and needs immediate escalation.\n- Critical-path halt: crews idle or delayed within 24-48 hours if unanswered.\n- Severe financial impact: a likely major change order, extensive rework or scrapped materials.\n- Life safety and structural integrity, hazardous materials, or serious code non-compliance.\n- Differing site conditions: unexpected utilities, hazardous soil or structural anomalies.\n## Medium Risk\nProblems if left unaddressed, but a few days for coordination.\n- Activities 1-2 weeks out that a late answer would push onto the critical path.\n- Moderate cost changes: minor substitutions, trade coordination clashes, small design omissions.\n- Constructability adjustments to sequence or methods.\n## Low Risk\nProcedural or administrative, with no threat to budget or schedule.\n- Work weeks or months away, basic clarifications, routine substitutions, record documentation.\n\n# Flag Vocabulary\nUse these exact values and no others. Judge each one from what the RFI and the evidence actually describe.\n- \"Labor Discrepancy\": Crew sizes, hours, wage rates or productivity in the RFI differ from what was planned or from what the linked logs record, or the RFI describes labor that was not planned for.\n- \"Schedule Mismatch\": The RFI describes or claims a delay, stand-down or sequencing problem, or a linked log contradicts a date or work status the RFI states.\n- \"Scope Variance\": Built work deviates from the drawings or contract, the RFI proposes doing different work, or the work falls outside the contract (for example, repairing damage caused by others).\n- \"Cost Impact\": The issue adds cost, such as repair, rework, added work, idle time or delay overhead, as claimed in the RFI or shown by the evidence.\n\n# Flagging Rules\n- Reason from the content. Do not flag a type only because a number field is filled in, and do not skip one only because a field is empty; a claimed delay or cost is a claim to weigh like any other.\n- Flag only what the RFI, its fields, the linked evidence or the clarification replies support. Do not guess.\n- When the RFI and a log entry disagree, flag it and quote both values. Do not decide which is correct; the reviewer will confirm or dismiss the flag.\n- Apply a flag when the input describes the condition, even without the flag's exact wording.\n- Do not flag a condition that is only hypothetical or unrelated to the question.\n- Do not flag something only because information is missing; say what is missing in recommended_action.\n- If a clarification reply resolves a concern, do not flag it again. If it contradicts the RFI or a log, flag that.\n- Absence of log entries is not evidence that no conflict exists.\n\n# Input Data\n\nRFI Item ID:\nRFI-006\n\nRFI Text:\nTitle: Zone 3 Wall Framing & Pipe Clearance\nSubmitting company: LMC Plumbing\nAssigned Reviewer: Passero Architect\nDate Sent: 2025-08-07\nDrawing Page: A-101\nSubmittal: SUB-06-01\nInspection Record: INSP-GEN-006\nDaily Log Day: 2025-08-07.pdf\nSchedule Delay (days): 0\nDaily Overhead Cost: $1,200.00\nDirect Fix Cost: $2,100.00\nTotal Delay Cost (calculated): $2,100.00\nProblem: Wall studs conflict with pipe openings in Zone 3.\n\nProject directory (choose current_assignee from these exact names):\n- LMC Plumbing — submitting company (choose it if it must clarify first)\n- Christa Construction — Construction manager\n- Passero Architect — Architect\n- EC4B Engineer — MEP engineer\n- Medina Library — Owner\n\nLinked daily log evidence:\nNone linked. Absence of logs is not evidence that no conflict exists.",
+  "raw_model_output": "{\n  \"rfi_id\": \"RFI-006\",\n  \"current_assignee\": \"Passero Architect\",\n  \"approval_status\": \"Conflict Flagged\",\n  \"flagged_conflicts\": [\n    {\n      \"conflict_type\": \"Cost Impact\",\n      \"severity\": \"M\",\n      \"details\": \"The RFI claims a direct fix cost of $2,100.00 resulting from wall studs conflicting with pipe openings in Zone 3. Christa Construction must review and substantiate this cost impact against the contract scope.\",\n      \"evidence_refs\": []\n    },\n    {\n      \"conflict_type\": \"Scope Variance\",\n      \"severity\": \"M\",\n      \"details\": \"The RFI identifies a trade coordination conflict where wall studs obstruct pipe openings in Zone 3, requiring framing modifications or layout deviations from drawing A-101. Passero Architect must evaluate the framing condition and provide revised clearance or header details.\",\n      \"evidence_refs\": []\n    }\n  ],\n  \"recommended_action\": \"Passero Architect should review drawing A-101 and issue framing modification details to resolve the stud conflict with Zone 3 pipe openings, while Christa Construction assesses the $2,100.00 direct fix cost claim.\"\n}",
+  "model": "gemini-3.8-flash",
+  "triage_result": {
+    "rfi_id": "RFI-006",
+    "current_assignee": "Passero Architect",
+    "approval_status": "Conflict Flagged",
+    "flagged_conflicts": [
+      {
+        "conflict_type": "Cost Impact",
+        "severity": "M",
+        "details": "The RFI claims a direct fix cost of $2,100.00 resulting from wall studs conflicting with pipe openings in Zone 3. Christa Construction must review and substantiate this cost impact against the contract scope.",
+        "evidence_refs": []
+      },
+      {
+        "conflict_type": "Scope Variance",
+        "severity": "M",
+        "details": "The RFI identifies a trade coordination conflict where wall studs obstruct pipe openings in Zone 3, requiring framing modifications or layout deviations from drawing A-101. Passero Architect must evaluate the framing condition and provide revised clearance or header details.",
+        "evidence_refs": []
+      }
+    ],
+    "recommended_action": "Passero Architect should review drawing A-101 and issue framing modification details to resolve the stud conflict with Zone 3 pipe openings, while Christa Construction assesses the $2,100.00 direct fix cost claim."
+  },
+  "evaluation": {
+    "status": "evaluated",
+    "set": "benchmark",
+    "classification": [
+      "Caught",
+      "False Flag"
+    ],
+    "expected_conflict_types": [
+      "Cost Impact"
+    ],
+    "caught": [
+      "Cost Impact"
+    ],
+    "missed": [],
+    "false_flags": [
+      "Scope Variance"
+    ],
+    "requires_clarification": false,
+    "gate_violation": false,
+    "passed": false,
+    "assignee": {
+      "expected": "Passero Architect",
+      "actual": "Passero Architect",
+      "match": true
+    },
+    "clarification": null,
+    "evidence": null,
+    "fully_correct": false,
+    "rationale": "Cost Impact: direct fix cost $2,100. Scope Variance not expected (drafted, medium confidence): Wall studs conflict with pipe openings: a coordination clash between framing and plumbing. The RFI doesn't propose different work; the added steel headers appear only in the answer, which the AI doesn't see. Same call for all 20 zone RFIs. Labor Discrepancy: not expected; the RFI gives no labor figures and no daily log content is available. requires_clarification: false; the RFI was answered directly without a clarification round."
+  }
+}

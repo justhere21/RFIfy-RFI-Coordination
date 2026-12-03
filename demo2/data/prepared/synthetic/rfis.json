@@ -1,0 +1,72 @@
+[
+  {
+    "rfi_id": "TC-01",
+    "project_id": "P.S. 80 - QUEENS",
+    "title": "Window updates",
+    "description": "Window replacement updates. The window size and plan match the architect's drawings correctly with no problems.",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "TC-02",
+    "project_id": "PORT RICHMOND SCHOOL",
+    "title": "Playground upgrade",
+    "description": "Playground upgrade project. The contractor added extra asphalt paving outside the agreed work boundary area.",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "TC-03",
+    "project_id": "P.S. 56 - STATEN ISLAND",
+    "title": "Security and electrical upgrade",
+    "description": "Security and electrical upgrade. The new electrical box blocks the hallway fire safety clearance rule.",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "TC-04",
+    "project_id": "Seattle Permit Log",
+    "title": "Building a new house",
+    "description": "Building a new single-family house with a garage. All site rules and zoning requirements are fully met.",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "TC-05",
+    "project_id": "Seattle Permit Log",
+    "title": "Water drainage check",
+    "description": "Water drain check for the house. The proposed yard heigh is three feet higher than the maximum allowed limit.",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "TC-06",
+    "project_id": "J.H.S. 50 - BROOKLYN",
+    "title": "Building structural support",
+    "description": "Building structural support elements. The steel beam spacing does not match the foundation load calculations.",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "TC-07",
+    "project_id": "P.S. 96 - BRONX",
+    "title": "Parapet wall repairs",
+    "description": "Parapet wall repairs and exterior work. The contractor's work schedule finishes four weeks after the school reopens.",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "TC-08",
+    "project_id": "Seattle Permit Log",
+    "title": "Energy and AC check",
+    "description": "Energy and AC check for the permit. The air duct layout conflicts with the ceiling clearance space rules.",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "TC-09",
+    "project_id": "Seattle Permit Log",
+    "title": "House structure plan check",
+    "description": "House structure plan check. The shear wall placemet fails the weight and wind load calculation rules.",
+    "linked_daily_report_ids": []
+  },
+  {
+    "rfi_id": "TC-10",
+    "project_id": "Seattle Permit Log",
+    "title": "City zoning height check",
+    "description": "City zoning height check. The highest point of the roof goes over the neighborhood height limit.",
+    "linked_daily_report_ids": []
+  }
+]
