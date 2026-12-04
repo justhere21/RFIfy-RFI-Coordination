@@ -2,7 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 
-export const usingBlob = Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+const BLOB_TOKEN = process.env.BLOB_READ_WRITE_TOKEN || Object.entries(process.env).find(([k, v]) => k.endsWith("_READ_WRITE_TOKEN") && String(v).startsWith("vercel_blob_"))?.[1] || null;
+export const usingBlob = Boolean(BLOB_TOKEN);
 const LOCAL_DIR = process.env.LOCAL_FILES_DIR || path.join(process.cwd(), ".data", "files");
 
 export const MAX_FILE_BYTES = 4 * 1024 * 1024;
@@ -29,7 +30,7 @@ export async function putFile(folder, name, buffer) {
   if (process.env.VERCEL && !usingBlob) throw new Error("File storage isn't connected. Add Vercel Blob to this Vercel project.");
   if (usingBlob) {
     const { put } = await import("@vercel/blob");
-    const blob = await put(`rfify/${folder}/${stored}`, buffer, { access: "public", addRandomSuffix: true, contentType: contentTypeOf(name) });
+    const blob = await put(`rfify/${folder}/${stored}`, buffer, { access: "public", addRandomSuffix: true, contentType: contentTypeOf(name), token: BLOB_TOKEN });
     return { id, name: safeName(name), size: buffer.length, url: blob.url };
   }
   const dir = path.join(LOCAL_DIR, folder);

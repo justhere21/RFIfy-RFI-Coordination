@@ -2,8 +2,30 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 
-const REDIS_URL = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
-const REDIS_TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
+function findEnv(suffixes) {
+  for (const suffix of suffixes) {
+    if (process.env[suffix]) return process.env[suffix];
+    const key = Object.keys(process.env).find((k) => k.endsWith(`_${suffix}`) && process.env[k]);
+    if (key) return process.env[key];
+  }
+  return null;
+}
+
+function fromRedisUrl() {
+  const raw = findEnv(["KV_URL", "REDIS_URL", "UPSTASH_REDIS_URL"]);
+  if (!raw) return {};
+  try {
+    const u = new URL(raw);
+    if (!/upstash\.io$/.test(u.hostname) || !u.password) return {};
+    return { url: `https://${u.hostname}`, token: decodeURIComponent(u.password) };
+  } catch {
+    return {};
+  }
+}
+
+const derived = fromRedisUrl();
+const REDIS_URL = findEnv(["KV_REST_API_URL", "UPSTASH_REDIS_REST_URL"]) || derived.url;
+const REDIS_TOKEN = findEnv(["KV_REST_API_TOKEN", "UPSTASH_REDIS_REST_TOKEN"]) || derived.token;
 export const usingRedis = Boolean(REDIS_URL && REDIS_TOKEN);
 const HASH = process.env.STATE_KEY || "rfify:state";
 const LOCAL_FILE = process.env.LOCAL_STATE_FILE || path.join(process.cwd(), ".data", "state.json");
@@ -43,7 +65,10 @@ export class State {
   }
 
   async load() {
-    if (process.env.VERCEL && !usingRedis) throw new Error("Storage isn't connected. Add Upstash Redis to this Vercel project.");
+    if (process.env.VERCEL && !usingRedis) {
+      const seen = Object.keys(process.env).filter((k) => /KV|REDIS|UPSTASH/i.test(k));
+      throw new Error(`Storage isn't connected. Connect Upstash Redis to this Vercel project, then redeploy.${seen.length ? ` Found ${seen.join(", ")}, but no Upstash REST URL and token.` : " No Redis settings were found."}`);
+    }
     if (usingRedis) {
       const [flat] = await redis([["HGETALL", HASH]]);
       for (let i = 0; i + 1 < (flat ?? []).length; i += 2) this.raw.set(flat[i], flat[i + 1]);
