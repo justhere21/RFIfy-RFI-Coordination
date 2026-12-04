@@ -1,0 +1,103 @@
+import fs from "node:fs";
+import path from "node:path";
+import crypto from "node:crypto";
+
+const REDIS_URL = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
+const REDIS_TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
+export const usingRedis = Boolean(REDIS_URL && REDIS_TOKEN);
+const HASH = process.env.STATE_KEY || "rfify:state";
+const LOCAL_FILE = process.env.LOCAL_STATE_FILE || path.join(process.cwd(), ".data", "state.json");
+
+async function redis(commands) {
+  const res = await fetch(`${REDIS_URL}/pipeline`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${REDIS_TOKEN}`, "Content-Type": "application/json" },
+    body: JSON.stringify(commands)
+  });
+  if (!res.ok) throw new Error(`Storage request failed (${res.status})`);
+  const out = await res.json();
+  return out.map((r, i) => {
+    if (r.error) throw new Error(`Storage ${commands[i][0]} failed: ${r.error}`);
+    return r.result;
+  });
+}
+
+function readLocal() {
+  try { return JSON.parse(fs.readFileSync(LOCAL_FILE, "utf8")); } catch { return {}; }
+}
+
+function writeLocal(fields) {
+  const current = readLocal();
+  Object.assign(current, fields);
+  fs.mkdirSync(path.dirname(LOCAL_FILE), { recursive: true });
+  const tmp = `${LOCAL_FILE}.${process.pid}.tmp`;
+  fs.writeFileSync(tmp, JSON.stringify(current));
+  fs.renameSync(tmp, LOCAL_FILE);
+}
+
+export class State {
+  constructor() {
+    this.raw = new Map();
+    this.cache = new Map();
+    this.dirty = new Set();
+  }
+
+  async load() {
+    if (process.env.VERCEL && !usingRedis) throw new Error("Storage isn't connected. Add Upstash Redis to this Vercel project.");
+    if (usingRedis) {
+      const [flat] = await redis([["HGETALL", HASH]]);
+      for (let i = 0; i + 1 < (flat ?? []).length; i += 2) this.raw.set(flat[i], flat[i + 1]);
+    } else {
+      for (const [k, v] of Object.entries(readLocal())) this.raw.set(k, v);
+    }
+    return this;
+  }
+
+  has(key) { return this.raw.has(key) || this.cache.has(key); }
+
+  get(key, fallback) {
+    if (this.cache.has(key)) return this.cache.get(key);
+    const s = this.raw.get(key);
+    if (s === undefined) return typeof fallback === "function" ? fallback() : structuredClone(fallback);
+    const v = JSON.parse(s);
+    this.cache.set(key, v);
+    return v;
+  }
+
+  set(key, value) {
+    this.cache.set(key, value);
+    this.dirty.add(key);
+    return value;
+  }
+
+  touch(key) { this.dirty.add(key); }
+
+  keys(prefix) {
+    const all = new Set([...this.raw.keys(), ...this.cache.keys()]);
+    return [...all].filter((k) => k.startsWith(prefix));
+  }
+
+  async flush() {
+    if (!this.dirty.size) return;
+    const fields = {};
+    for (const k of this.dirty) fields[k] = JSON.stringify(this.cache.get(k));
+    if (usingRedis) await redis([["HSET", HASH, ...Object.entries(fields).flat()]]);
+    else writeLocal(fields);
+    for (const [k, v] of Object.entries(fields)) this.raw.set(k, v);
+    this.dirty.clear();
+  }
+
+  async lock(name, ms = 60000) {
+    if (!usingRedis) return "local";
+    const token = crypto.randomBytes(8).toString("hex");
+    const [ok] = await redis([["SET", `${HASH}:lock:${name}`, token, "NX", "PX", String(ms)]]);
+    return ok === "OK" ? token : null;
+  }
+
+  async unlock(name, token) {
+    if (!usingRedis || !token) return;
+    const key = `${HASH}:lock:${name}`;
+    const [current] = await redis([["GET", key]]);
+    if (current === token) await redis([["DEL", key]]);
+  }
+}

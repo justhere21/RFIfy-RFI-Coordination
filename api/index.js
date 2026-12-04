@@ -1,7 +1,7 @@
-import { toResponse, vercelHandler } from "../demo4/app/vercelAdapter.js";
+import { handle } from "../src/routes.js";
 
 export default {
   fetch(request) {
-    return toResponse(request, vercelHandler);
+    return handle(request);
   }
 };

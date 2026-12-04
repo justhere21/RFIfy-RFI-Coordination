@@ -2,9 +2,11 @@
   "name": "rfify-rfi-coordination",
   "version": "1.0.0",
   "private": true,
+  "engines": { "node": ">=20" },
   "description": "RFIfy: AI-assisted RFI triage, role-based review, and status tracking for the INFO 492 capstone project.",
   "type": "module",
   "scripts": {
+    "dev": "node --env-file-if-exists=.env server.js",
     "prepare-data": "node scripts/prepare-data.js",
     "prepare-partner": "node scripts/prepare-partner.js",
     "validate-data": "node scripts/validate-data.js",

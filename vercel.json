@@ -2,15 +2,14 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "buildCommand": "",
-  "outputDirectory": "demo4/app/public",
+  "outputDirectory": "public",
   "rewrites": [
-    { "source": "/api/:path*", "destination": "/api/index?__path=/api/:path*" },
-    { "source": "/evaluation", "destination": "/api/index?__path=/evaluation" }
+    { "source": "/api/:path*", "destination": "/api/index" }
   ],
   "functions": {
     "api/index.js": {
       "maxDuration": 300,
-      "includeFiles": "{prompts/**,demo4/app/schemas/**,demo4/app/data/directory.seed.json,demo4/app/data/eval/**}"
+      "includeFiles": "{prompts/**,schemas/**,data/**}"
     }
   }
 }

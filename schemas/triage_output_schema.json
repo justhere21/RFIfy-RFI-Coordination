@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TriageOutput",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["rfi_id", "current_assignee", "approval_status", "flagged_conflicts", "delay_assessment", "recommended_action"],
+  "properties": {
+    "rfi_id": { "type": "string" },
+    "current_assignee": { "type": "string", "description": "Username copied exactly from the project directory." },
+    "approval_status": { "type": "string", "enum": ["Pending Review", "Conflict Flagged", "Approved"] },
+    "flagged_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["conflict_type", "severity", "details", "evidence_refs"],
+        "properties": {
+          "conflict_type": { "type": "string", "enum": ["Labor Discrepancy", "Schedule Mismatch", "Scope Variance", "Cost Impact"] },
+          "severity": { "type": "string", "enum": ["L", "M", "H"] },
+          "details": { "type": "string" },
+          "evidence_refs": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "delay_assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["work_held_up", "confidence", "basis", "evidence_refs"],
+      "properties": {
+        "work_held_up": { "type": "string", "enum": ["Yes", "No", "Unclear"] },
+        "suggested_delay_start_date": { "type": "string", "format": "date" },
+        "suggested_direct_fix_cost": { "type": "number", "minimum": 0 },
+        "confidence": { "type": "string", "enum": ["H", "M", "L"] },
+        "basis": { "type": "string" },
+        "evidence_refs": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "recommended_action": { "type": "string" }
+  }
+}

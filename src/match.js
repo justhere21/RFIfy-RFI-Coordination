@@ -1,75 +1,47 @@
-/**
- * match.js
- * Finds the daily log evidence for an RFI. Runs every time an RFI is
- * processed and again whenever new logs arrive, so the order of uploads does
- * not matter.
- *
- * An entry is linked when:
- *   1. the RFI lists its reference number in Linked_Log_Refs, or
- *   2. it is on the RFI's Daily_Log_File day and is a note, or a work log by
- *      the RFI's company or one of that company's subcontractors, or
- *   3. its text names the RFI by number (e.g. "RFI's 27, 28 and 32").
- * Only entries dated on or before Date_Sent count: later entries could not
- * have been known when the RFI was written.
- */
 import { refKey } from "./logs.js";
 
-export const logDateOf = (value) => (/(\d{4}-\d{2}-\d{2})/.exec(String(value ?? "")) ?? [])[1] ?? null;
+const dateIn = (v) => (/(\d{4}-\d{2}-\d{2})/.exec(String(v ?? "")) ?? [])[1] ?? null;
+const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
-function companyFamily(company, directory) {
-  if (!company) return new Set();
-  const names = new Set([company]);
-  for (const c of directory?.companies ?? []) if (c.parent === company) names.add(c.name);
-  return names;
+export function companyMatches(entry, company, aliases = []) {
+  const names = [company, ...aliases].map(norm).filter(Boolean);
+  const crew = norm(entry.company_or_crew);
+  return names.some((n) => crew === n || crew.startsWith(`${n} `) || crew.endsWith(` ${n}`));
 }
 
-export function matchEvidence(rfi, company, logs, directory) {
-  const sent = typeof rfi?.Date_Sent === "string" ? rfi.Date_Sent : null;
+export function matchEvidence(rfi, logs, aliases = []) {
+  const sent = rfi.Date_Sent || null;
   const found = new Map();
-  const warnings = [];
-  const add = (entry, reason) => {
-    const key = refKey(entry.reference_number);
-    const item = found.get(key) ?? { entry, reasons: [] };
-    if (!item.reasons.includes(reason)) item.reasons.push(reason);
-    found.set(key, item);
-  };
   const inTime = (e) => !sent || e.date <= sent;
-
-  for (const ref of Array.isArray(rfi?.Linked_Log_Refs) ? rfi.Linked_Log_Refs : []) {
-    const e = logs.entry(ref);
-    if (!e) warnings.push({ code: "link_not_found", field: "Linked_Log_Refs", message: `${ref} is not in the uploaded daily logs yet. It is matched automatically when that log arrives.` });
-    else if (!inTime(e)) warnings.push({ code: "link_after_sent", field: "Linked_Log_Refs", message: `${ref} is dated ${e.date}, after the RFI was sent, so it is not used as evidence.` });
-    else add(e, "linked by the submitter");
+  const add = (e) => { if (inTime(e)) found.set(refKey(e.reference_number), e); };
+  for (const ref of rfi.Linked_Log_Refs ?? []) {
+    const e = logs.entries[refKey(ref)];
+    if (e) add(e);
   }
-
-  const day = logDateOf(rfi?.Daily_Log_File);
-  if (rfi?.Daily_Log_File && !day) {
-    warnings.push({ code: "log_file_not_a_date", field: "Daily_Log_File", message: `"${rfi.Daily_Log_File}" has no YYYY-MM-DD date, so it can't be matched to a log day.` });
-  } else if (day && sent && day > sent) {
-    warnings.push({ code: "log_day_after_sent", field: "Daily_Log_File", message: `The log day ${day} is after the RFI was sent (${sent}).` });
-  } else if (day && !logs.day(day)) {
-    warnings.push({ code: "log_day_missing", field: "Daily_Log_File", message: `No daily log for ${day} has been uploaded yet. It is matched automatically when it arrives.` });
-  } else if (day) {
-    const family = companyFamily(company, directory);
-    for (const e of logs.entriesOn(day)) {
-      if (e.type === "note" || family.has(e.company)) add(e, "same log day");
+  const day = dateIn(rfi.Daily_Log_File);
+  if (day) {
+    for (const e of Object.values(logs.entries)) {
+      if (e.date === day && (e.kind === "note" || companyMatches(e, rfi.Subcontractor, aliases))) add(e);
     }
   }
-
-  const number = /^RFI-0*(\d+)$/i.exec(String(rfi?.RFI_ID ?? ""))?.[1];
+  const number = /^RFI-0*(\d+)$/i.exec(String(rfi.RFI_ID ?? ""))?.[1];
   if (number) {
     const pattern = new RegExp(`\\bRFI[’']?s?\\b[^.]*\\b0*${number}\\b`, "i");
-    for (const e of logs.allEntries()) if (inTime(e) && pattern.test(e.description)) add(e, "mentions this RFI");
+    for (const e of Object.values(logs.entries)) if (pattern.test(e.text)) add(e);
   }
-
-  const entries = [...found.values()]
-    .sort((a, b) => (a.entry.date < b.entry.date ? -1 : a.entry.date > b.entry.date ? 1 : 0))
-    .map(({ entry, reasons }) => ({ ...entry, match_reasons: reasons }));
+  const entries = [...found.values()].sort((a, b) => (a.date === b.date ? (a.line_no ?? 0) - (b.line_no ?? 0) : a.date < b.date ? -1 : 1));
   const dates = [...new Set(entries.map((e) => e.date))];
-  return {
-    entries,
-    days: dates.map((date) => ({ date, ...(logs.day(date) ?? {}), totals: logs.dayTotals(date) })),
-    warnings,
-    signature: entries.map((e) => refKey(e.reference_number)).sort().join(",")
-  };
+  const days = dates.map((date) => {
+    const d = logs.days[date] ?? { date };
+    const work = Object.values(logs.entries).filter((e) => e.date === date && e.kind === "work_log");
+    return {
+      date,
+      weather_delay: Boolean(d.weather_delay),
+      weather_summary: d.weather_summary ?? ([d.temp_low_f != null ? `${d.temp_low_f}-${d.temp_high_f}°F` : null, d.precip_since_midnight_in != null ? `${d.precip_since_midnight_in} in precipitation` : null].filter(Boolean).join(", ") || undefined),
+      manpower_workers: d.manpower_workers ?? work.reduce((s, e) => s + (e.workers ?? 0), 0),
+      manpower_hours: d.manpower_hours ?? work.reduce((s, e) => s + (e.total_hours ?? 0), 0),
+      work_log_entries: work.length
+    };
+  });
+  return { entries, days, signature: entries.map((e) => refKey(e.reference_number)).sort().join(",") };
 }

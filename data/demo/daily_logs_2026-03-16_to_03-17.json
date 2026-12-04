@@ -1,0 +1,98 @@
+{
+  "project": "Lee-Whedon Memorial Library Expansion",
+  "project_number": "2025-008",
+  "source": "Demo daily logs for the workflow walkthrough (Christa CMA)",
+  "daily_logs": [
+    {
+      "date": "2026-03-16",
+      "day_of_week": "Monday",
+      "temp_low_f": 34,
+      "temp_high_f": 48,
+      "temp_avg_f": 41,
+      "weather_delay": "No",
+      "manpower_workers": 3,
+      "manpower_hours": 24.0,
+      "work_log_entries": 2,
+      "work_logs": [
+        {
+          "date": "2026-03-16",
+          "line_no": 1,
+          "work_log": "Javen",
+          "workers": 2,
+          "hours_each": 8.0,
+          "total_hours": 16.0,
+          "description": "Site supervision. Laborer cleaning at the north stair.",
+          "reference_number": "cb127b76-60ad-5efb-a344-b94d807bfa41",
+          "updated_at": "2026-03-16T15:30:00-04:00"
+        },
+        {
+          "date": "2026-03-16",
+          "line_no": 2,
+          "work_log": "LMC Plumbing",
+          "workers": 1,
+          "hours_each": 8.0,
+          "total_hours": 8.0,
+          "description": "Layout of underslab drains in the basement mechanical room, including FD-1 and FD-2.",
+          "reference_number": "4e999571-4c26-5480-b03e-126f9dac92ae",
+          "updated_at": "2026-03-16T15:50:00-04:00"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "date": "2026-03-17",
+      "day_of_week": "Tuesday",
+      "temp_low_f": 36,
+      "temp_high_f": 51,
+      "temp_avg_f": 43,
+      "weather_delay": "No",
+      "manpower_workers": 4,
+      "manpower_hours": 24.0,
+      "work_log_entries": 3,
+      "work_logs": [
+        {
+          "date": "2026-03-17",
+          "line_no": 1,
+          "work_log": "Javen",
+          "workers": 2,
+          "hours_each": 8.0,
+          "total_hours": 16.0,
+          "description": "Site supervision. Window install prep at the west elevation.",
+          "reference_number": "850912f6-07cd-5623-80f7-572ce2bed6ab",
+          "updated_at": "2026-03-17T15:20:00-04:00"
+        },
+        {
+          "date": "2026-03-17",
+          "line_no": 2,
+          "work_log": "LMC Plumbing",
+          "workers": 1,
+          "hours_each": 4.0,
+          "total_hours": 4.0,
+          "description": "Basement mechanical room: floor drain FD-2 sits over steel beam B-12 (S-101). The 4-inch drain line cannot slope under the beam. Stopped FD-2 rough-in.",
+          "reference_number": "7496780a-41b4-5ab9-b996-556486ccd970",
+          "updated_at": "2026-03-17T15:45:00-04:00"
+        },
+        {
+          "date": "2026-03-17",
+          "line_no": 3,
+          "work_log": "LMC Plumbing",
+          "workers": 1,
+          "hours_each": 4.0,
+          "total_hours": 4.0,
+          "description": "Moved to second-floor sleeve layout for the rest of the day.",
+          "reference_number": "815a053d-83ac-585b-a912-d6a483160881",
+          "updated_at": "2026-03-17T15:47:00-04:00"
+        }
+      ],
+      "notes": [
+        {
+          "date": "2026-03-17",
+          "reference_number": "e904a169-cd8b-5166-b145-29342d6cd250",
+          "description": "LMC reported the FD-2 / beam B-12 conflict in the basement mechanical room. LMC's worker was reassigned to second-floor sleeves; no other work held up. Mechanical room slab pour is on the look-ahead for 3/27.",
+          "issue_flag": "Yes",
+          "updated_at": "2026-03-17T16:10:00-04:00"
+        }
+      ]
+    }
+  ]
+}

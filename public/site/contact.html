@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · RFIfy</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#4F5F7D}a:hover{color:#2B3047}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+button:disabled{opacity:.5}
+[hidden]{display:none !important}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #2B3047">
+<header style="background: #3F4664; border-bottom: 4px solid #EF9553; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<a href="/site/" style="text-decoration: none; font-weight: 800; font-size: 24px; letter-spacing: -0.03em; color: #fff">RFI<span style="color: #F4C663">fy</span></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 2px; margin-left: 20px" aria-label="Site"><a href="/site/" style="color: #AEB6C8; text-decoration: none; padding: 9px 12px; font-size: 15px; font-weight: 500">Home</a><a href="/site/analysis.html" style="color: #AEB6C8; text-decoration: none; padding: 9px 12px; font-size: 15px; font-weight: 500">Analysis</a><a href="/site/team.html" style="color: #AEB6C8; text-decoration: none; padding: 9px 12px; font-size: 15px; font-weight: 500">Team</a><a href="/site/contact.html" aria-current="page" style="color: #FFFFFF; text-decoration: none; padding: 9px 12px; font-size: 15px; font-weight: 700">Contact</a></nav>
+<a href="/" style="margin-left: auto; background: #EF9553; color: #2B3047; text-decoration: none; border-radius: 10px; padding: 11px 18px; font-weight: 700; font-size: 15px">Open RFIfy</a>
+</header>
+<section style="background: #F7F8FB; border-bottom: 1px solid #E6E8EF"><div style="max-width: 1120px; margin: 0 auto; padding-left: 24px; padding-right: 24px; box-sizing: border-box; padding-top: 56px; padding-bottom: 48px; display: flex; flex-direction: column; gap: 14px"><span style="align-self: flex-start; background: #FDE9DA; color: #7A3E14; border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 700">Contact</span><h1 style="margin: 0; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Talk to us about RFIfy</h1><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A5266; max-width: 720px">Ask for a demo, try it on a project, or tell us what would make RFIs easier for your team.</p></div></section>
+<section style="max-width: 1120px; margin: 0 auto; padding-left: 24px; padding-right: 24px; box-sizing: border-box; padding-top: 48px; padding-bottom: 72px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start"><form id="contact-form" style="background: #fff; border: 1px solid #E6E8EF; border-radius: 16px; padding: 22px 24px; flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px"><div id="sent" hidden role="status"><div style="background: #EDF7F1; border: 1px solid #9CCFB2; border-radius: 12px; padding: 14px 16px; font-size: 15px; color: #1F5E3D"><strong>Thanks, your message is on its way.</strong> We'll reply to your email within two business days.</div></div><div id="contact-error" hidden role="alert" style="background: #FBEDEB; border: 1px solid #EDC3BF; border-radius: 12px; padding: 14px 16px; font-size: 15px; color: #5E1F1B; font-weight: 600"></div><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px"><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Name<input name="name" required style="border: 1px solid #CDD2DD; border-radius: 10px; padding: 11px 12px; font-weight: 400; font-size: 15px" autocomplete="name"></label><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Company<input name="company" style="border: 1px solid #CDD2DD; border-radius: 10px; padding: 11px 12px; font-weight: 400; font-size: 15px" autocomplete="organization"></label><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Work email<input name="email" required type="email" style="border: 1px solid #CDD2DD; border-radius: 10px; padding: 11px 12px; font-weight: 400; font-size: 15px" autocomplete="email"></label><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">What can we help with?<select name="topic" style="border: 1px solid #CDD2DD; border-radius: 10px; padding: 11px 12px; font-weight: 400; font-size: 15px; background: #fff"><option>Book a demo</option><option>Try RFIfy on a project</option><option>Feedback</option><option>Something else</option></select></label></div><label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Message<textarea name="message" required rows="5" style="border: 1px solid #CDD2DD; border-radius: 10px; padding: 11px 12px; font-weight: 400; font-size: 15px; line-height: 1.5" placeholder="Tell us about your project and how your team handles RFIs today."></textarea></label><div><button type="submit" style="background: #3F4664; color: #fff; border: 0; border-radius: 10px; padding: 13px 22px; font-weight: 700; min-height: 44px">Send message</button></div></form><aside style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 14px"><div style="background: #fff; border: 1px solid #E6E8EF; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">Email</h2><a href="#" style="font-size: 15px; font-weight: 600"><span style="background: #FFF9EA; border: 1px dashed #F4C663; border-radius: 6px; padding: 0 6px; color: #6B5310; font-weight: 600">[CONTACT EMAIL]</span></a></div><div style="background: #fff; border: 1px solid #E6E8EF; border-radius: 16px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0; font-size: 18px">Already using RFIfy?</h2><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A5266">Sign in and use the menu to reach your GC or update your account.</p><a href="/" style="align-self: flex-start; background: #fff; color: #2B3047; text-decoration: none; border: 1px solid #CDD2DD; border-radius: 10px; padding: 10px 16px; font-weight: 600">Open RFIfy</a></div></aside></section>
+<footer style="border-top: 1px solid #E6E8EF; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; font-size: 14px; color: #5B6478">
+<span style="font-weight: 800; color: #2B3047; letter-spacing: -0.02em">RFI<span style="color: #EF9553">fy</span></span>
+<span>RFI triage for construction teams</span>
+<span style="margin-left: auto; display: flex; gap: 16px"><a href="/site/analysis.html">Final analysis</a><a href="/site/team.html">Team</a><a href="/site/contact.html">Contact</a><a href="/">Sign in</a></span>
+</footer>
+</div>
+<script>
+const f = document.getElementById("contact-form");
+f.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const btn = f.querySelector("button");
+  const err = document.getElementById("contact-error");
+  err.hidden = true;
+  btn.disabled = true;
+  try {
+    const res = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.fromEntries(new FormData(f))) });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || "Your message wasn't sent. Try again.");
+    document.getElementById("sent").hidden = false;
+    f.reset();
+  } catch (error) {
+    err.textContent = error.message;
+    err.hidden = false;
+  } finally {
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>

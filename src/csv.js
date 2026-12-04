@@ -1,10 +1,3 @@
-/**
- * csv.js
- * A strict CSV reader (RFC 4180): quoted fields may hold commas, quotes ("")
- * and line breaks. A row with more fields than the header is an error, because
- * it usually means an unquoted value such as $1,200.
- */
-
 export class CsvError extends Error {
   constructor(message, line) {
     super(line ? `line ${line}: ${message}` : message);
@@ -47,7 +40,6 @@ function parseRows(text) {
   return rows.filter((r) => r.cells.some((cell) => cell.trim() !== ""));
 }
 
-/** Returns { header, records: [{ line, values: {col: text} }] }. */
 export function parseCsv(text) {
   const rows = parseRows(String(text ?? ""));
   if (!rows.length) throw new CsvError("the file is empty");
@@ -62,4 +54,18 @@ export function parseCsv(text) {
     return { line, values };
   });
   return { header, records };
+}
+
+const cell = (v) => {
+  const s = v === null || v === undefined ? "" : String(v);
+  return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+};
+
+export function toCsv(header, rows) {
+  return [header.map(cell).join(","), ...rows.map((r) => header.map((h) => cell(r[h])).join(","))].join("\n") + "\n";
+}
+
+export function readCsv(text) {
+  if (!String(text ?? "").trim()) return [];
+  return parseCsv(text).records.map((r) => r.values);
 }
