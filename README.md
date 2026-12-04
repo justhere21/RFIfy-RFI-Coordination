@@ -107,9 +107,28 @@ Runtime dependencies are pinned in `package-lock.json`:
 
 No build step is required for the static frontend. The Node server serves the files in `demo4/app/public/` directly.
 
-## Cloud hosting
+## Tech Stack
 
-The repository contains a Vercel adapter and configuration. A hosted release requires persistent Redis-compatible storage plus server-side secrets. The current repository has no verified GitHub deployment or public application URL, so Canvas should not receive a guessed URL. Use [`DEPLOY.md`](DEPLOY.md) for the required variables, release checks, and known limitations.
+RFIfy is a HTML, CSS and JavaScript app hosted on Vercel.
+
+### Architecture
+Pages: They live in public/ and Vercel serves them as-is, with no build step. The app is at / and the website is at /site/.
+
+Server: One Vercel function (api/index.js, with code in src/) handles every /api/... request. It can run for up to 300 seconds, so AI reviews and accuracy tests can finish.
+
+### AI
+Google Gemini powers the AI. The default model is gemini-flash-latest.
+
+It reviews each submitted RFI and fills in the form from uploaded documents.
+
+Its answers are checked before they're shown. A failed review is flagged to the GC and can be retried.
+
+Spending is capped at $5 a month in Google billing. The app itself doesn't enforce a cap.
+
+### Storage
+Upstash Redis: All app data sits under one key, rfify:state. That covers accounts, RFIs, daily logs, notifications, settings and accuracy test results. RFIfy finds the connection settings under any name Vercel gives them.
+
+Vercel Blob: Uploaded files go here, up to 4 MB each. It connects through Vercel's automatic OIDC tokens or a read-write token. Public and private stores both work. With a private store, files can only be opened through RFIfy.
 
 ## Stakeholder evidence
 
