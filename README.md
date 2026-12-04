@@ -107,28 +107,12 @@ Runtime dependencies are pinned in `package-lock.json`:
 
 No build step is required for the static frontend. The Node server serves the files in `demo4/app/public/` directly.
 
-## Tech Stack
+## System Design
 
-RFIfy is a HTML, CSS and JavaScript app hosted on Vercel.
+RFIfy is a serverless web app built from  HTML, CSS and JavaScript pages in public/, which Vercel serves as-is with no build step. One Vercel function handles every request and can run for up to 300 seconds. Google Gemini (gemini-flash-latest) triages each RFI for conflicts, severity and missing information, and recommends how to route it. Each user group gets a role-specific dashboard, and the RFI detail page puts essential information at the top with the rest in collapsible sections. Contextual help boxes appear throughout, every RFI keeps its own timeline of documented correspondence, and the Notification Center alerts users when their attention is needed. App data lives in Upstash Redis under a single key, rfify:state. Uploads of up to 4 MB each go to Vercel Blob through Vercel's automatic OIDC tokens or a read-write token, and with a private store, files can only be opened through RFIfy. Passwords are stored hashed, and sign-in uses a signed cookie valid for 14 days. 
 
-### Architecture
-Pages: They live in public/ and Vercel serves them as-is, with no build step. The app is at / and the website is at /site/.
-
-Server: One Vercel function (api/index.js, with code in src/) handles every /api/... request. It can run for up to 300 seconds, so AI reviews and accuracy tests can finish.
-
-### AI
-Google Gemini powers the AI. The default model is gemini-flash-latest.
-
-It reviews each submitted RFI and fills in the form from uploaded documents.
-
-Its answers are checked before they're shown. A failed review is flagged to the GC and can be retried.
-
-Spending is capped at $5 a month in Google billing. The app itself doesn't enforce a cap.
-
-### Storage
-Upstash Redis: All app data sits under one key, rfify:state. That covers accounts, RFIs, daily logs, notifications, settings and accuracy test results. RFIfy finds the connection settings under any name Vercel gives them.
-
-Vercel Blob: Uploaded files go here, up to 4 MB each. It connects through Vercel's automatic OIDC tokens or a read-write token. Public and private stores both work. With a private store, files can only be opened through RFIfy.
+### Approval gates and role-based access
+The approval gates keep people in control. Every AI recommendation needs explicit user approval, and no information is created, modified or changed without the appropriate user's consent, so the AI supports decisions and never makes them. AI answers are checked before they're shown, and a failed review is flagged to the GC and can be retried. The GC approves new accounts, roles come from the company type, and users see only the information relevant to their responsibilities. 
 
 ## Stakeholder evidence
 
